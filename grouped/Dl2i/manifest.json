@@ -1,0 +1,234 @@
+{
+  "analytical_stability_evaluated": false,
+  "engine_provenance": {
+    "base_revision": "e9199499a2982b0e3d02b09620eb452531b1a7d6",
+    "bundled_files_sha256": {
+      "__init__.py": "3ca58e22fe66549fbcf9c0f23cdf3bbc8060217d14a250c489ee9781a4a3280e",
+      "contacts.py": "498fe5d3b66148a3446738db16fd3ca9990e2e0391bee719d98e2618ca8aa5c2",
+      "geometry.py": "061bd41d340009a4064675e915722270c680a06299aca0aa0a1369713af228ff",
+      "plot_view.py": "e45eb05c049f4c9b73d49287eb66759552144e81faf01f566b76915723b7a6a5",
+      "symmetry.py": "fcd294c6f9463037063426c2717a5bfcac8f205fe72bc64d67e4799d2d7b043f",
+      "transitions.py": "700f8975a81f3b40586d8c676eecfe4efe409e9ee707bd45402423d220418979",
+      "visualization.py": "1e4ea35ea5a85035ede2cd5e401df7ab7aa1b12161d2fde1bbeafa03feb8eaeb"
+    },
+    "snapshot_note": "Source hashes identify the local snapshot, including uncommitted export extensions. Only geometric action rules are extracted from roadmap.py. Bundled Python files normalize line endings to LF.",
+    "source_sha256": {
+      "src/chute_pose/contacts.py": "7a2263fc4590d21845a34d7c1082de0fd0fd6fbf8389cc7d272e56487d08dc53",
+      "src/chute_pose/geometry.py": "fc4ba197effa2a48fdde6813f4ac666a2ca1585d2dd5f25bf2ce4d6178ac494c",
+      "src/chute_pose/plot_view.py": "e45eb05c049f4c9b73d49287eb66759552144e81faf01f566b76915723b7a6a5",
+      "src/chute_pose/roadmap.py": "87fe98d479018a188ad282a7b6d8102721bc729d9628dbf04b80f1dedbd40968",
+      "src/chute_pose/symmetry.py": "34f815bdf3b6b97222111aaa69fb99932c57bcdca2c7cf9cfea63028eb6bdbfc",
+      "src/chute_pose/visualization.py": "ce3be31f1de91aa3e42be089b97139e3ede8d908a8cd66bc09dd2f686d371395"
+    },
+    "upstream": "https://github.com/match-BiBaZu/bibazu_geometry_to_pose"
+  },
+  "format": "bibazu_observed_roadmap_generation",
+  "generated_utc": "2026-10-19T15:44:33.337579+00:00",
+  "grouped_export": true,
+  "grouping_minimum_frequency_percent": 1,
+  "input": {
+    "frequency_denominator": "all completed drop trials, including unsettled outcomes",
+    "generated_utc": "2026-10-19T15:44:33.337579+00:00",
+    "minimum_frequency_percent": 1.0,
+    "numbering_tie_break": "original source ID",
+    "pose_id_mapping": {
+      "Dl2i_0003": 0,
+      "Dl2i_0008": 1,
+      "Dl2i_0006": 2,
+      "Dl2i_0013": 3,
+      "Dl2i_0012": 4,
+      "Dl2i_0009": 5,
+      "Dl2i_0007": 6,
+      "Dl2i_0005": 7,
+      "Dl2i_0010": 8
+    },
+    "removed_poses": [],
+    "renumber_by_frequency": true,
+    "source_file": "poses.json",
+    "source_sha256": "86eb580c04025f2ed0c890c382b6dcbe17efa000e9ec02530aa1a17d0ef4de87"
+  },
+  "minimum_frequency_percent": 1.0,
+  "pose_count": 9,
+  "provenance": {
+    "baseline_roadmap_ids": {
+      "Dl2i_0003": 0,
+      "Dl2i_0005": 7,
+      "Dl2i_0006": 2,
+      "Dl2i_0007": 6,
+      "Dl2i_0008": 1,
+      "Dl2i_0009": 5,
+      "Dl2i_0010": 8,
+      "Dl2i_0012": 4,
+      "Dl2i_0013": 3
+    },
+    "engine_fingerprint": "7928d319b149a3d4cd6b833e338788a5cb5932f8269228a7f2810ff633355081",
+    "pose_revision": "9e00d03389d3b81013700def03fb1b19504144be",
+    "reused": false,
+    "roadmap_revision": "0b3b5c5fe42e787bd47f381b1f1ac57359d5aa55"
+  },
+  "renumber_by_frequency": true,
+  "schema_version": 1,
+  "settings": {
+    "minimum_frequency_percent": 1.0,
+    "output_root": ".",
+    "outputs": [
+      "json",
+      "yaml",
+      "graphml",
+      "roadmap_png",
+      "roadmap_svg",
+      "poses_png",
+      "poses_svg"
+    ],
+    "renumber_by_frequency": true,
+    "include_composites": false,
+    "include_members": true,
+    "estimate_capture_intervals": false,
+    "planning_semantics": "pose_to_group"
+  },
+  "status": "complete",
+  "transition_count": 34,
+  "warnings": [],
+  "workpiece": "Dl2i",
+  "consumer_export": {
+    "version": 3,
+    "route_policy": "exported_only; exact source pose",
+    "calibration_choice_count": 108,
+    "execution_route_count": 122,
+    "planning_semantics": "pose_to_group"
+  },
+  "connectivity": {
+    "groups": {
+      "cartesian": {
+        "strongly_connected_components": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "unreachable_pairs": [],
+        "reachable_pair_count": 30,
+        "total_pair_count": 30,
+        "strongly_connected": true
+      },
+      "all_candidates": {
+        "strongly_connected_components": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "unreachable_pairs": [],
+        "reachable_pair_count": 30,
+        "total_pair_count": 30,
+        "strongly_connected": true
+      },
+      "transfer_count": 94,
+      "planning_assumption": "Group projection only; exact source applicability is mandatory. See pose_to_group.",
+      "endpoint_tolerance_deg": 1.0
+    },
+    "poses": {
+      "same_group_no_motion_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "motion_reachable_pair_count": 66,
+      "unreachable_pairs": []
+    },
+    "pose_to_group": {
+      "total_pair_count": 45,
+      "direct_pair_count": 31,
+      "reachable_pair_count": 45,
+      "unreachable_pairs": [],
+      "same_group_target_satisfied": true,
+      "intermediate_policy": "Continue only when the accepted arrival group contains one qualifying pose; otherwise observe the exact pose again."
+    }
+  },
+  "group_transfer_count": 0,
+  "group_route_count": 0,
+  "group_extension": {
+    "planning_assumption": "Group projection only; exact source applicability is mandatory. See pose_to_group.",
+    "implementation_sha256": "88ac52434652224c7938f9427bc454ef7305f2e50acba76f6a1679fb926d36f4"
+  },
+  "group_count": 6,
+  "composite_transfer_count": 0,
+  "member_transfer_count": 0,
+  "individual_extension": {
+    "consumer_export_version": 3,
+    "minimum_frequency_percent": 1,
+    "composite_fallbacks": false,
+    "implementation_sha256": {
+      "individual_groups.py": "0b2b05abeed269d9bbadb7bc854045d6254428d58cffbc8499842c2dd7777506",
+      "group_transfers.py": "88ac52434652224c7938f9427bc454ef7305f2e50acba76f6a1679fb926d36f4",
+      "consumer_export.py": "a8be04e665ab468ac560f16b8ddde2af5a1d3b33aafba96bfad4ea705692ffc8",
+      "render.py": "80f1bde6586fe4a7bdda2ae8190963df9d8d00d89b0df252bfee3bcd606aa008",
+      "upgrade_individual.py": "5e732f578e80206b91125eaccf1f986b2493f7667e3a8b7261e191e4046b6216"
+    },
+    "capture_interval_policy": "Reuse existing filtered intervals; reevaluate exact Cartesian settling."
+  },
+  "visualization": {
+    "layout": "grid",
+    "group_labelling": "alphabetical",
+    "pose_labelling": "numeric",
+    "arrows": "horizontal_vertical_45_degree_segments",
+    "columns": 3,
+    "rows": 2,
+    "group_labels": {
+      "Dl2i:group:0:6e83a70952de84d0d0aa": "A",
+      "Dl2i:group:1:db220b7207bb55736454": "B",
+      "Dl2i:group:2:6b6d43c7ed41b72e0dac": "C",
+      "Dl2i:group:3:615ed0419e4274e67319": "D",
+      "Dl2i:group:4:9c811381848bfd65f6cc": "E",
+      "Dl2i:group:5:cf0955525455e970a940": "F"
+    },
+    "renderer_sha256": "80f1bde6586fe4a7bdda2ae8190963df9d8d00d89b0df252bfee3bcd606aa008",
+    "rendered_utc": "2026-10-19T15:44:33.337579+00:00",
+    "source_attachment": "pose border",
+    "target_attachment": "group border"
+  },
+  "pose_group_transfer_count": 94,
+  "pose_group_route_count": 45,
+  "pose_to_group_extension": {
+    "generated_utc": "2026-10-19T15:44:33.337579+00:00",
+    "prior_roadmap_sha256": "0abedaff377cfe9fa9c78dadb770177d880aaaae694db724e5643fe20c70228a",
+    "source_applicability": "exact individual pose",
+    "target_acceptance": "any qualifying destination group member",
+    "implementation_sha256": {
+      "pose_to_group.py": "89823f9b7e8b198cb0a142837ee1300a57b3a395937a1d8526b8ba40f082f0bf",
+      "render.py": "80f1bde6586fe4a7bdda2ae8190963df9d8d00d89b0df252bfee3bcd606aa008",
+      "generate.py": "b864732c2322aaa7e8fad94fda32c1fc119ebb5420e719e0ea525f4889dbaff3",
+      "roadmap.py": "773cf704c53262239e949c14f912f4aad316c07e24dd1b1ff82cae9a4456e47d",
+      "consumer_export.py": "a8be04e665ab468ac560f16b8ddde2af5a1d3b33aafba96bfad4ea705692ffc8"
+    }
+  }
+}

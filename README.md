@@ -17,7 +17,8 @@ The current set contains **38 roadmaps, 439 retained poses and 2,376 directed co
 **Kf1i has no moving-belt export at this cutoff:** its two observed poses have
 incidences of 0.06% and 0.03%. The current inputs retain both observations, but
 neither qualifies for a roadmap node. Historical and post-braking roadmaps have
-been removed from this checkout. Git commit history is preserved.
+been removed from the current export set. Older grouped exports are retained
+separately in [grouped/](grouped/README.md). Git commit history is preserved.
 
 ## Pose derivation and provenance
 
@@ -48,7 +49,7 @@ are included. Superseded roadmap and derived-catalogue files are removed.
 Install Python 3.11 or newer and `uv`, then run:
 
 ```powershell
-cd BiBaZu_StableComponentsRoadmaps
+cd stable-components
 uv sync
 .\StableComponentRoadmapsGUI.cmd
 ```
@@ -199,6 +200,22 @@ images display observed frequencies rather than analytical ranks.
 | [Rl3a](moving/Rl3a/README.md) | 8 | 30 |
 | [Rl4i](moving/Rl4i/README.md) | 8 | 28 |
 <!-- GENERATED ROADMAP INDEX END -->
+
+## Grouped catalogue and planning
+
+The [grouped catalogue](grouped/README.md), study evidence and audits preserve
+the `grouped` branch at `c4ad7a973cf62ec5df7c4cb598a9508e80a44d67`
+(19 October 2026). Those exports use older simulation runs and remain separate
+from the current November moving-belt roadmaps and their root index.
+
+The application also supports the grouped branch's evidence-backed inputs and
+exact source pose to destination group planning. Each action requires its stated
+source pose; actions are not inherited from another group member. A multi-member
+arrival group requires a new exact pose observation before continuing. Grouped
+exports include their consumer routes and applicability metadata. Ordinary
+current-pose generation retains its existing filtering and numbering defaults;
+optional composite connections are disabled by default. See the grouped
+catalogue for the input evidence requirements and batch settings.
 
 ## Batch worker and development
 

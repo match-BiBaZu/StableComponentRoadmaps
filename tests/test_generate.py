@@ -25,6 +25,8 @@ def test_exports_preserve_observed_poses_without_enumeration(source_folder, tmp_
     assert status == "completed" and result["pose_count"] == 3
     folder = Path(result["folder"])
     document = json.loads((folder / "Test1_roadmap.json").read_text())
+    assert "consumer_export" not in document
+    assert "consumer_export" not in json.loads((folder / "manifest.json").read_text())
     source = load_source(source_folder / filename)
     for node, (pose, number) in zip(document["nodes"], select_poses(source, 5, True)[0]):
         assert node["node_id"] == number
@@ -36,6 +38,7 @@ def test_exports_preserve_observed_poses_without_enumeration(source_folder, tmp_
     assert all(edge["source"] in range(3) and edge["target"] in range(3) for edge in document["edges"])
     assert all(edge["geometric_score"] is None and edge["settling_pose_ids"] == [] for edge in document["edges"])
     sheet = yaml.safe_load((folder / "Test1_roadmap.yaml").read_text())
+    assert "consumer_export" not in sheet
     assert [pose["id"] for pose in sheet["poses"]] == [0, 1, 2]
     assert [edge["from_pose"] for edge in sheet["transitions"]] == [edge["source"] for edge in document["edges"]]
     assert sheet["classification"]["basis"] == "observed_simulation"

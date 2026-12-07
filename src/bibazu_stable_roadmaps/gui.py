@@ -1,7 +1,7 @@
 """Focused Windows/PyQt GUI for simulator pose files and observed frequencies."""
 from __future__ import annotations
 
-from dataclasses import asdict
+from dataclasses import asdict, replace
 import json
 import os
 from pathlib import Path
@@ -83,6 +83,10 @@ class ObservedRoadmapGUI(QMainWindow):
         self.renumber = QCheckBox("Renumber by frequency (pose 0 = most frequent)")
         self.renumber.setChecked(True)
         row.addWidget(self.renumber)
+        self.composites = QCheckBox("Add geometry-only composite bridges")
+        self.composites.setChecked(False)
+        self.composites.setToolTip("Available for ungrouped inputs only. Grouped roadmaps never generate composite bridges.")
+        row.addWidget(self.composites)
         row.addStretch()
         body.addWidget(options)
         formats = QGroupBox("Files to generate")
@@ -229,21 +233,39 @@ class ObservedRoadmapGUI(QMainWindow):
         if not hasattr(self, "preview_table"):
             return
         selections = {}
+        preview_sources = {}
+        has_grouped = False
         for row, path in enumerate(self.sources):
             data = self.source_data.get(path)
             if not data or self.component_table.item(row, 2) is None:
                 continue
             try:
-                numbered, removed = select_poses(data, self.minimum_frequency.value(), self.renumber.isChecked())
+                original = data
+                catalogue = json.loads(data.path.read_text(encoding='utf-8-sig'))
+                if 'poses' not in catalogue:
+                    catalogue = json.loads(data.path.with_name('poses.json').read_text(encoding='utf-8-sig'))
+                grouped = any('group_members' in p for p in catalogue.get('poses',[]))
+                has_grouped = has_grouped or grouped
+                if grouped and data.path.with_name('original_observations.json').is_file():
+                    original = load_source(data.path.with_name('original_observations.json'))
+                    allowed={m for p in catalogue['poses'] if p['frequency_percent'] >= self.minimum_frequency.value() for m in p['group_members']}
+                    data=replace(original,poses=tuple(p for p in original.poses if p.source_id in allowed))
+                preview_sources[path]=original
+                numbered, removed = select_poses(data, self.minimum_frequency.value(), True if grouped else self.renumber.isChecked())
                 selections[path] = dict((pose.source_id, number) for pose, number in numbered)
-                self.component_table.item(row, 2).setText(f"{len(numbered)} / {len(data.poses)}")
+                self.component_table.item(row, 2).setText(f"{len(numbered)} / {len(original.poses)}")
                 if self.process is None:
                     self.component_table.item(row, 3).setText(self.source_errors.get(path, "Ready" if numbered else "No poses pass cutoff"))
             except ValueError as error:
                 self.component_table.item(row, 3).setText(str(error))
+        self.composites.setEnabled(not has_grouped)
+        self.renumber.setEnabled(not has_grouped)
+        if has_grouped:
+            self.composites.setChecked(False)
+            self.renumber.setChecked(True)
         row = self.component_table.currentRow()
         path = self.sources[row] if 0 <= row < len(self.sources) else None
-        data = self.source_data.get(path)
+        data = preview_sources.get(path, self.source_data.get(path))
         self.preview_table.setRowCount(len(data.poses) if data else 0)
         self.preview_label.setText(f"Pose preview — {data.workpiece}" if data else "Pose preview")
         if not data:
@@ -258,6 +280,7 @@ class ObservedRoadmapGUI(QMainWindow):
     def config(self):
         return GenerationConfig(output_root=self.output_root.text(), minimum_frequency_percent=self.minimum_frequency.value(),
                                 renumber_by_frequency=self.renumber.isChecked(),
+                                include_composites=self.composites.isChecked(),
                                 outputs=tuple(key for key, check in self.outputs.items() if check.isChecked()))
 
     def persist(self):
@@ -276,6 +299,7 @@ class ObservedRoadmapGUI(QMainWindow):
             self.output_root.setText(data.get("output_root", self.output_root.text()))
             self.minimum_frequency.setValue(data.get("minimum_frequency_percent", 5))
             self.renumber.setChecked(data.get("renumber_by_frequency", True))
+            self.composites.setChecked(data.get("include_composites", False))
             if "outputs" in data:
                 for key, check in self.outputs.items():
                     check.setChecked(key in data["outputs"])
