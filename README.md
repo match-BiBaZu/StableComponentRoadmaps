@@ -48,7 +48,7 @@ are included. Superseded roadmap and derived-catalogue files are removed.
 Install Python 3.11 or newer and `uv`, then run:
 
 ```powershell
-cd stable-components
+cd StableComponentRoadmaps
 uv sync
 .\StableComponentRoadmapsGUI.cmd
 ```
