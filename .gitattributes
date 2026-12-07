@@ -12,6 +12,3 @@ moving/** -text -whitespace
 **/source/** -text -whitespace
 **/pose_sheets/** -text -whitespace
 pose_catalogues/** -text -whitespace
-
-# Preserve archived grouped exports, evidence and recorded checksums exactly.
-grouped/** -text -whitespace
