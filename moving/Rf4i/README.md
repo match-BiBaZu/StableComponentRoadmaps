@@ -8,25 +8,27 @@ Minimum frequency: **1%**. Percentages retain the source denominator.
 
 | Roadmap pose | Source pose | Frequency | Count |
 | ---: | --- | ---: | ---: |
-| 0 | Rf4i_0011 | 11.96% | 1196 |
-| 1 | Rf4i_0005 | 11.89% | 1189 |
-| 2 | Rf4i_0017 | 10.05% | 1005 |
-| 3 | Rf4i_0003 | 9.17% | 917 |
-| 4 | Rf4i_0006 | 7.7% | 770 |
-| 5 | Rf4i_0012 | 6.43% | 643 |
-| 6 | Rf4i_0016 | 6.1% | 610 |
-| 7 | Rf4i_0002 | 5.18% | 518 |
-| 8 | Rf4i_0013 | 5.1% | 510 |
-| 9 | Rf4i_0004 | 4.89% | 489 |
-| 10 | Rf4i_0008 | 3.97% | 397 |
-| 11 | Rf4i_0014 | 3.95% | 395 |
-| 12 | Rf4i_0009 | 3.78% | 378 |
-| 13 | Rf4i_0019 | 3.69% | 369 |
-| 14 | Rf4i_0010 | 3.04% | 304 |
+| 0 | Rf4i_0009 | 12.05% | 1205 |
+| 1 | Rf4i_0005 | 11.91% | 1191 |
+| 2 | Rf4i_0014 | 10.05% | 1005 |
+| 3 | Rf4i_0002 | 9.19% | 919 |
+| 4 | Rf4i_0006 | 7.75% | 775 |
+| 5 | Rf4i_0008 | 6.35% | 635 |
+| 6 | Rf4i_0015 | 6.17% | 617 |
+| 7 | Rf4i_0003 | 5.17% | 517 |
+| 8 | Rf4i_0012 | 5.04% | 504 |
+| 9 | Rf4i_0004 | 4.87% | 487 |
+| 10 | Rf4i_0010 | 4.01% | 401 |
+| 11 | Rf4i_0011 | 3.91% | 391 |
+| 12 | Rf4i_0013 | 3.79% | 379 |
+| 13 | Rf4i_0016 | 3.59% | 359 |
+| 14 | Rf4i_0007 | 3.03% | 303 |
 | 15 | Rf4i_0001 | 3.02% | 302 |
 
 The legacy `robust` tag is used for stable-target compatibility. It does not assert analytical robustness; rocking and reliability scores are unknown.
 
 Original inputs are in `source/`; generation settings and exclusions are in `manifest.json`.
+
+Exact source pose → accepted destination group: 112 direct connections; 240/240 reachable pairs. Actions are not inherited from other source-group members. Uncertain intermediate groups require another exact observation. No composite bridges. Assigned pressure profiles and explicit source-group calibration are required.
 
 Files: [Rf4i_roadmap.graphml](Rf4i_roadmap.graphml), [Rf4i_roadmap.json](Rf4i_roadmap.json), [Rf4i_roadmap.png](Rf4i_roadmap.png), [Rf4i_roadmap.svg](Rf4i_roadmap.svg), [Rf4i_roadmap.yaml](Rf4i_roadmap.yaml)

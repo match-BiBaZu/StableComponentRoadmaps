@@ -1,111 +1,111 @@
 {
   "model": "observed-seated-geodesic-basins-v1",
   "barrier_mm": 0.5,
-  "max_angle_deg": 60,
+  "max_angle_deg": 60.0,
   "sampling_step_deg": 0.1,
   "paths": [
     {
       "source": "Qf1i_0001",
       "target": "Qf1i_0002",
-      "angle_deg": 90.00308852823433,
+      "angle_deg": 89.99911889286689,
       "forward_barrier_mm": null,
       "reverse_barrier_mm": null
     },
     {
       "source": "Qf1i_0001",
       "target": "Qf1i_0003",
-      "angle_deg": 90.00292388575227,
+      "angle_deg": 90.00207978173158,
       "forward_barrier_mm": null,
       "reverse_barrier_mm": null
     },
     {
       "source": "Qf1i_0001",
       "target": "Qf1i_0004",
-      "angle_deg": 89.99865417052636,
+      "angle_deg": 179.99946452015243,
       "forward_barrier_mm": null,
       "reverse_barrier_mm": null
     },
     {
       "source": "Qf1i_0001",
       "target": "Qf1i_0005",
-      "angle_deg": 90.00484305324002,
+      "angle_deg": 89.9977149278427,
       "forward_barrier_mm": null,
       "reverse_barrier_mm": null
     },
     {
       "source": "Qf1i_0001",
       "target": "Qf1i_0006",
-      "angle_deg": 179.99630940605886,
+      "angle_deg": 90.00298240563971,
       "forward_barrier_mm": null,
       "reverse_barrier_mm": null
     },
     {
       "source": "Qf1i_0002",
       "target": "Qf1i_0003",
-      "angle_deg": 89.99758431964574,
+      "angle_deg": 179.99078244033808,
       "forward_barrier_mm": null,
       "reverse_barrier_mm": null
     },
     {
       "source": "Qf1i_0002",
       "target": "Qf1i_0004",
-      "angle_deg": 89.99888737682274,
+      "angle_deg": 90.00034760623036,
       "forward_barrier_mm": null,
       "reverse_barrier_mm": null
     },
     {
       "source": "Qf1i_0002",
       "target": "Qf1i_0005",
-      "angle_deg": 179.99206848309322,
+      "angle_deg": 89.9864483526455,
       "forward_barrier_mm": null,
       "reverse_barrier_mm": null
     },
     {
       "source": "Qf1i_0002",
       "target": "Qf1i_0006",
-      "angle_deg": 89.99322144850595,
+      "angle_deg": 90.00911873630291,
       "forward_barrier_mm": null,
       "reverse_barrier_mm": null
     },
     {
       "source": "Qf1i_0003",
       "target": "Qf1i_0004",
-      "angle_deg": 179.99638909150875,
+      "angle_deg": 89.9984558815779,
       "forward_barrier_mm": null,
       "reverse_barrier_mm": null
     },
     {
       "source": "Qf1i_0003",
       "target": "Qf1i_0005",
-      "angle_deg": 90.0017903213793,
+      "angle_deg": 90.00433414992784,
       "forward_barrier_mm": null,
       "reverse_barrier_mm": null
     },
     {
       "source": "Qf1i_0003",
       "target": "Qf1i_0006",
-      "angle_deg": 89.99828998381183,
+      "angle_deg": 90.00009885898682,
       "forward_barrier_mm": null,
       "reverse_barrier_mm": null
     },
     {
       "source": "Qf1i_0004",
       "target": "Qf1i_0005",
-      "angle_deg": 90.00173835945847,
+      "angle_deg": 90.00208287814851,
       "forward_barrier_mm": null,
       "reverse_barrier_mm": null
     },
     {
       "source": "Qf1i_0004",
       "target": "Qf1i_0006",
-      "angle_deg": 90.00013282971454,
+      "angle_deg": 89.99722003626164,
       "forward_barrier_mm": null,
       "reverse_barrier_mm": null
     },
     {
       "source": "Qf1i_0005",
       "target": "Qf1i_0006",
-      "angle_deg": 89.99884791795193,
+      "angle_deg": 179.99556702939077,
       "forward_barrier_mm": null,
       "reverse_barrier_mm": null
     }

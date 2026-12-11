@@ -1,0 +1,1693 @@
+{
+  "model": "observed-seated-geodesic-basins-v1",
+  "barrier_mm": 0.5,
+  "max_angle_deg": 60.0,
+  "sampling_step_deg": 0.1,
+  "paths": [
+    {
+      "source": "Rl4i_0001",
+      "target": "Rl4i_0002",
+      "angle_deg": 179.99417658503054,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0001",
+      "target": "Rl4i_0003",
+      "angle_deg": 89.99960016055701,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0001",
+      "target": "Rl4i_0004",
+      "angle_deg": 179.99621814624015,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0001",
+      "target": "Rl4i_0005",
+      "angle_deg": 179.99539799301368,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0001",
+      "target": "Rl4i_0006",
+      "angle_deg": 179.99832863425277,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0001",
+      "target": "Rl4i_0007",
+      "angle_deg": 179.99900306394133,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0001",
+      "target": "Rl4i_0008",
+      "angle_deg": 90.00109564084408,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0001",
+      "target": "Rl4i_0009",
+      "angle_deg": 120.00312853348787,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0001",
+      "target": "Rl4i_0010",
+      "angle_deg": 90.00052128456387,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0001",
+      "target": "Rl4i_0011",
+      "angle_deg": 98.5874292046987,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0001",
+      "target": "Rl4i_0012",
+      "angle_deg": 119.99703400838068,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0001",
+      "target": "Rl4i_0013",
+      "angle_deg": 120.00116263875452,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0001",
+      "target": "Rl4i_0014",
+      "angle_deg": 119.75730449259389,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0001",
+      "target": "Rl4i_0015",
+      "angle_deg": 89.99792485986843,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0001",
+      "target": "Rl4i_0016",
+      "angle_deg": 179.99409911809823,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0001",
+      "target": "Rl4i_0017",
+      "angle_deg": 179.9997669140347,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0001",
+      "target": "Rl4i_0018",
+      "angle_deg": 120.00047236321419,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0001",
+      "target": "Rl4i_0019",
+      "angle_deg": 98.58418143834537,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0001",
+      "target": "Rl4i_0020",
+      "angle_deg": 179.99875646978316,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0001",
+      "target": "Rl4i_0021",
+      "angle_deg": 90.0089010560572,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0001",
+      "target": "Rl4i_0022",
+      "angle_deg": 119.99767275149703,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0002",
+      "target": "Rl4i_0003",
+      "angle_deg": 179.9936924808227,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0002",
+      "target": "Rl4i_0004",
+      "angle_deg": 90.0013010114583,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0002",
+      "target": "Rl4i_0005",
+      "angle_deg": 179.9993892726996,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0002",
+      "target": "Rl4i_0006",
+      "angle_deg": 179.9937407473225,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0002",
+      "target": "Rl4i_0007",
+      "angle_deg": 90.00138357088619,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0002",
+      "target": "Rl4i_0008",
+      "angle_deg": 179.9999373432592,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0002",
+      "target": "Rl4i_0009",
+      "angle_deg": 120.00181314126037,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0002",
+      "target": "Rl4i_0010",
+      "angle_deg": 90.00530218782886,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0002",
+      "target": "Rl4i_0011",
+      "angle_deg": 98.57800717735512,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0002",
+      "target": "Rl4i_0012",
+      "angle_deg": 120.00518236714349,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0002",
+      "target": "Rl4i_0013",
+      "angle_deg": 120.00528073445328,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0002",
+      "target": "Rl4i_0014",
+      "angle_deg": 120.24475458155982,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0002",
+      "target": "Rl4i_0015",
+      "angle_deg": 89.99625183529977,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0002",
+      "target": "Rl4i_0016",
+      "angle_deg": 179.9988791722695,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0002",
+      "target": "Rl4i_0017",
+      "angle_deg": 179.9969332544679,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0002",
+      "target": "Rl4i_0018",
+      "angle_deg": 119.9982839945569,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0002",
+      "target": "Rl4i_0019",
+      "angle_deg": 98.58385018631222,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0002",
+      "target": "Rl4i_0020",
+      "angle_deg": 89.99795500411096,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0002",
+      "target": "Rl4i_0021",
+      "angle_deg": 179.9976389561397,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0002",
+      "target": "Rl4i_0022",
+      "angle_deg": 120.00180816349422,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0003",
+      "target": "Rl4i_0004",
+      "angle_deg": 179.990738128008,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0003",
+      "target": "Rl4i_0005",
+      "angle_deg": 179.99770244028022,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0003",
+      "target": "Rl4i_0006",
+      "angle_deg": 89.99872854076506,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0003",
+      "target": "Rl4i_0007",
+      "angle_deg": 179.9992683284631,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0003",
+      "target": "Rl4i_0008",
+      "angle_deg": 179.99930423497017,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0003",
+      "target": "Rl4i_0009",
+      "angle_deg": 90.0040746512747,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0003",
+      "target": "Rl4i_0010",
+      "angle_deg": 120.00128885960518,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0003",
+      "target": "Rl4i_0011",
+      "angle_deg": 98.27827437489408,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0003",
+      "target": "Rl4i_0012",
+      "angle_deg": 179.9947312138628,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0003",
+      "target": "Rl4i_0013",
+      "angle_deg": 90.00089494624424,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0003",
+      "target": "Rl4i_0014",
+      "angle_deg": 89.58710682933979,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0003",
+      "target": "Rl4i_0015",
+      "angle_deg": 119.99941732020733,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0003",
+      "target": "Rl4i_0016",
+      "angle_deg": 119.9964851534074,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0003",
+      "target": "Rl4i_0017",
+      "angle_deg": 119.99899009846007,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0003",
+      "target": "Rl4i_0018",
+      "angle_deg": 179.99951216817522,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0003",
+      "target": "Rl4i_0019",
+      "angle_deg": 148.91234959072565,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0003",
+      "target": "Rl4i_0020",
+      "angle_deg": 120.00063910502324,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0003",
+      "target": "Rl4i_0021",
+      "angle_deg": 120.00594720388976,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0003",
+      "target": "Rl4i_0022",
+      "angle_deg": 179.99972531369303,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0004",
+      "target": "Rl4i_0005",
+      "angle_deg": 89.99931125957686,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0004",
+      "target": "Rl4i_0006",
+      "angle_deg": 179.99455829486624,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0004",
+      "target": "Rl4i_0007",
+      "angle_deg": 179.997316979655,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0004",
+      "target": "Rl4i_0008",
+      "angle_deg": 179.99897267548445,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0004",
+      "target": "Rl4i_0009",
+      "angle_deg": 179.99316454469698,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0004",
+      "target": "Rl4i_0010",
+      "angle_deg": 119.99937776829924,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0004",
+      "target": "Rl4i_0011",
+      "angle_deg": 98.24290871702655,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0004",
+      "target": "Rl4i_0012",
+      "angle_deg": 90.01690411597757,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0004",
+      "target": "Rl4i_0013",
+      "angle_deg": 89.98984320693192,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0004",
+      "target": "Rl4i_0014",
+      "angle_deg": 90.42215654735472,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0004",
+      "target": "Rl4i_0015",
+      "angle_deg": 120.00382211434622,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0004",
+      "target": "Rl4i_0016",
+      "angle_deg": 119.98786711964235,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0004",
+      "target": "Rl4i_0017",
+      "angle_deg": 120.00719111915488,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0004",
+      "target": "Rl4i_0018",
+      "angle_deg": 179.9987616914372,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0004",
+      "target": "Rl4i_0019",
+      "angle_deg": 148.91260030119946,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0004",
+      "target": "Rl4i_0020",
+      "angle_deg": 120.00891014353725,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0004",
+      "target": "Rl4i_0021",
+      "angle_deg": 119.99863255137817,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0004",
+      "target": "Rl4i_0022",
+      "angle_deg": 179.99888573781996,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0005",
+      "target": "Rl4i_0006",
+      "angle_deg": 179.99632993258822,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0005",
+      "target": "Rl4i_0007",
+      "angle_deg": 89.9980063270975,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0005",
+      "target": "Rl4i_0008",
+      "angle_deg": 179.9936981487187,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0005",
+      "target": "Rl4i_0009",
+      "angle_deg": 120.0001553144408,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0005",
+      "target": "Rl4i_0010",
+      "angle_deg": 179.99964632814883,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0005",
+      "target": "Rl4i_0011",
+      "angle_deg": 148.28800198887143,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0005",
+      "target": "Rl4i_0012",
+      "angle_deg": 120.00830564794181,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0005",
+      "target": "Rl4i_0013",
+      "angle_deg": 119.99731257894688,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0005",
+      "target": "Rl4i_0014",
+      "angle_deg": 120.22965562141198,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0005",
+      "target": "Rl4i_0015",
+      "angle_deg": 179.99780148625433,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0005",
+      "target": "Rl4i_0016",
+      "angle_deg": 89.99949552236367,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0005",
+      "target": "Rl4i_0017",
+      "angle_deg": 90.00046675619427,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0005",
+      "target": "Rl4i_0018",
+      "angle_deg": 119.99507175859027,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0005",
+      "target": "Rl4i_0019",
+      "angle_deg": 148.2867068878713,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0005",
+      "target": "Rl4i_0020",
+      "angle_deg": 179.99940860822585,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0005",
+      "target": "Rl4i_0021",
+      "angle_deg": 89.99570100959795,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0005",
+      "target": "Rl4i_0022",
+      "angle_deg": 120.00751963364334,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0006",
+      "target": "Rl4i_0007",
+      "angle_deg": 179.9994403216117,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0006",
+      "target": "Rl4i_0008",
+      "angle_deg": 90.00057572721668,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0006",
+      "target": "Rl4i_0009",
+      "angle_deg": 120.0010996000614,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0006",
+      "target": "Rl4i_0010",
+      "angle_deg": 179.9974530474703,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0006",
+      "target": "Rl4i_0011",
+      "angle_deg": 148.31236234096843,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0006",
+      "target": "Rl4i_0012",
+      "angle_deg": 119.98576951330354,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0006",
+      "target": "Rl4i_0013",
+      "angle_deg": 120.0020696104816,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0006",
+      "target": "Rl4i_0014",
+      "angle_deg": 119.76237586031232,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0006",
+      "target": "Rl4i_0015",
+      "angle_deg": 179.99761842799472,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0006",
+      "target": "Rl4i_0016",
+      "angle_deg": 90.0041748756959,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0006",
+      "target": "Rl4i_0017",
+      "angle_deg": 89.99586323027762,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0006",
+      "target": "Rl4i_0018",
+      "angle_deg": 120.00226015928233,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0006",
+      "target": "Rl4i_0019",
+      "angle_deg": 148.28927286585605,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0006",
+      "target": "Rl4i_0020",
+      "angle_deg": 89.99578613839307,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0006",
+      "target": "Rl4i_0021",
+      "angle_deg": 179.99845194154284,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0006",
+      "target": "Rl4i_0022",
+      "angle_deg": 119.99813667664337,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0007",
+      "target": "Rl4i_0008",
+      "angle_deg": 179.99939294549586,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0007",
+      "target": "Rl4i_0009",
+      "angle_deg": 89.99519374440472,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0007",
+      "target": "Rl4i_0010",
+      "angle_deg": 119.99766800272019,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0007",
+      "target": "Rl4i_0011",
+      "angle_deg": 148.90344058378145,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0007",
+      "target": "Rl4i_0012",
+      "angle_deg": 179.99573217091083,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0007",
+      "target": "Rl4i_0013",
+      "angle_deg": 179.99874633949713,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0007",
+      "target": "Rl4i_0014",
+      "angle_deg": 179.9847156828117,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0007",
+      "target": "Rl4i_0015",
+      "angle_deg": 120.00402516918159,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0007",
+      "target": "Rl4i_0016",
+      "angle_deg": 120.00086335273211,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0007",
+      "target": "Rl4i_0017",
+      "angle_deg": 120.00093698544293,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0007",
+      "target": "Rl4i_0018",
+      "angle_deg": 89.99957000155534,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0007",
+      "target": "Rl4i_0019",
+      "angle_deg": 98.26192529336824,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0007",
+      "target": "Rl4i_0020",
+      "angle_deg": 120.0014908719804,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0007",
+      "target": "Rl4i_0021",
+      "angle_deg": 119.99181433137028,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0007",
+      "target": "Rl4i_0022",
+      "angle_deg": 90.00336424984246,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0008",
+      "target": "Rl4i_0009",
+      "angle_deg": 179.99822463630815,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0008",
+      "target": "Rl4i_0010",
+      "angle_deg": 119.99808945957274,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0008",
+      "target": "Rl4i_0011",
+      "angle_deg": 148.8962582885787,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0008",
+      "target": "Rl4i_0012",
+      "angle_deg": 89.9841246148306,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0008",
+      "target": "Rl4i_0013",
+      "angle_deg": 179.99952488281446,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0008",
+      "target": "Rl4i_0014",
+      "angle_deg": 179.99718585356757,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0008",
+      "target": "Rl4i_0015",
+      "angle_deg": 120.00021360561216,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0008",
+      "target": "Rl4i_0016",
+      "angle_deg": 120.00696533393625,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0008",
+      "target": "Rl4i_0017",
+      "angle_deg": 119.99679986201055,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0008",
+      "target": "Rl4i_0018",
+      "angle_deg": 90.00103712316147,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0008",
+      "target": "Rl4i_0019",
+      "angle_deg": 98.25584074114967,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0008",
+      "target": "Rl4i_0020",
+      "angle_deg": 119.99611968438205,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0008",
+      "target": "Rl4i_0021",
+      "angle_deg": 120.0064402974378,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0008",
+      "target": "Rl4i_0022",
+      "angle_deg": 89.99602871607473,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0009",
+      "target": "Rl4i_0010",
+      "angle_deg": 89.99912939943727,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0009",
+      "target": "Rl4i_0011",
+      "angle_deg": 98.59334272366607,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0009",
+      "target": "Rl4i_0012",
+      "angle_deg": 179.99962525857674,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0009",
+      "target": "Rl4i_0013",
+      "angle_deg": 120.00253220798179,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0009",
+      "target": "Rl4i_0014",
+      "angle_deg": 119.75397497622838,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0009",
+      "target": "Rl4i_0015",
+      "angle_deg": 179.9977336325248,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0009",
+      "target": "Rl4i_0016",
+      "angle_deg": 179.99851065718866,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0009",
+      "target": "Rl4i_0017",
+      "angle_deg": 90.00063591163425,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0009",
+      "target": "Rl4i_0018",
+      "angle_deg": 119.99639913542103,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0009",
+      "target": "Rl4i_0019",
+      "angle_deg": 148.28629837157254,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0009",
+      "target": "Rl4i_0020",
+      "angle_deg": 179.9971462495951,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0009",
+      "target": "Rl4i_0021",
+      "angle_deg": 90.00118236914442,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0009",
+      "target": "Rl4i_0022",
+      "angle_deg": 120.00076415239766,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0010",
+      "target": "Rl4i_0011",
+      "angle_deg": 45.44475402795873,
+      "forward_barrier_mm": 7.514724037091284,
+      "reverse_barrier_mm": 0.8662246184057025
+    },
+    {
+      "source": "Rl4i_0010",
+      "target": "Rl4i_0012",
+      "angle_deg": 90.00124599268707,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0010",
+      "target": "Rl4i_0013",
+      "angle_deg": 90.00392117959964,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0010",
+      "target": "Rl4i_0014",
+      "angle_deg": 179.6982196295415,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0010",
+      "target": "Rl4i_0015",
+      "angle_deg": 179.99844604823448,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0010",
+      "target": "Rl4i_0016",
+      "angle_deg": 179.9962874801226,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0010",
+      "target": "Rl4i_0017",
+      "angle_deg": 179.999765150358,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0010",
+      "target": "Rl4i_0018",
+      "angle_deg": 179.99876721539914,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0010",
+      "target": "Rl4i_0019",
+      "angle_deg": 179.99883770264609,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0010",
+      "target": "Rl4i_0020",
+      "angle_deg": 119.99807207859436,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0010",
+      "target": "Rl4i_0021",
+      "angle_deg": 120.00199018970419,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0010",
+      "target": "Rl4i_0022",
+      "angle_deg": 89.99538591640432,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0011",
+      "target": "Rl4i_0012",
+      "angle_deg": 98.57451807611179,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0011",
+      "target": "Rl4i_0013",
+      "angle_deg": 44.559172462475516,
+      "forward_barrier_mm": 0.4404459332954005,
+      "reverse_barrier_mm": 8.447031708711862
+    },
+    {
+      "source": "Rl4i_0011",
+      "target": "Rl4i_0014",
+      "angle_deg": 179.62841459717774,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0011",
+      "target": "Rl4i_0015",
+      "angle_deg": 179.99289097383513,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0011",
+      "target": "Rl4i_0016",
+      "angle_deg": 134.55153667335676,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0011",
+      "target": "Rl4i_0017",
+      "angle_deg": 179.98642727367533,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0011",
+      "target": "Rl4i_0018",
+      "angle_deg": 179.99598246330666,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0011",
+      "target": "Rl4i_0019",
+      "angle_deg": 179.99838503467643,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0011",
+      "target": "Rl4i_0020",
+      "angle_deg": 148.88865798422523,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0011",
+      "target": "Rl4i_0021",
+      "angle_deg": 148.9170537804769,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0011",
+      "target": "Rl4i_0022",
+      "angle_deg": 135.4401370439437,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0012",
+      "target": "Rl4i_0013",
+      "angle_deg": 120.01216174891351,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0012",
+      "target": "Rl4i_0014",
+      "angle_deg": 120.24617941763923,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0012",
+      "target": "Rl4i_0015",
+      "angle_deg": 179.99473201769902,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0012",
+      "target": "Rl4i_0016",
+      "angle_deg": 179.9915754766709,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0012",
+      "target": "Rl4i_0017",
+      "angle_deg": 89.9989901413909,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0012",
+      "target": "Rl4i_0018",
+      "angle_deg": 119.99653488608108,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0012",
+      "target": "Rl4i_0019",
+      "angle_deg": 148.28321782394764,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0012",
+      "target": "Rl4i_0020",
+      "angle_deg": 89.99177841612611,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0012",
+      "target": "Rl4i_0021",
+      "angle_deg": 179.99598697913925,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0012",
+      "target": "Rl4i_0022",
+      "angle_deg": 119.98417507689071,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0013",
+      "target": "Rl4i_0014",
+      "angle_deg": 179.58800095554867,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0013",
+      "target": "Rl4i_0015",
+      "angle_deg": 179.999573483995,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0013",
+      "target": "Rl4i_0016",
+      "angle_deg": 89.99236632203927,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0013",
+      "target": "Rl4i_0017",
+      "angle_deg": 179.99966908904807,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0013",
+      "target": "Rl4i_0018",
+      "angle_deg": 179.999422478842,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0013",
+      "target": "Rl4i_0019",
+      "angle_deg": 179.99910213876228,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0013",
+      "target": "Rl4i_0020",
+      "angle_deg": 179.99975228026665,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0013",
+      "target": "Rl4i_0021",
+      "angle_deg": 179.99252320126922,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0013",
+      "target": "Rl4i_0022",
+      "angle_deg": 179.99930693909886,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0014",
+      "target": "Rl4i_0015",
+      "angle_deg": 90.00619801141269,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0014",
+      "target": "Rl4i_0016",
+      "angle_deg": 179.71774917271566,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0014",
+      "target": "Rl4i_0017",
+      "angle_deg": 89.99418148858453,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0014",
+      "target": "Rl4i_0018",
+      "angle_deg": 179.99394204424345,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0014",
+      "target": "Rl4i_0019",
+      "angle_deg": 135.4655362633124,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0014",
+      "target": "Rl4i_0020",
+      "angle_deg": 90.01530460744544,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0014",
+      "target": "Rl4i_0021",
+      "angle_deg": 89.98918751521445,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0014",
+      "target": "Rl4i_0022",
+      "angle_deg": 179.98808920560046,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0015",
+      "target": "Rl4i_0016",
+      "angle_deg": 179.99995304354343,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0015",
+      "target": "Rl4i_0017",
+      "angle_deg": 179.99889625580698,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0015",
+      "target": "Rl4i_0018",
+      "angle_deg": 90.00060514052717,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0015",
+      "target": "Rl4i_0019",
+      "angle_deg": 45.45977468281619,
+      "forward_barrier_mm": 7.399698276944285,
+      "reverse_barrier_mm": 0.791671365264925
+    },
+    {
+      "source": "Rl4i_0015",
+      "target": "Rl4i_0020",
+      "angle_deg": 120.0036667746264,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0015",
+      "target": "Rl4i_0021",
+      "angle_deg": 120.00416071502312,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0015",
+      "target": "Rl4i_0022",
+      "angle_deg": 179.99570246098065,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0016",
+      "target": "Rl4i_0017",
+      "angle_deg": 179.9999621641468,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0016",
+      "target": "Rl4i_0018",
+      "angle_deg": 179.99620061134186,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0016",
+      "target": "Rl4i_0019",
+      "angle_deg": 179.99970555648738,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0016",
+      "target": "Rl4i_0020",
+      "angle_deg": 120.00322291081861,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0016",
+      "target": "Rl4i_0021",
+      "angle_deg": 119.99756779095651,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0016",
+      "target": "Rl4i_0022",
+      "angle_deg": 90.0083270035329,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0017",
+      "target": "Rl4i_0018",
+      "angle_deg": 90.00049876662048,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0017",
+      "target": "Rl4i_0019",
+      "angle_deg": 134.5413290632947,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0017",
+      "target": "Rl4i_0020",
+      "angle_deg": 119.99757215182012,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0017",
+      "target": "Rl4i_0021",
+      "angle_deg": 119.99676033995028,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0017",
+      "target": "Rl4i_0022",
+      "angle_deg": 179.99424306186282,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0018",
+      "target": "Rl4i_0019",
+      "angle_deg": 44.54083059984553,
+      "forward_barrier_mm": 7.766629662233981,
+      "reverse_barrier_mm": 0.5400529127511859
+    },
+    {
+      "source": "Rl4i_0018",
+      "target": "Rl4i_0020",
+      "angle_deg": 179.9991827187846,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0018",
+      "target": "Rl4i_0021",
+      "angle_deg": 179.992477975612,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0018",
+      "target": "Rl4i_0022",
+      "angle_deg": 179.99706582239418,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0019",
+      "target": "Rl4i_0020",
+      "angle_deg": 148.91617819709612,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0019",
+      "target": "Rl4i_0021",
+      "angle_deg": 148.9166910018509,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0019",
+      "target": "Rl4i_0022",
+      "angle_deg": 179.9936900965429,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0020",
+      "target": "Rl4i_0021",
+      "angle_deg": 179.99702611064433,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0020",
+      "target": "Rl4i_0022",
+      "angle_deg": 89.99734323859057,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "Rl4i_0021",
+      "target": "Rl4i_0022",
+      "angle_deg": 89.9996837167236,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    }
+  ],
+  "groups": [
+    [
+      "Rl4i_0001"
+    ],
+    [
+      "Rl4i_0002"
+    ],
+    [
+      "Rl4i_0003"
+    ],
+    [
+      "Rl4i_0004"
+    ],
+    [
+      "Rl4i_0005"
+    ],
+    [
+      "Rl4i_0006"
+    ],
+    [
+      "Rl4i_0007"
+    ],
+    [
+      "Rl4i_0008"
+    ],
+    [
+      "Rl4i_0009"
+    ],
+    [
+      "Rl4i_0010"
+    ],
+    [
+      "Rl4i_0011",
+      "Rl4i_0013"
+    ],
+    [
+      "Rl4i_0012"
+    ],
+    [
+      "Rl4i_0014"
+    ],
+    [
+      "Rl4i_0015"
+    ],
+    [
+      "Rl4i_0016"
+    ],
+    [
+      "Rl4i_0017"
+    ],
+    [
+      "Rl4i_0018"
+    ],
+    [
+      "Rl4i_0019"
+    ],
+    [
+      "Rl4i_0020"
+    ],
+    [
+      "Rl4i_0021"
+    ],
+    [
+      "Rl4i_0022"
+    ]
+  ],
+  "review": [],
+  "interpretation": "Sampled seated shortest-rotation paths; barriers are geometric estimates, not minimum-action proofs."
+}

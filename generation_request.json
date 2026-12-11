@@ -1,5 +1,6 @@
 {
   "sources": [
+    "pose_catalogues/moving/Connector/poses.json",
     "pose_catalogues/moving/Df1a/poses.json",
     "pose_catalogues/moving/Df2i/poses.json",
     "pose_catalogues/moving/Df4a/poses.json",
@@ -18,6 +19,7 @@
     "pose_catalogues/moving/Kl1i/poses.json",
     "pose_catalogues/moving/Kl2a/poses.json",
     "pose_catalogues/moving/Kl4i/poses.json",
+    "pose_catalogues/moving/MetalBracket/poses.json",
     "pose_catalogues/moving/Qf1i/poses.json",
     "pose_catalogues/moving/Qf2a/poses.json",
     "pose_catalogues/moving/Qf4i/poses.json",
@@ -38,7 +40,8 @@
     "pose_catalogues/moving/Rl1a/poses.json",
     "pose_catalogues/moving/Rl2i/poses.json",
     "pose_catalogues/moving/Rl3a/poses.json",
-    "pose_catalogues/moving/Rl4i/poses.json"
+    "pose_catalogues/moving/Rl4i/poses.json",
+    "pose_catalogues/moving/WagoConnector/poses.json"
   ],
   "settings": {
     "output_root": "moving",
@@ -52,6 +55,10 @@
       "roadmap_png",
       "poses_svg",
       "poses_png"
-    ]
+    ],
+    "include_composites": false,
+    "include_members": true,
+    "estimate_capture_intervals": false,
+    "planning_semantics": "pose_to_group"
   }
 }

@@ -1,0 +1,145 @@
+{
+  "source_provenance": {
+    "pose_repository": "https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses",
+    "pose_revision": "99e73c9fd31684beeb1143de1dc4cc8e0bd3f606",
+    "catalogue_path": "Kl4i/catalogue/impulse_10000/moving/catalogue.json",
+    "catalogue_sha256": "06a49b100a9debe8a2940983e1ca866686c047032937d58de90d68b4c791e4b6",
+    "condition": "moving",
+    "classification_method": "geometry-rounded-support-families-v2",
+    "representative_policy": "unchanged published catalogue quaternion",
+    "reference_revision": "37258791c28013ef76321456770de902edf7ae43",
+    "reference_poses_path": "ImpulseTest/Kl4i/reference_poses.json",
+    "reference_poses_sha256": "8d993cd41781c184c2b3886e1c721f1a16aaf3b8537b5efcdecd78a88b66b5f8",
+    "simulator_revision": "01de1c6b63fc62aba4897d75af6a07da26d5af8e",
+    "catalogue_anchors_path": "Kl4i/catalogue/impulse_100/moving/source_poses.json",
+    "catalogue_anchors_sha256": "3b794955d80f4903870e9c8ca8235f14b1384b65fd628662a799824ea42f4bdb",
+    "result_path": "Kl4i/simulations/20261209_impulse_10000/100mm_s",
+    "mesh_path": "Kl4i/Kl4i.stl",
+    "mesh_sha256": "3b1586a009406e6108f590bbe6316004d9a6a18944d92b64d5f2e5acdff6e831",
+    "archive_sha256": "7c4b0676e12535030aba6a509ffa850047cd1d61389da85490888c782b872b06",
+    "raw_trials_sha256": "f0653952cac7df6d387fec8a94b045e0f309a167313f8e997ed4a1ddb0f1851a",
+    "config_sha256": "d58c59bc0a2ac0164bed04bdebc4c738305969038130bd6671e241dd22c79506",
+    "manifest_sha256": "2999be04305eab3969c720bcbad7467a4fbcef2c3f3b9cd1065c91ddc2cd516a",
+    "source_poses_sha256": "651942f210218841a7364e90d17bb06f53d865b54b955bae4ae5dc6407b54368",
+    "group_adapter": "published_groups_with_original_observations-v1"
+  },
+  "groups": [
+    {
+      "id": "G0",
+      "members": [
+        "Kl4i_0001",
+        "Kl4i_0002",
+        "Kl4i_0003",
+        "Kl4i_0005",
+        "Kl4i_0009",
+        "Kl4i_0011",
+        "Kl4i_0013",
+        "Kl4i_0025",
+        "Kl4i_0027",
+        "Kl4i_0042",
+        "Kl4i_0057",
+        "Kl4i_0070",
+        "Kl4i_0074"
+      ],
+      "count": 4679,
+      "frequency_percent": 46.79
+    },
+    {
+      "id": "G1",
+      "members": [
+        "Kl4i_0004",
+        "Kl4i_0007",
+        "Kl4i_0008",
+        "Kl4i_0010",
+        "Kl4i_0012",
+        "Kl4i_0014",
+        "Kl4i_0015",
+        "Kl4i_0020",
+        "Kl4i_0029",
+        "Kl4i_0032",
+        "Kl4i_0035",
+        "Kl4i_0040",
+        "Kl4i_0064",
+        "Kl4i_0067"
+      ],
+      "count": 4654,
+      "frequency_percent": 46.54
+    },
+    {
+      "id": "G2",
+      "members": [
+        "Kl4i_0006",
+        "Kl4i_0043",
+        "Kl4i_0044",
+        "Kl4i_0045",
+        "Kl4i_0046",
+        "Kl4i_0047",
+        "Kl4i_0048",
+        "Kl4i_0049",
+        "Kl4i_0050",
+        "Kl4i_0051",
+        "Kl4i_0052",
+        "Kl4i_0053",
+        "Kl4i_0054",
+        "Kl4i_0055",
+        "Kl4i_0056"
+      ],
+      "count": 134,
+      "frequency_percent": 1.34
+    },
+    {
+      "id": "G3",
+      "members": [
+        "Kl4i_0023",
+        "Kl4i_0024",
+        "Kl4i_0026",
+        "Kl4i_0028",
+        "Kl4i_0030",
+        "Kl4i_0031",
+        "Kl4i_0033",
+        "Kl4i_0034",
+        "Kl4i_0036",
+        "Kl4i_0037",
+        "Kl4i_0038",
+        "Kl4i_0039",
+        "Kl4i_0041"
+      ],
+      "count": 92,
+      "frequency_percent": 0.92
+    },
+    {
+      "id": "G4",
+      "members": [
+        "Kl4i_0016",
+        "Kl4i_0017",
+        "Kl4i_0018",
+        "Kl4i_0019",
+        "Kl4i_0021",
+        "Kl4i_0022",
+        "Kl4i_0065",
+        "Kl4i_0069",
+        "Kl4i_0075"
+      ],
+      "count": 49,
+      "frequency_percent": 0.49
+    },
+    {
+      "id": "G5",
+      "members": [
+        "Kl4i_0058",
+        "Kl4i_0059",
+        "Kl4i_0060",
+        "Kl4i_0061",
+        "Kl4i_0062",
+        "Kl4i_0063",
+        "Kl4i_0066",
+        "Kl4i_0068",
+        "Kl4i_0071",
+        "Kl4i_0072",
+        "Kl4i_0073"
+      ],
+      "count": 35,
+      "frequency_percent": 0.35
+    }
+  ]
+}

@@ -30,7 +30,7 @@ classification:
   main_face_ids:
   - 2
   - 3
-  main_face_min_span_mm: 80.0
+  main_face_min_span_mm: 84.81640349231354
   opposite_x_min_height_mm: 25.0
   robust_barrier_threshold_mm: null
   minimum_csa_score: null
@@ -44,42 +44,43 @@ classification:
       frequency_denominator: all completed drop trials, including unsettled outcomes
       numbering_tie_break: original source ID
       source_file: poses.json
-      source_sha256: 1d0a33c19486355184320b862effe803d48f2f8bde648429cb45ccc0650524b6
-      generated_utc: '2026-11-19T09:24:13.428947+00:00'
+      source_sha256: 807126b26748ee9549fc4b62e4d596324c01183a43f38b5a480028d80217f0b1
+      generated_utc: '2026-12-10T23:46:06.841456+00:00'
       pose_id_mapping:
         Qf1i_0002: 0
-        Qf1i_0005: 1
-        Qf1i_0006: 2
+        Qf1i_0003: 1
+        Qf1i_0004: 2
         Qf1i_0001: 3
-      removed_poses:
-      - source_pose_id: Qf1i_0003
-        frequency_percent: 0.12
-      - source_pose_id: Qf1i_0004
-        frequency_percent: 0.07
+      removed_poses: []
       evaluation_phase: transport
       source_provenance:
         pose_repository: https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses
-        pose_revision: b045887db591ff969b182d4a4ab1e9e14f11ab30
-        catalogue_path: Qf1i/catalogue/grouped_10000/moving/catalogue.json
-        catalogue_sha256: 38984b5ef4587f375333b7ab1a28b55d2863a02af51bf8ec2d74176fa90a28bd
+        pose_revision: 99e73c9fd31684beeb1143de1dc4cc8e0bd3f606
+        catalogue_path: Qf1i/catalogue/impulse_10000/moving/catalogue.json
+        catalogue_sha256: 2d721bd025990b125dc1f0cf781ece42619a8b08ba0b8f57c47628f67582502c
         condition: moving
         classification_method: observed-seated-geodesic-basins-v1
         representative_policy: unchanged published catalogue quaternion
-        catalogue_revision: 0cc7a4a95c9fd472c379700ffded127e32022233
-        simulator_revision: e890ae90998c17bac7e3a67b6dfaf2deea8047b9
-        raw_simulator_revision: 72b1ba08aa9b317804cd60e1e2ae6e636910f3fd
-        builder_sha256: 855796addf0107445fe6fa3897f30b61c0b718537412d2fae5ff0f9763a5756e
-        run_dir: Qf1i/simulations/20261107_10000/100mm_s
-        archive_path: Qf1i/simulations/20261107_10000/100mm_s/simulation_results.tar.xz
-        archive_sha256: 1bbb3a9b758c6075f75c75f416908f9d8e31233f7b83616d38ec3e6035285129
-        raw_trials_sha256: 72f916302a55cd75f9364e75be7fab08049bd7d0d0f751437230880bba2b8469
+        reference_revision: 37258791c28013ef76321456770de902edf7ae43
+        reference_poses_path: ImpulseTest/Qf1i/reference_poses.json
+        reference_poses_sha256: 5663d07cac69ac03dbaa91bf0a658b3779f046f9660ed6dd5e63e6d605ea7c36
+        simulator_revision: 01de1c6b63fc62aba4897d75af6a07da26d5af8e
+        catalogue_anchors_path: Qf1i/catalogue/impulse_100/moving/source_poses.json
+        catalogue_anchors_sha256: d59692794a2c37234aeb3831ad4929dfaf9d52ac73eff664fd59ec1143a54b29
+        result_path: Qf1i/simulations/20261209_impulse_10000/100mm_s
         mesh_path: Qf1i/Qf1i.stl
         mesh_sha256: 6c91ddc3f0da826cbbce9e657ee3fcc39f394adf7eaabd5bcde3419747008266
-        manifest_sha256: 9a65f8bdec60b53572dbcd0f1b5139560f280c93bbd9fdd3b0a08110b37b00d8
-        config_sha256: abb1a0ab7b1acc324a1f6830d2d91c8d50b6122dd4001c037f1120f841f72ff5
-        archive_checksums_sha256: ea06e7c80cf35e5f8ef76d662f83b968231d4b6259e72558473d8c86014e1cec
+        archive_sha256: 089ae33dd2e8d1e742fb56d891c389834aac07c23f1b1b065ee47f5697a17432
+        raw_trials_sha256: 254fdeea01adf8f25584a7b51be67a782d9afa305f3fe2ca6071ac58e694d861
+        config_sha256: d8675ae463ab1aae0c22112e728a1e04ae1f9e05f3dacad4cfc8d1379bf27d6e
+        manifest_sha256: 8cc66b830dd963eb9eba67d726021b3424f785157811de3795506231120cd7e2
+        source_poses_sha256: 8d7c21897be8a614c6041bc9a0ab3dbcb9fb406891f414d64a158d750a6b93b5
+        group_adapter: published_groups_with_original_observations-v1
 poses:
 - id: 0
+  group_id: 0
+  group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+  pose_key: Qf1i:pose:Qf1i_0002
   original_catalog_pose_id: 0
   equivalent_catalog_pose_ids:
   - 0
@@ -89,12 +90,12 @@ poses:
   planner_role: stable_target
   classification_basis: observed_simulation
   orientation_quaternion_xyzw:
-  - 5.391149454929803e-06
-  - -0.7070645077842636
-  - -0.7071490520208675
-  - -5.359215286289775e-06
-  observed_count: 2649
-  observed_frequency_percent: 26.49
+  - 9.875694961207378e-05
+  - -0.7071008130164301
+  - -0.7071127397899266
+  - 6.0871602096386766e-05
+  observed_count: 2664
+  observed_frequency_percent: 26.64
   rocking_barrier_mm: null
   csa_stability_index: null
   cad_status: provisional
@@ -108,21 +109,24 @@ poses:
     main_face_on_floor: false
     main_face_on_wall: true
 - id: 1
+  group_id: 1
+  group_key: Qf1i:group:1:280832da57119d866f32
+  pose_key: Qf1i:pose:Qf1i_0003
   original_catalog_pose_id: 1
   equivalent_catalog_pose_ids:
   - 1
   source_pose_ids:
-  - Qf1i_0005
+  - Qf1i_0003
   stability: robust
   planner_role: stable_target
   classification_basis: observed_simulation
   orientation_quaternion_xyzw:
-  - 1.5871357024484193e-05
-  - 0.7071001104108025
-  - -0.7071134516738941
-  - 8.183061383768881e-06
-  observed_count: 2591
-  observed_frequency_percent: 25.91
+  - -3.22910768125048e-05
+  - 0.7071053551318355
+  - -0.7071082063706638
+  - 1.3580505107376417e-05
+  observed_count: 2587
+  observed_frequency_percent: 25.87
   rocking_barrier_mm: null
   csa_stability_index: null
   cad_status: provisional
@@ -136,21 +140,24 @@ poses:
     main_face_on_floor: false
     main_face_on_wall: true
 - id: 2
+  group_id: 2
+  group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+  pose_key: Qf1i:pose:Qf1i_0004
   original_catalog_pose_id: 2
   equivalent_catalog_pose_ids:
   - 2
   source_pose_ids:
-  - Qf1i_0006
+  - Qf1i_0004
   stability: robust
   planner_role: stable_target
   classification_basis: observed_simulation
   orientation_quaternion_xyzw:
-  - -6.247835238060163e-07
-  - 6.422271300404066e-06
-  - 8.537695263607037e-05
-  - -0.99999999633457
-  observed_count: 2498
-  observed_frequency_percent: 24.98
+  - -1.1458691235755047e-05
+  - -1.6398717408213132e-05
+  - -1.126111532009181e-05
+  - -0.999999999736484
+  observed_count: 2494
+  observed_frequency_percent: 24.94
   rocking_barrier_mm: null
   csa_stability_index: null
   cad_status: provisional
@@ -164,6 +171,9 @@ poses:
     main_face_on_floor: true
     main_face_on_wall: false
 - id: 3
+  group_id: 3
+  group_key: Qf1i:group:3:268cae743ecc8e9df028
+  pose_key: Qf1i:pose:Qf1i_0001
   original_catalog_pose_id: 3
   equivalent_catalog_pose_ids:
   - 3
@@ -173,10 +183,10 @@ poses:
   planner_role: stable_target
   classification_basis: observed_simulation
   orientation_quaternion_xyzw:
-  - 0.9999999988677551
-  - -2.9953781760382184e-05
-  - 1.7013222299290156e-05
-  - -3.283003128601303e-05
+  - 0.9999999994857665
+  - -2.093652165202255e-05
+  - -1.816362267882401e-05
+  - -1.613108656850493e-05
   observed_count: 2234
   observed_frequency_percent: 22.34
   rocking_barrier_mm: null
@@ -192,7 +202,7 @@ poses:
     main_face_on_floor: true
     main_face_on_wall: false
 transitions:
-- id: a0:0->1:wall_main_pos_x
+- id: pose:Qf1i_0002->Qf1i_0003:wall_main_pos_x
   from_pose: 0
   to_pose: 1
   directed: true
@@ -205,7 +215,7 @@ transitions:
     - 0.0
     - 0.0
     direction: positive
-    commanded_angle_deg: 179.99206848309322
+    commanded_angle_deg: 179.99880283099645
     impulse_cost: 1
     surface_requirement: main_face_on_wall
     additional_requirement: null
@@ -218,7 +228,7 @@ transitions:
     target_barrier_score: null
     passive_escape_barrier_mm: null
     passive_saddle_angle_deg: null
-    axis_error_deg: 0.001443797375285388
+    axis_error_deg: 0.008361854827324405
     passive_settling_via_catalog_pose_ids: []
   experimental:
     status: untested
@@ -227,7 +237,7 @@ transitions:
     empirical_success_rate: null
     difficulty_rating: null
     notes: ''
-- id: a1:0->1:free_z
+- id: pose:Qf1i_0002->Qf1i_0003:free_z
   from_pose: 0
   to_pose: 1
   directed: true
@@ -240,7 +250,7 @@ transitions:
     - 0.0
     - 1.0
     direction: positive
-    commanded_angle_deg: 179.9993745663414
+    commanded_angle_deg: 179.99078244033808
     impulse_cost: 1
     surface_requirement: null
     additional_requirement: null
@@ -253,7 +263,7 @@ transitions:
     target_barrier_score: null
     passive_escape_barrier_mm: null
     passive_saddle_angle_deg: null
-    axis_error_deg: 0.0032109314485741507
+    axis_error_deg: 0.0008594545391802703
     passive_settling_via_catalog_pose_ids: []
   experimental:
     status: untested
@@ -262,7 +272,7 @@ transitions:
     empirical_success_rate: null
     difficulty_rating: null
     notes: ''
-- id: a2:0->2:wall_main_pos_x
+- id: pose:Qf1i_0002->Qf1i_0004:wall_main_pos_x
   from_pose: 0
   to_pose: 2
   directed: true
@@ -275,7 +285,7 @@ transitions:
     - 0.0
     - 0.0
     direction: positive
-    commanded_angle_deg: 89.99322144850595
+    commanded_angle_deg: 90.00034760623036
     impulse_cost: 1
     surface_requirement: main_face_on_wall
     additional_requirement: null
@@ -288,7 +298,7 @@ transitions:
     target_barrier_score: null
     passive_escape_barrier_mm: null
     passive_saddle_angle_deg: null
-    axis_error_deg: 0.006323683026201018
+    axis_error_deg: 0.010919094161776773
     passive_settling_via_catalog_pose_ids: []
   experimental:
     status: untested
@@ -297,7 +307,7 @@ transitions:
     empirical_success_rate: null
     difficulty_rating: null
     notes: ''
-- id: a3:0->3:wall_main_neg_x
+- id: pose:Qf1i_0002->Qf1i_0001:wall_main_neg_x
   from_pose: 0
   to_pose: 3
   directed: true
@@ -310,7 +320,7 @@ transitions:
     - 0.0
     - 0.0
     direction: negative
-    commanded_angle_deg: -90.00308852823433
+    commanded_angle_deg: -89.99911889286689
     impulse_cost: 1
     surface_requirement: main_face_on_wall
     additional_requirement: main_face_min_span_above_threshold
@@ -323,7 +333,7 @@ transitions:
     target_barrier_score: null
     passive_escape_barrier_mm: null
     passive_saddle_angle_deg: null
-    axis_error_deg: 0.003341424642954317
+    axis_error_deg: 0.008593632847937419
     passive_settling_via_catalog_pose_ids: []
   experimental:
     status: untested
@@ -332,7 +342,7 @@ transitions:
     empirical_success_rate: null
     difficulty_rating: null
     notes: ''
-- id: a4:1->0:wall_main_neg_x
+- id: pose:Qf1i_0003->Qf1i_0002:wall_main_neg_x
   from_pose: 1
   to_pose: 0
   directed: true
@@ -345,7 +355,7 @@ transitions:
     - 0.0
     - 0.0
     direction: negative
-    commanded_angle_deg: -179.99206848309322
+    commanded_angle_deg: -179.99880283099645
     impulse_cost: 1
     surface_requirement: main_face_on_wall
     additional_requirement: main_face_min_span_above_threshold
@@ -358,7 +368,7 @@ transitions:
     target_barrier_score: null
     passive_escape_barrier_mm: null
     passive_saddle_angle_deg: null
-    axis_error_deg: 0.001443797375285388
+    axis_error_deg: 0.008361854827324405
     passive_settling_via_catalog_pose_ids: []
   experimental:
     status: untested
@@ -367,7 +377,7 @@ transitions:
     empirical_success_rate: null
     difficulty_rating: null
     notes: ''
-- id: a5:1->0:free_z
+- id: pose:Qf1i_0003->Qf1i_0002:free_z
   from_pose: 1
   to_pose: 0
   directed: true
@@ -380,7 +390,7 @@ transitions:
     - 0.0
     - 1.0
     direction: negative
-    commanded_angle_deg: -179.9993745663414
+    commanded_angle_deg: -179.99078244033808
     impulse_cost: 1
     surface_requirement: null
     additional_requirement: null
@@ -393,7 +403,7 @@ transitions:
     target_barrier_score: null
     passive_escape_barrier_mm: null
     passive_saddle_angle_deg: null
-    axis_error_deg: 0.0032109314485741507
+    axis_error_deg: 0.0008594545391802703
     passive_settling_via_catalog_pose_ids: []
   experimental:
     status: untested
@@ -402,7 +412,7 @@ transitions:
     empirical_success_rate: null
     difficulty_rating: null
     notes: ''
-- id: a6:1->2:wall_main_neg_x
+- id: pose:Qf1i_0003->Qf1i_0004:wall_main_neg_x
   from_pose: 1
   to_pose: 2
   directed: true
@@ -415,7 +425,7 @@ transitions:
     - 0.0
     - 0.0
     direction: negative
-    commanded_angle_deg: -89.99884791795193
+    commanded_angle_deg: -89.99845588157791
     impulse_cost: 1
     surface_requirement: main_face_on_wall
     additional_requirement: main_face_min_span_above_threshold
@@ -428,7 +438,7 @@ transitions:
     target_barrier_score: null
     passive_escape_barrier_mm: null
     passive_saddle_angle_deg: null
-    axis_error_deg: 0.008296643761722945
+    axis_error_deg: 0.0023721258420321785
     passive_settling_via_catalog_pose_ids: []
   experimental:
     status: untested
@@ -437,7 +447,7 @@ transitions:
     empirical_success_rate: null
     difficulty_rating: null
     notes: ''
-- id: a7:1->3:wall_main_pos_x
+- id: pose:Qf1i_0003->Qf1i_0001:wall_main_pos_x
   from_pose: 1
   to_pose: 3
   directed: true
@@ -450,7 +460,7 @@ transitions:
     - 0.0
     - 0.0
     direction: positive
-    commanded_angle_deg: 90.00484305324002
+    commanded_angle_deg: 90.00207978173158
     impulse_cost: 1
     surface_requirement: main_face_on_wall
     additional_requirement: null
@@ -463,7 +473,7 @@ transitions:
     target_barrier_score: null
     passive_escape_barrier_mm: null
     passive_saddle_angle_deg: null
-    axis_error_deg: 0.0020997715375163533
+    axis_error_deg: 0.004947090298628282
     passive_settling_via_catalog_pose_ids: []
   experimental:
     status: untested
@@ -472,7 +482,7 @@ transitions:
     empirical_success_rate: null
     difficulty_rating: null
     notes: ''
-- id: a8:2->0:floor_main_neg_x
+- id: pose:Qf1i_0004->Qf1i_0002:floor_main_neg_x
   from_pose: 2
   to_pose: 0
   directed: true
@@ -485,7 +495,7 @@ transitions:
     - 0.0
     - 0.0
     direction: negative
-    commanded_angle_deg: -89.99322144850595
+    commanded_angle_deg: -90.00034760623036
     impulse_cost: 1
     surface_requirement: main_face_on_floor
     additional_requirement: null
@@ -498,7 +508,7 @@ transitions:
     target_barrier_score: null
     passive_escape_barrier_mm: null
     passive_saddle_angle_deg: null
-    axis_error_deg: 0.006323683026201018
+    axis_error_deg: 0.010919094161776773
     passive_settling_via_catalog_pose_ids: []
   experimental:
     status: untested
@@ -507,7 +517,7 @@ transitions:
     empirical_success_rate: null
     difficulty_rating: null
     notes: ''
-- id: a9:2->1:floor_main_pos_x
+- id: pose:Qf1i_0004->Qf1i_0003:floor_main_pos_x
   from_pose: 2
   to_pose: 1
   directed: true
@@ -520,7 +530,7 @@ transitions:
     - 0.0
     - 0.0
     direction: positive
-    commanded_angle_deg: 89.99884791795192
+    commanded_angle_deg: 89.9984558815779
     impulse_cost: 1
     surface_requirement: main_face_on_floor
     additional_requirement: main_face_min_span_above_threshold
@@ -533,7 +543,7 @@ transitions:
     target_barrier_score: null
     passive_escape_barrier_mm: null
     passive_saddle_angle_deg: null
-    axis_error_deg: 0.008296643805652119
+    axis_error_deg: 0.0023721258420321785
     passive_settling_via_catalog_pose_ids: []
   experimental:
     status: untested
@@ -542,7 +552,7 @@ transitions:
     empirical_success_rate: null
     difficulty_rating: null
     notes: ''
-- id: a10:2->3:floor_main_neg_x
+- id: pose:Qf1i_0004->Qf1i_0001:floor_main_neg_x
   from_pose: 2
   to_pose: 3
   directed: true
@@ -555,7 +565,7 @@ transitions:
     - 0.0
     - 0.0
     direction: negative
-    commanded_angle_deg: -179.99630940605886
+    commanded_angle_deg: -179.99946452015243
     impulse_cost: 1
     surface_requirement: main_face_on_floor
     additional_requirement: null
@@ -568,7 +578,7 @@ transitions:
     target_barrier_score: null
     passive_escape_barrier_mm: null
     passive_saddle_angle_deg: null
-    axis_error_deg: 0.006742990215542546
+    axis_error_deg: 0.0020564027562466653
     passive_settling_via_catalog_pose_ids: []
   experimental:
     status: untested
@@ -577,7 +587,7 @@ transitions:
     empirical_success_rate: null
     difficulty_rating: null
     notes: ''
-- id: a11:2->3:free_y
+- id: pose:Qf1i_0004->Qf1i_0001:free_y
   from_pose: 2
   to_pose: 3
   directed: true
@@ -589,8 +599,8 @@ transitions:
     - 0.0
     - 1.0
     - 0.0
-    direction: positive
-    commanded_angle_deg: 179.9987866854671
+    direction: negative
+    commanded_angle_deg: -179.99979780506024
     impulse_cost: 1
     surface_requirement: null
     additional_requirement: null
@@ -603,7 +613,7 @@ transitions:
     target_barrier_score: null
     passive_escape_barrier_mm: null
     passive_saddle_angle_deg: null
-    axis_error_deg: 0.006880376738915743
+    axis_error_deg: 0.0016751652497032962
     passive_settling_via_catalog_pose_ids: []
   experimental:
     status: untested
@@ -612,7 +622,7 @@ transitions:
     empirical_success_rate: null
     difficulty_rating: null
     notes: ''
-- id: a12:3->0:floor_main_pos_x
+- id: pose:Qf1i_0001->Qf1i_0002:floor_main_pos_x
   from_pose: 3
   to_pose: 0
   directed: true
@@ -625,7 +635,7 @@ transitions:
     - 0.0
     - 0.0
     direction: positive
-    commanded_angle_deg: 90.00308852823433
+    commanded_angle_deg: 89.99911889286689
     impulse_cost: 1
     surface_requirement: main_face_on_floor
     additional_requirement: main_face_min_span_above_threshold
@@ -638,7 +648,7 @@ transitions:
     target_barrier_score: null
     passive_escape_barrier_mm: null
     passive_saddle_angle_deg: null
-    axis_error_deg: 0.003341424642954317
+    axis_error_deg: 0.008593632847937419
     passive_settling_via_catalog_pose_ids: []
   experimental:
     status: untested
@@ -647,7 +657,7 @@ transitions:
     empirical_success_rate: null
     difficulty_rating: null
     notes: ''
-- id: a13:3->1:floor_main_neg_x
+- id: pose:Qf1i_0001->Qf1i_0003:floor_main_neg_x
   from_pose: 3
   to_pose: 1
   directed: true
@@ -660,7 +670,7 @@ transitions:
     - 0.0
     - 0.0
     direction: negative
-    commanded_angle_deg: -90.00484305324002
+    commanded_angle_deg: -90.00207978173158
     impulse_cost: 1
     surface_requirement: main_face_on_floor
     additional_requirement: null
@@ -673,7 +683,7 @@ transitions:
     target_barrier_score: null
     passive_escape_barrier_mm: null
     passive_saddle_angle_deg: null
-    axis_error_deg: 0.0020997715375163533
+    axis_error_deg: 0.004947090298628282
     passive_settling_via_catalog_pose_ids: []
   experimental:
     status: untested
@@ -682,7 +692,7 @@ transitions:
     empirical_success_rate: null
     difficulty_rating: null
     notes: ''
-- id: a14:3->2:floor_main_pos_x
+- id: pose:Qf1i_0001->Qf1i_0004:floor_main_pos_x
   from_pose: 3
   to_pose: 2
   directed: true
@@ -695,7 +705,7 @@ transitions:
     - 0.0
     - 0.0
     direction: positive
-    commanded_angle_deg: 179.99630940605886
+    commanded_angle_deg: 179.99946452015243
     impulse_cost: 1
     surface_requirement: main_face_on_floor
     additional_requirement: main_face_min_span_above_threshold
@@ -708,7 +718,7 @@ transitions:
     target_barrier_score: null
     passive_escape_barrier_mm: null
     passive_saddle_angle_deg: null
-    axis_error_deg: 0.006742990215542546
+    axis_error_deg: 0.0020564027562466653
     passive_settling_via_catalog_pose_ids: []
   experimental:
     status: untested
@@ -717,7 +727,7 @@ transitions:
     empirical_success_rate: null
     difficulty_rating: null
     notes: ''
-- id: a15:3->2:free_y
+- id: pose:Qf1i_0001->Qf1i_0004:free_y
   from_pose: 3
   to_pose: 2
   directed: true
@@ -729,8 +739,8 @@ transitions:
     - 0.0
     - 1.0
     - 0.0
-    direction: negative
-    commanded_angle_deg: -179.9987866854671
+    direction: positive
+    commanded_angle_deg: 179.99979780506024
     impulse_cost: 1
     surface_requirement: null
     additional_requirement: null
@@ -743,7 +753,7 @@ transitions:
     target_barrier_score: null
     passive_escape_barrier_mm: null
     passive_saddle_angle_deg: null
-    axis_error_deg: 0.006880376738915743
+    axis_error_deg: 0.0016751652497032962
     passive_settling_via_catalog_pose_ids: []
   experimental:
     status: untested
@@ -753,3 +763,4683 @@ transitions:
     difficulty_rating: null
     notes: ''
 generation: *id001
+planning_semantics: pose_to_group
+pose_group_transfers:
+- &id126
+  source: 3
+  target: 0
+  edge_id: pose-group:092cb8e11ef69ca9c204
+  witnesses:
+  - landing_model: observed_endpoint
+    landing_error_deg: 0.012185083733301705
+    endpoint_error_deg: 0.012185083733301705
+    settling_segments: []
+    possible_outcomes:
+    - member_id: Qf1i_0002
+      group_id: 0
+      retained: true
+    source_member_id: Qf1i_0001
+    target_member_id: Qf1i_0002
+    commands: &id002
+    - axis: x
+      actuation: x
+      signed_angle_deg: 90.0
+      start_quaternion_xyzw: &id003
+      - -0.9999999994857665
+      - 2.093652165202255e-05
+      - 1.816362267882401e-05
+      - 1.613108656850493e-05
+      end_quaternion_xyzw: &id004
+      - -0.707095374422229
+      - 1.960735667493903e-06
+      - 2.7647977201714344e-05
+      - 0.7071181872236301
+    is_composite: false
+  commands: *id002
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X +90°
+  cartesian_preferred: true
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+  target_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+  source_member_ids:
+  - Qf1i_0001
+  possible_target_member_ids:
+  - Qf1i_0002
+  source_group_member_ids:
+  - Qf1i_0001
+  target_group_member_ids:
+  - Qf1i_0002
+  preview_source_member_id: Qf1i_0001
+  preview_target_member_id: Qf1i_0002
+  actuation_count: 1
+  total_absolute_angle_deg: 90.0
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: 90.0
+    start_quaternion_xyzw: *id003
+    end_quaternion_xyzw: *id004
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 0
+  - 1
+  - 90.0
+  - 0
+  prior_group_transfer_id: group:3->0:87c61a29bebe462bbb01
+  source_pose_specific: true
+  source_group_id: 3
+  target_group_id: 0
+  applicable_source_pose_ids: &id166
+  - 3
+  accepted_target_pose_ids: &id029
+  - 0
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 3
+- &id127
+  source: 1
+  target: 3
+  edge_id: pose-group:300b0788f92091b637c5
+  witnesses:
+  - landing_model: observed_endpoint
+    landing_error_deg: 0.00729888928785376
+    endpoint_error_deg: 0.00729888928785376
+    settling_segments: []
+    possible_outcomes:
+    - member_id: Qf1i_0001
+      group_id: 3
+      retained: true
+    source_member_id: Qf1i_0003
+    target_member_id: Qf1i_0001
+    commands: &id005
+    - axis: x
+      actuation: x
+      signed_angle_deg: 90.0
+      start_quaternion_xyzw: &id006
+      - -3.22910768125048e-05
+      - 0.7071053551318355
+      - -0.7071082063706638
+      - 1.3580505107376417e-05
+      end_quaternion_xyzw: &id007
+      - -1.3230372132573422e-05
+      - 0.9999999993843958
+      - -2.0161303103116697e-06
+      - 3.243610663930223e-05
+    is_composite: false
+  commands: *id005
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X +90°
+  cartesian_preferred: true
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:1:280832da57119d866f32
+  target_group_key: Qf1i:group:3:268cae743ecc8e9df028
+  source_member_ids:
+  - Qf1i_0003
+  possible_target_member_ids:
+  - Qf1i_0001
+  source_group_member_ids:
+  - Qf1i_0003
+  target_group_member_ids:
+  - Qf1i_0001
+  preview_source_member_id: Qf1i_0003
+  preview_target_member_id: Qf1i_0001
+  actuation_count: 1
+  total_absolute_angle_deg: 90.0
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: 90.0
+    start_quaternion_xyzw: *id006
+    end_quaternion_xyzw: *id007
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 0
+  - 1
+  - 90.0
+  - 0
+  prior_group_transfer_id: group:1->3:f4af8de41628a519add2
+  source_pose_specific: true
+  source_group_id: 1
+  target_group_id: 3
+  applicable_source_pose_ids: &id167
+  - 1
+  accepted_target_pose_ids: &id021
+  - 3
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 1
+- &id128
+  source: 3
+  target: 1
+  edge_id: pose-group:393c1e14258e05dd6582
+  witnesses:
+  - landing_model: observed_endpoint
+    landing_error_deg: 0.007298889287864129
+    endpoint_error_deg: 0.007298889287864129
+    settling_segments: []
+    possible_outcomes:
+    - member_id: Qf1i_0003
+      group_id: 1
+      retained: true
+    source_member_id: Qf1i_0001
+    target_member_id: Qf1i_0003
+    commands: &id008
+    - axis: x
+      actuation: x
+      signed_angle_deg: -90.0
+      start_quaternion_xyzw: &id009
+      - -0.9999999994857665
+      - 2.093652165202255e-05
+      - 1.816362267882401e-05
+      - 1.613108656850493e-05
+      end_quaternion_xyzw: &id010
+      - 0.7071181872236301
+      - -2.7647977201714344e-05
+      - 1.960735667493903e-06
+      - 0.707095374422229
+    is_composite: false
+  commands: *id008
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X -90°
+  cartesian_preferred: true
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+  target_group_key: Qf1i:group:1:280832da57119d866f32
+  source_member_ids:
+  - Qf1i_0001
+  possible_target_member_ids:
+  - Qf1i_0003
+  source_group_member_ids:
+  - Qf1i_0001
+  target_group_member_ids:
+  - Qf1i_0003
+  preview_source_member_id: Qf1i_0001
+  preview_target_member_id: Qf1i_0003
+  actuation_count: 1
+  total_absolute_angle_deg: 90.0
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: -90.0
+    start_quaternion_xyzw: *id009
+    end_quaternion_xyzw: *id010
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 0
+  - 1
+  - 90.0
+  - 0
+  prior_group_transfer_id: group:3->1:e191f113899e117fa658
+  source_pose_specific: true
+  source_group_id: 3
+  target_group_id: 1
+  applicable_source_pose_ids: &id168
+  - 3
+  accepted_target_pose_ids: &id025
+  - 1
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 3
+- &id129
+  source: 1
+  target: 2
+  edge_id: pose-group:3f07c3793e6b014a07af
+  witnesses:
+  - landing_model: observed_endpoint
+    landing_error_deg: 0.003692981459974448
+    endpoint_error_deg: 0.003692981459974448
+    settling_segments: []
+    possible_outcomes:
+    - member_id: Qf1i_0004
+      group_id: 2
+      retained: true
+    source_member_id: Qf1i_0003
+    target_member_id: Qf1i_0004
+    commands: &id011
+    - axis: x
+      actuation: x
+      signed_angle_deg: -90.0
+      start_quaternion_xyzw: &id012
+      - -3.22910768125048e-05
+      - 0.7071053551318355
+      - -0.7071082063706638
+      - 1.3580505107376417e-05
+      end_quaternion_xyzw: &id013
+      - 3.243610663930223e-05
+      - 2.0161303103116697e-06
+      - 0.9999999993843958
+      - 1.3230372132573422e-05
+    is_composite: false
+  commands: *id011
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X -90°
+  cartesian_preferred: true
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:1:280832da57119d866f32
+  target_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+  source_member_ids:
+  - Qf1i_0003
+  possible_target_member_ids:
+  - Qf1i_0004
+  source_group_member_ids:
+  - Qf1i_0003
+  target_group_member_ids:
+  - Qf1i_0004
+  preview_source_member_id: Qf1i_0003
+  preview_target_member_id: Qf1i_0004
+  actuation_count: 1
+  total_absolute_angle_deg: 90.0
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: -90.0
+    start_quaternion_xyzw: *id012
+    end_quaternion_xyzw: *id013
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 0
+  - 1
+  - 90.0
+  - 0
+  prior_group_transfer_id: group:1->2:60f96e7d3197da8677ba
+  source_pose_specific: true
+  source_group_id: 1
+  target_group_id: 2
+  applicable_source_pose_ids: &id169
+  - 1
+  accepted_target_pose_ids: &id017
+  - 2
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 1
+- &id130
+  source: 0
+  target: 2
+  edge_id: pose-group:4a0cff90a65a88178317
+  witnesses:
+  - landing_model: observed_endpoint
+    landing_error_deg: 0.015445866359822242
+    endpoint_error_deg: 0.015445866359822242
+    settling_segments: []
+    possible_outcomes:
+    - member_id: Qf1i_0004
+      group_id: 2
+      retained: true
+    source_member_id: Qf1i_0002
+    target_member_id: Qf1i_0004
+    commands: &id014
+    - axis: x
+      actuation: x
+      signed_angle_deg: 90.0
+      start_quaternion_xyzw: &id015
+      - 9.875694961207378e-05
+      - -0.7071008130164302
+      - -0.7071127397899267
+      - 6.0871602096386766e-05
+      end_quaternion_xyzw: &id016
+      - -0.00011287443138403988
+      - -8.433502417082293e-06
+      - 0.9999999932352945
+      - 2.6788986135951206e-05
+    is_composite: false
+  commands: *id014
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X +90°
+  cartesian_preferred: true
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+  target_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+  source_member_ids:
+  - Qf1i_0002
+  possible_target_member_ids:
+  - Qf1i_0004
+  source_group_member_ids:
+  - Qf1i_0002
+  target_group_member_ids:
+  - Qf1i_0004
+  preview_source_member_id: Qf1i_0002
+  preview_target_member_id: Qf1i_0004
+  actuation_count: 1
+  total_absolute_angle_deg: 90.0
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: 90.0
+    start_quaternion_xyzw: *id015
+    end_quaternion_xyzw: *id016
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 0
+  - 1
+  - 90.0
+  - 0
+  prior_group_transfer_id: group:0->2:e6bdf6fa558e772e22a1
+  source_pose_specific: true
+  source_group_id: 0
+  target_group_id: 2
+  applicable_source_pose_ids: &id170
+  - 0
+  accepted_target_pose_ids: *id017
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 0
+- &id131
+  source: 0
+  target: 3
+  edge_id: pose-group:60f892617afe0d110837
+  witnesses:
+  - landing_model: observed_endpoint
+    landing_error_deg: 0.012185083733295111
+    endpoint_error_deg: 0.012185083733295111
+    settling_segments: []
+    possible_outcomes:
+    - member_id: Qf1i_0001
+      group_id: 3
+      retained: true
+    source_member_id: Qf1i_0002
+    target_member_id: Qf1i_0001
+    commands: &id018
+    - axis: x
+      actuation: x
+      signed_angle_deg: -90.0
+      start_quaternion_xyzw: &id019
+      - 9.875694961207378e-05
+      - -0.7071008130164302
+      - -0.7071127397899267
+      - 6.0871602096386766e-05
+      end_quaternion_xyzw: &id020
+      - 2.6788986135951206e-05
+      - -0.9999999932352945
+      - -8.433502417082293e-06
+      - 0.00011287443138403988
+    is_composite: false
+  commands: *id018
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X -90°
+  cartesian_preferred: true
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+  target_group_key: Qf1i:group:3:268cae743ecc8e9df028
+  source_member_ids:
+  - Qf1i_0002
+  possible_target_member_ids:
+  - Qf1i_0001
+  source_group_member_ids:
+  - Qf1i_0002
+  target_group_member_ids:
+  - Qf1i_0001
+  preview_source_member_id: Qf1i_0002
+  preview_target_member_id: Qf1i_0001
+  actuation_count: 1
+  total_absolute_angle_deg: 90.0
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: -90.0
+    start_quaternion_xyzw: *id019
+    end_quaternion_xyzw: *id020
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 0
+  - 1
+  - 90.0
+  - 0
+  prior_group_transfer_id: group:0->3:266e1a7a6410fd2bda58
+  source_pose_specific: true
+  source_group_id: 0
+  target_group_id: 3
+  applicable_source_pose_ids: &id171
+  - 0
+  accepted_target_pose_ids: *id021
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 0
+- &id132
+  source: 2
+  target: 1
+  edge_id: pose-group:8a5334a5fcd7ebf17ee3
+  witnesses:
+  - landing_model: observed_endpoint
+    landing_error_deg: 0.00369298145998417
+    endpoint_error_deg: 0.00369298145998417
+    settling_segments: []
+    possible_outcomes:
+    - member_id: Qf1i_0003
+      group_id: 1
+      retained: true
+    source_member_id: Qf1i_0004
+    target_member_id: Qf1i_0003
+    commands: &id022
+    - axis: x
+      actuation: x
+      signed_angle_deg: 90.0
+      start_quaternion_xyzw: &id023
+      - 1.1458691235755047e-05
+      - 1.6398717408213132e-05
+      - 1.126111532009181e-05
+      - 0.999999999736484
+      end_quaternion_xyzw: &id024
+      - 0.7071148835184898
+      - 3.632833275548752e-06
+      - 1.9558455288670027e-05
+      - 0.7070986784819372
+    is_composite: false
+  commands: *id022
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X +90°
+  cartesian_preferred: true
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+  target_group_key: Qf1i:group:1:280832da57119d866f32
+  source_member_ids:
+  - Qf1i_0004
+  possible_target_member_ids:
+  - Qf1i_0003
+  source_group_member_ids:
+  - Qf1i_0004
+  target_group_member_ids:
+  - Qf1i_0003
+  preview_source_member_id: Qf1i_0004
+  preview_target_member_id: Qf1i_0003
+  actuation_count: 1
+  total_absolute_angle_deg: 90.0
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: 90.0
+    start_quaternion_xyzw: *id023
+    end_quaternion_xyzw: *id024
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 0
+  - 1
+  - 90.0
+  - 0
+  prior_group_transfer_id: group:2->1:29b42e3507e10f35b5cb
+  source_pose_specific: true
+  source_group_id: 2
+  target_group_id: 1
+  applicable_source_pose_ids: &id172
+  - 2
+  accepted_target_pose_ids: *id025
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 2
+- &id133
+  source: 2
+  target: 0
+  edge_id: pose-group:b0bb8776061012759359
+  witnesses:
+  - landing_model: observed_endpoint
+    landing_error_deg: 0.01544586635982625
+    endpoint_error_deg: 0.01544586635982625
+    settling_segments: []
+    possible_outcomes:
+    - member_id: Qf1i_0002
+      group_id: 0
+      retained: true
+    source_member_id: Qf1i_0004
+    target_member_id: Qf1i_0002
+    commands: &id026
+    - axis: x
+      actuation: x
+      signed_angle_deg: -90.0
+      start_quaternion_xyzw: &id027
+      - 1.1458691235755047e-05
+      - 1.6398717408213132e-05
+      - 1.126111532009181e-05
+      - 0.999999999736484
+      end_quaternion_xyzw: &id028
+      - -0.7070986784819372
+      - 1.9558455288670027e-05
+      - -3.632833275548752e-06
+      - 0.7071148835184898
+    is_composite: false
+  commands: *id026
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X -90°
+  cartesian_preferred: true
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+  target_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+  source_member_ids:
+  - Qf1i_0004
+  possible_target_member_ids:
+  - Qf1i_0002
+  source_group_member_ids:
+  - Qf1i_0004
+  target_group_member_ids:
+  - Qf1i_0002
+  preview_source_member_id: Qf1i_0004
+  preview_target_member_id: Qf1i_0002
+  actuation_count: 1
+  total_absolute_angle_deg: 90.0
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: -90.0
+    start_quaternion_xyzw: *id027
+    end_quaternion_xyzw: *id028
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 0
+  - 1
+  - 90.0
+  - 0
+  prior_group_transfer_id: group:2->0:d90777d0e47cea5bd85c
+  source_pose_specific: true
+  source_group_id: 2
+  target_group_id: 0
+  applicable_source_pose_ids: &id173
+  - 2
+  accepted_target_pose_ids: *id029
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 2
+- &id134
+  source: 1
+  target: 0
+  edge_id: pose-group:17266e9f1ec1225793fc
+  witnesses:
+  - landing_model: observed_endpoint
+    landing_error_deg: 0.009376462847943232
+    endpoint_error_deg: 0.009376462847943232
+    settling_segments: []
+    possible_outcomes:
+    - member_id: Qf1i_0002
+      group_id: 0
+      retained: true
+    source_member_id: Qf1i_0003
+    target_member_id: Qf1i_0002
+    commands: &id030
+    - axis: z
+      actuation: free_z
+      signed_angle_deg: -180.0
+      start_quaternion_xyzw: &id031
+      - -3.22910768125048e-05
+      - 0.7071053551318355
+      - -0.7071082063706638
+      - 1.3580505107376417e-05
+      end_quaternion_xyzw: &id032
+      - -0.7071053551318355
+      - -3.22910768125481e-05
+      - 1.3580505107419716e-05
+      - 0.7071082063706638
+    is_composite: false
+  commands: *id030
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: Z -180°
+  cartesian_preferred: true
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:1:280832da57119d866f32
+  target_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+  source_member_ids:
+  - Qf1i_0003
+  possible_target_member_ids:
+  - Qf1i_0002
+  source_group_member_ids:
+  - Qf1i_0003
+  target_group_member_ids:
+  - Qf1i_0002
+  preview_source_member_id: Qf1i_0003
+  preview_target_member_id: Qf1i_0002
+  actuation_count: 1
+  total_absolute_angle_deg: 180.0
+  preview_segments:
+  - axis: z
+    actuation: free_z
+    signed_angle_deg: -180.0
+    start_quaternion_xyzw: *id031
+    end_quaternion_xyzw: *id032
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 0
+  - 1
+  - 180.0
+  - 0
+  prior_group_transfer_id: group:1->0:72d2ebae2389edacf2a2
+  source_pose_specific: true
+  source_group_id: 1
+  target_group_id: 0
+  applicable_source_pose_ids: &id174
+  - 1
+  accepted_target_pose_ids: *id029
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 1
+- &id135
+  source: 1
+  target: 0
+  edge_id: pose-group:2fa3e85af1d8c0eae270
+  witnesses:
+  - landing_model: observed_endpoint
+    landing_error_deg: 0.016766504742958634
+    endpoint_error_deg: 0.016766504742958634
+    settling_segments: []
+    possible_outcomes:
+    - member_id: Qf1i_0002
+      group_id: 0
+      retained: true
+    source_member_id: Qf1i_0003
+    target_member_id: Qf1i_0002
+    commands: &id033
+    - axis: x
+      actuation: x
+      signed_angle_deg: -180.0
+      start_quaternion_xyzw: &id034
+      - -3.22910768125048e-05
+      - 0.7071053551318355
+      - -0.7071082063706638
+      - 1.3580505107376417e-05
+      end_quaternion_xyzw: &id035
+      - 1.3580505107376419e-05
+      - 0.7071082063706638
+      - 0.7071053551318355
+      - 3.22910768125048e-05
+    is_composite: false
+  commands: *id033
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X -180°
+  cartesian_preferred: true
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:1:280832da57119d866f32
+  target_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+  source_member_ids:
+  - Qf1i_0003
+  possible_target_member_ids:
+  - Qf1i_0002
+  source_group_member_ids:
+  - Qf1i_0003
+  target_group_member_ids:
+  - Qf1i_0002
+  preview_source_member_id: Qf1i_0003
+  preview_target_member_id: Qf1i_0002
+  actuation_count: 1
+  total_absolute_angle_deg: 180.0
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: -180.0
+    start_quaternion_xyzw: *id034
+    end_quaternion_xyzw: *id035
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 0
+  - 1
+  - 180.0
+  - 0
+  prior_group_transfer_id: group:1->0:ead856c55668b24b7ced
+  source_pose_specific: true
+  source_group_id: 1
+  target_group_id: 0
+  applicable_source_pose_ids: &id175
+  - 1
+  accepted_target_pose_ids: *id029
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 1
+- &id136
+  source: 0
+  target: 1
+  edge_id: pose-group:420d6506513803d5e68e
+  witnesses:
+  - landing_model: observed_endpoint
+    landing_error_deg: 0.009376462847940907
+    endpoint_error_deg: 0.009376462847940907
+    settling_segments: []
+    possible_outcomes:
+    - member_id: Qf1i_0003
+      group_id: 1
+      retained: true
+    source_member_id: Qf1i_0002
+    target_member_id: Qf1i_0003
+    commands: &id036
+    - axis: z
+      actuation: free_z
+      signed_angle_deg: 180.0
+      start_quaternion_xyzw: &id037
+      - 9.875694961207378e-05
+      - -0.7071008130164302
+      - -0.7071127397899267
+      - 6.0871602096386766e-05
+      end_quaternion_xyzw: &id038
+      - 0.7071008130164302
+      - 9.875694961203048e-05
+      - 6.0871602096343466e-05
+      - 0.7071127397899267
+    is_composite: false
+  commands: *id036
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: Z +180°
+  cartesian_preferred: true
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+  target_group_key: Qf1i:group:1:280832da57119d866f32
+  source_member_ids:
+  - Qf1i_0002
+  possible_target_member_ids:
+  - Qf1i_0003
+  source_group_member_ids:
+  - Qf1i_0002
+  target_group_member_ids:
+  - Qf1i_0003
+  preview_source_member_id: Qf1i_0002
+  preview_target_member_id: Qf1i_0003
+  actuation_count: 1
+  total_absolute_angle_deg: 180.0
+  preview_segments:
+  - axis: z
+    actuation: free_z
+    signed_angle_deg: 180.0
+    start_quaternion_xyzw: *id037
+    end_quaternion_xyzw: *id038
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 0
+  - 1
+  - 180.0
+  - 0
+  prior_group_transfer_id: group:0->1:8cbce59907586df2a200
+  source_pose_specific: true
+  source_group_id: 0
+  target_group_id: 1
+  applicable_source_pose_ids: &id176
+  - 0
+  accepted_target_pose_ids: *id025
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 0
+- &id137
+  source: 2
+  target: 3
+  edge_id: pose-group:533a81cdab6679b7e137
+  witnesses:
+  - landing_model: observed_endpoint
+    landing_error_deg: 0.004147518152810143
+    endpoint_error_deg: 0.004147518152810143
+    settling_segments: []
+    possible_outcomes:
+    - member_id: Qf1i_0001
+      group_id: 3
+      retained: true
+    source_member_id: Qf1i_0004
+    target_member_id: Qf1i_0001
+    commands: &id039
+    - axis: x
+      actuation: x
+      signed_angle_deg: -180.0
+      start_quaternion_xyzw: &id040
+      - 1.1458691235755047e-05
+      - 1.6398717408213132e-05
+      - 1.126111532009181e-05
+      - 0.999999999736484
+      end_quaternion_xyzw: &id041
+      - -0.999999999736484
+      - 1.1261115320091812e-05
+      - -1.6398717408213132e-05
+      - 1.145869123581628e-05
+    is_composite: false
+  commands: *id039
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X -180°
+  cartesian_preferred: true
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+  target_group_key: Qf1i:group:3:268cae743ecc8e9df028
+  source_member_ids:
+  - Qf1i_0004
+  possible_target_member_ids:
+  - Qf1i_0001
+  source_group_member_ids:
+  - Qf1i_0004
+  target_group_member_ids:
+  - Qf1i_0001
+  preview_source_member_id: Qf1i_0004
+  preview_target_member_id: Qf1i_0001
+  actuation_count: 1
+  total_absolute_angle_deg: 180.0
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: -180.0
+    start_quaternion_xyzw: *id040
+    end_quaternion_xyzw: *id041
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 0
+  - 1
+  - 180.0
+  - 0
+  prior_group_transfer_id: group:2->3:3db4ec69911dd2653105
+  source_pose_specific: true
+  source_group_id: 2
+  target_group_id: 3
+  applicable_source_pose_ids: &id177
+  - 2
+  accepted_target_pose_ids: *id021
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 2
+- &id138
+  source: 3
+  target: 2
+  edge_id: pose-group:5ceccdd274e9cf7e098f
+  witnesses:
+  - landing_model: observed_endpoint
+    landing_error_deg: 0.004147518152810143
+    endpoint_error_deg: 0.004147518152810143
+    settling_segments: []
+    possible_outcomes:
+    - member_id: Qf1i_0004
+      group_id: 2
+      retained: true
+    source_member_id: Qf1i_0001
+    target_member_id: Qf1i_0004
+    commands: &id042
+    - axis: x
+      actuation: x
+      signed_angle_deg: 180.0
+      start_quaternion_xyzw: &id043
+      - -0.9999999994857665
+      - 2.093652165202255e-05
+      - 1.816362267882401e-05
+      - 1.613108656850493e-05
+      end_quaternion_xyzw: &id044
+      - 1.6131086568443696e-05
+      - -1.816362267882401e-05
+      - 2.093652165202255e-05
+      - 0.9999999994857665
+    is_composite: false
+  commands: *id042
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X +180°
+  cartesian_preferred: true
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+  target_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+  source_member_ids:
+  - Qf1i_0001
+  possible_target_member_ids:
+  - Qf1i_0004
+  source_group_member_ids:
+  - Qf1i_0001
+  target_group_member_ids:
+  - Qf1i_0004
+  preview_source_member_id: Qf1i_0001
+  preview_target_member_id: Qf1i_0004
+  actuation_count: 1
+  total_absolute_angle_deg: 180.0
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: 180.0
+    start_quaternion_xyzw: *id043
+    end_quaternion_xyzw: *id044
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 0
+  - 1
+  - 180.0
+  - 0
+  prior_group_transfer_id: group:3->2:7eef755ef219ede52f65
+  source_pose_specific: true
+  source_group_id: 3
+  target_group_id: 2
+  applicable_source_pose_ids: &id178
+  - 3
+  accepted_target_pose_ids: *id017
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 3
+- &id139
+  source: 2
+  target: 3
+  edge_id: pose-group:7f598f809d9aec35bf36
+  witnesses:
+  - landing_model: observed_endpoint
+    landing_error_deg: 0.0033564261170110645
+    endpoint_error_deg: 0.0033564261170110645
+    settling_segments: []
+    possible_outcomes:
+    - member_id: Qf1i_0001
+      group_id: 3
+      retained: true
+    source_member_id: Qf1i_0004
+    target_member_id: Qf1i_0001
+    commands: &id045
+    - axis: y
+      actuation: free_y
+      signed_angle_deg: -180.0
+      start_quaternion_xyzw: &id046
+      - 1.1458691235755047e-05
+      - 1.6398717408213132e-05
+      - 1.126111532009181e-05
+      - 0.999999999736484
+      end_quaternion_xyzw: &id047
+      - -1.126111532009181e-05
+      - -0.999999999736484
+      - 1.1458691235755047e-05
+      - 1.6398717408274366e-05
+    is_composite: false
+  commands: *id045
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: Y -180°
+  cartesian_preferred: true
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+  target_group_key: Qf1i:group:3:268cae743ecc8e9df028
+  source_member_ids:
+  - Qf1i_0004
+  possible_target_member_ids:
+  - Qf1i_0001
+  source_group_member_ids:
+  - Qf1i_0004
+  target_group_member_ids:
+  - Qf1i_0001
+  preview_source_member_id: Qf1i_0004
+  preview_target_member_id: Qf1i_0001
+  actuation_count: 1
+  total_absolute_angle_deg: 180.0
+  preview_segments:
+  - axis: y
+    actuation: free_y
+    signed_angle_deg: -180.0
+    start_quaternion_xyzw: *id046
+    end_quaternion_xyzw: *id047
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 0
+  - 1
+  - 180.0
+  - 0
+  prior_group_transfer_id: group:2->3:15c9848682c4425f2917
+  source_pose_specific: true
+  source_group_id: 2
+  target_group_id: 3
+  applicable_source_pose_ids: &id179
+  - 2
+  accepted_target_pose_ids: *id021
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 2
+- &id140
+  source: 1
+  target: 0
+  edge_id: pose-group:896690831d537f46753e
+  witnesses:
+  - landing_model: observed_endpoint
+    landing_error_deg: 0.016766504742958634
+    endpoint_error_deg: 0.016766504742958634
+    settling_segments: []
+    possible_outcomes:
+    - member_id: Qf1i_0002
+      group_id: 0
+      retained: true
+    source_member_id: Qf1i_0003
+    target_member_id: Qf1i_0002
+    commands: &id048
+    - axis: x
+      actuation: x
+      signed_angle_deg: 180.0
+      start_quaternion_xyzw: &id049
+      - -3.22910768125048e-05
+      - 0.7071053551318355
+      - -0.7071082063706638
+      - 1.3580505107376417e-05
+      end_quaternion_xyzw: &id050
+      - 1.3580505107376415e-05
+      - 0.7071082063706638
+      - 0.7071053551318355
+      - 3.22910768125048e-05
+    is_composite: false
+  commands: *id048
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X +180°
+  cartesian_preferred: true
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:1:280832da57119d866f32
+  target_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+  source_member_ids:
+  - Qf1i_0003
+  possible_target_member_ids:
+  - Qf1i_0002
+  source_group_member_ids:
+  - Qf1i_0003
+  target_group_member_ids:
+  - Qf1i_0002
+  preview_source_member_id: Qf1i_0003
+  preview_target_member_id: Qf1i_0002
+  actuation_count: 1
+  total_absolute_angle_deg: 180.0
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: 180.0
+    start_quaternion_xyzw: *id049
+    end_quaternion_xyzw: *id050
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 0
+  - 1
+  - 180.0
+  - 0
+  prior_group_transfer_id: group:1->0:21c42ae8220930ab96df
+  source_pose_specific: true
+  source_group_id: 1
+  target_group_id: 0
+  applicable_source_pose_ids: &id180
+  - 1
+  accepted_target_pose_ids: *id029
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 1
+- &id141
+  source: 3
+  target: 2
+  edge_id: pose-group:9143c97852cc199d3d1b
+  witnesses:
+  - landing_model: observed_endpoint
+    landing_error_deg: 0.003356426117016546
+    endpoint_error_deg: 0.003356426117016546
+    settling_segments: []
+    possible_outcomes:
+    - member_id: Qf1i_0004
+      group_id: 2
+      retained: true
+    source_member_id: Qf1i_0001
+    target_member_id: Qf1i_0004
+    commands: &id051
+    - axis: y
+      actuation: free_y
+      signed_angle_deg: -180.0
+      start_quaternion_xyzw: &id052
+      - -0.9999999994857665
+      - 2.093652165202255e-05
+      - 1.816362267882401e-05
+      - 1.613108656850493e-05
+      end_quaternion_xyzw: &id053
+      - -1.8163622678885242e-05
+      - -1.613108656850493e-05
+      - -0.9999999994857665
+      - 2.093652165202255e-05
+    is_composite: false
+  commands: *id051
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: Y -180°
+  cartesian_preferred: true
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+  target_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+  source_member_ids:
+  - Qf1i_0001
+  possible_target_member_ids:
+  - Qf1i_0004
+  source_group_member_ids:
+  - Qf1i_0001
+  target_group_member_ids:
+  - Qf1i_0004
+  preview_source_member_id: Qf1i_0001
+  preview_target_member_id: Qf1i_0004
+  actuation_count: 1
+  total_absolute_angle_deg: 180.0
+  preview_segments:
+  - axis: y
+    actuation: free_y
+    signed_angle_deg: -180.0
+    start_quaternion_xyzw: *id052
+    end_quaternion_xyzw: *id053
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 0
+  - 1
+  - 180.0
+  - 0
+  prior_group_transfer_id: group:3->2:17d408bfc4c090b70a3a
+  source_pose_specific: true
+  source_group_id: 3
+  target_group_id: 2
+  applicable_source_pose_ids: &id181
+  - 3
+  accepted_target_pose_ids: *id017
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 3
+- &id142
+  source: 2
+  target: 3
+  edge_id: pose-group:91e1365b584a4b8c2145
+  witnesses:
+  - landing_model: observed_endpoint
+    landing_error_deg: 0.004147518152811954
+    endpoint_error_deg: 0.004147518152811954
+    settling_segments: []
+    possible_outcomes:
+    - member_id: Qf1i_0001
+      group_id: 3
+      retained: true
+    source_member_id: Qf1i_0004
+    target_member_id: Qf1i_0001
+    commands: &id054
+    - axis: x
+      actuation: x
+      signed_angle_deg: 180.0
+      start_quaternion_xyzw: &id055
+      - 1.1458691235755047e-05
+      - 1.6398717408213132e-05
+      - 1.126111532009181e-05
+      - 0.999999999736484
+      end_quaternion_xyzw: &id056
+      - -0.999999999736484
+      - 1.1261115320091808e-05
+      - -1.6398717408213132e-05
+      - 1.1458691235693815e-05
+    is_composite: false
+  commands: *id054
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X +180°
+  cartesian_preferred: true
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+  target_group_key: Qf1i:group:3:268cae743ecc8e9df028
+  source_member_ids:
+  - Qf1i_0004
+  possible_target_member_ids:
+  - Qf1i_0001
+  source_group_member_ids:
+  - Qf1i_0004
+  target_group_member_ids:
+  - Qf1i_0001
+  preview_source_member_id: Qf1i_0004
+  preview_target_member_id: Qf1i_0001
+  actuation_count: 1
+  total_absolute_angle_deg: 180.0
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: 180.0
+    start_quaternion_xyzw: *id055
+    end_quaternion_xyzw: *id056
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 0
+  - 1
+  - 180.0
+  - 0
+  prior_group_transfer_id: group:2->3:2e3296854f8508d5abae
+  source_pose_specific: true
+  source_group_id: 2
+  target_group_id: 3
+  applicable_source_pose_ids: &id182
+  - 2
+  accepted_target_pose_ids: *id021
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 2
+- &id143
+  source: 1
+  target: 0
+  edge_id: pose-group:97eddb5bd449caf50f68
+  witnesses:
+  - landing_model: observed_endpoint
+    landing_error_deg: 0.009376462847957026
+    endpoint_error_deg: 0.009376462847957026
+    settling_segments: []
+    possible_outcomes:
+    - member_id: Qf1i_0002
+      group_id: 0
+      retained: true
+    source_member_id: Qf1i_0003
+    target_member_id: Qf1i_0002
+    commands: &id057
+    - axis: z
+      actuation: free_z
+      signed_angle_deg: 180.0
+      start_quaternion_xyzw: &id058
+      - -3.22910768125048e-05
+      - 0.7071053551318355
+      - -0.7071082063706638
+      - 1.3580505107376417e-05
+      end_quaternion_xyzw: &id059
+      - -0.7071053551318355
+      - -3.22910768124615e-05
+      - 1.3580505107333118e-05
+      - 0.7071082063706638
+    is_composite: false
+  commands: *id057
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: Z +180°
+  cartesian_preferred: true
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:1:280832da57119d866f32
+  target_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+  source_member_ids:
+  - Qf1i_0003
+  possible_target_member_ids:
+  - Qf1i_0002
+  source_group_member_ids:
+  - Qf1i_0003
+  target_group_member_ids:
+  - Qf1i_0002
+  preview_source_member_id: Qf1i_0003
+  preview_target_member_id: Qf1i_0002
+  actuation_count: 1
+  total_absolute_angle_deg: 180.0
+  preview_segments:
+  - axis: z
+    actuation: free_z
+    signed_angle_deg: 180.0
+    start_quaternion_xyzw: *id058
+    end_quaternion_xyzw: *id059
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 0
+  - 1
+  - 180.0
+  - 0
+  prior_group_transfer_id: group:1->0:c77f44e9de2334745c34
+  source_pose_specific: true
+  source_group_id: 1
+  target_group_id: 0
+  applicable_source_pose_ids: &id183
+  - 1
+  accepted_target_pose_ids: *id029
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 1
+- &id144
+  source: 2
+  target: 3
+  edge_id: pose-group:c4aa43edf4d56d6184d0
+  witnesses:
+  - landing_model: observed_endpoint
+    landing_error_deg: 0.0033564261170119106
+    endpoint_error_deg: 0.0033564261170119106
+    settling_segments: []
+    possible_outcomes:
+    - member_id: Qf1i_0001
+      group_id: 3
+      retained: true
+    source_member_id: Qf1i_0004
+    target_member_id: Qf1i_0001
+    commands: &id060
+    - axis: y
+      actuation: free_y
+      signed_angle_deg: 180.0
+      start_quaternion_xyzw: &id061
+      - 1.1458691235755047e-05
+      - 1.6398717408213132e-05
+      - 1.126111532009181e-05
+      - 0.999999999736484
+      end_quaternion_xyzw: &id062
+      - -1.126111532009181e-05
+      - -0.999999999736484
+      - 1.1458691235755047e-05
+      - 1.6398717408151898e-05
+    is_composite: false
+  commands: *id060
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: Y +180°
+  cartesian_preferred: true
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+  target_group_key: Qf1i:group:3:268cae743ecc8e9df028
+  source_member_ids:
+  - Qf1i_0004
+  possible_target_member_ids:
+  - Qf1i_0001
+  source_group_member_ids:
+  - Qf1i_0004
+  target_group_member_ids:
+  - Qf1i_0001
+  preview_source_member_id: Qf1i_0004
+  preview_target_member_id: Qf1i_0001
+  actuation_count: 1
+  total_absolute_angle_deg: 180.0
+  preview_segments:
+  - axis: y
+    actuation: free_y
+    signed_angle_deg: 180.0
+    start_quaternion_xyzw: *id061
+    end_quaternion_xyzw: *id062
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 0
+  - 1
+  - 180.0
+  - 0
+  prior_group_transfer_id: group:2->3:3c176e77903a464dc74f
+  source_pose_specific: true
+  source_group_id: 2
+  target_group_id: 3
+  applicable_source_pose_ids: &id184
+  - 2
+  accepted_target_pose_ids: *id021
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 2
+- &id145
+  source: 3
+  target: 2
+  edge_id: pose-group:d159c997a7486ae11701
+  witnesses:
+  - landing_model: observed_endpoint
+    landing_error_deg: 0.004147518152811954
+    endpoint_error_deg: 0.004147518152811954
+    settling_segments: []
+    possible_outcomes:
+    - member_id: Qf1i_0004
+      group_id: 2
+      retained: true
+    source_member_id: Qf1i_0001
+    target_member_id: Qf1i_0004
+    commands: &id063
+    - axis: x
+      actuation: x
+      signed_angle_deg: -180.0
+      start_quaternion_xyzw: &id064
+      - -0.9999999994857665
+      - 2.093652165202255e-05
+      - 1.816362267882401e-05
+      - 1.613108656850493e-05
+      end_quaternion_xyzw: &id065
+      - 1.6131086568566164e-05
+      - -1.816362267882401e-05
+      - 2.093652165202255e-05
+      - 0.9999999994857665
+    is_composite: false
+  commands: *id063
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X -180°
+  cartesian_preferred: true
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+  target_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+  source_member_ids:
+  - Qf1i_0001
+  possible_target_member_ids:
+  - Qf1i_0004
+  source_group_member_ids:
+  - Qf1i_0001
+  target_group_member_ids:
+  - Qf1i_0004
+  preview_source_member_id: Qf1i_0001
+  preview_target_member_id: Qf1i_0004
+  actuation_count: 1
+  total_absolute_angle_deg: 180.0
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: -180.0
+    start_quaternion_xyzw: *id064
+    end_quaternion_xyzw: *id065
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 0
+  - 1
+  - 180.0
+  - 0
+  prior_group_transfer_id: group:3->2:c040765df3f6b40b2689
+  source_pose_specific: true
+  source_group_id: 3
+  target_group_id: 2
+  applicable_source_pose_ids: &id185
+  - 3
+  accepted_target_pose_ids: *id017
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 3
+- &id146
+  source: 0
+  target: 1
+  edge_id: pose-group:ebfef174cd93efd8f9b5
+  witnesses:
+  - landing_model: observed_endpoint
+    landing_error_deg: 0.016766504742958637
+    endpoint_error_deg: 0.016766504742958637
+    settling_segments: []
+    possible_outcomes:
+    - member_id: Qf1i_0003
+      group_id: 1
+      retained: true
+    source_member_id: Qf1i_0002
+    target_member_id: Qf1i_0003
+    commands: &id066
+    - axis: x
+      actuation: x
+      signed_angle_deg: -180.0
+      start_quaternion_xyzw: &id067
+      - 9.875694961207378e-05
+      - -0.7071008130164302
+      - -0.7071127397899267
+      - 6.0871602096386766e-05
+      end_quaternion_xyzw: &id068
+      - -6.087160209638676e-05
+      - -0.7071127397899267
+      - 0.7071008130164302
+      - 9.875694961207378e-05
+    is_composite: false
+  commands: *id066
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X -180°
+  cartesian_preferred: true
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+  target_group_key: Qf1i:group:1:280832da57119d866f32
+  source_member_ids:
+  - Qf1i_0002
+  possible_target_member_ids:
+  - Qf1i_0003
+  source_group_member_ids:
+  - Qf1i_0002
+  target_group_member_ids:
+  - Qf1i_0003
+  preview_source_member_id: Qf1i_0002
+  preview_target_member_id: Qf1i_0003
+  actuation_count: 1
+  total_absolute_angle_deg: 180.0
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: -180.0
+    start_quaternion_xyzw: *id067
+    end_quaternion_xyzw: *id068
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 0
+  - 1
+  - 180.0
+  - 0
+  prior_group_transfer_id: group:0->1:61f71a2431200872056b
+  source_pose_specific: true
+  source_group_id: 0
+  target_group_id: 1
+  applicable_source_pose_ids: &id186
+  - 0
+  accepted_target_pose_ids: *id025
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 0
+- &id147
+  source: 3
+  target: 2
+  edge_id: pose-group:f02f5c2f0ab8fdd6b63b
+  witnesses:
+  - landing_model: observed_endpoint
+    landing_error_deg: 0.0033564261170157005
+    endpoint_error_deg: 0.0033564261170157005
+    settling_segments: []
+    possible_outcomes:
+    - member_id: Qf1i_0004
+      group_id: 2
+      retained: true
+    source_member_id: Qf1i_0001
+    target_member_id: Qf1i_0004
+    commands: &id069
+    - axis: y
+      actuation: free_y
+      signed_angle_deg: 180.0
+      start_quaternion_xyzw: &id070
+      - -0.9999999994857665
+      - 2.093652165202255e-05
+      - 1.816362267882401e-05
+      - 1.613108656850493e-05
+      end_quaternion_xyzw: &id071
+      - -1.8163622678762775e-05
+      - -1.613108656850493e-05
+      - -0.9999999994857665
+      - 2.093652165202255e-05
+    is_composite: false
+  commands: *id069
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: Y +180°
+  cartesian_preferred: true
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+  target_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+  source_member_ids:
+  - Qf1i_0001
+  possible_target_member_ids:
+  - Qf1i_0004
+  source_group_member_ids:
+  - Qf1i_0001
+  target_group_member_ids:
+  - Qf1i_0004
+  preview_source_member_id: Qf1i_0001
+  preview_target_member_id: Qf1i_0004
+  actuation_count: 1
+  total_absolute_angle_deg: 180.0
+  preview_segments:
+  - axis: y
+    actuation: free_y
+    signed_angle_deg: 180.0
+    start_quaternion_xyzw: *id070
+    end_quaternion_xyzw: *id071
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 0
+  - 1
+  - 180.0
+  - 0
+  prior_group_transfer_id: group:3->2:aefaebdc7bab240d8b51
+  source_pose_specific: true
+  source_group_id: 3
+  target_group_id: 2
+  applicable_source_pose_ids: &id187
+  - 3
+  accepted_target_pose_ids: *id017
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 3
+- &id148
+  source: 0
+  target: 1
+  edge_id: pose-group:f6942feb08a1c4b43695
+  witnesses:
+  - landing_model: observed_endpoint
+    landing_error_deg: 0.016766504742958637
+    endpoint_error_deg: 0.016766504742958637
+    settling_segments: []
+    possible_outcomes:
+    - member_id: Qf1i_0003
+      group_id: 1
+      retained: true
+    source_member_id: Qf1i_0002
+    target_member_id: Qf1i_0003
+    commands: &id072
+    - axis: x
+      actuation: x
+      signed_angle_deg: 180.0
+      start_quaternion_xyzw: &id073
+      - 9.875694961207378e-05
+      - -0.7071008130164302
+      - -0.7071127397899267
+      - 6.0871602096386766e-05
+      end_quaternion_xyzw: &id074
+      - -6.087160209638677e-05
+      - -0.7071127397899267
+      - 0.7071008130164302
+      - 9.875694961207378e-05
+    is_composite: false
+  commands: *id072
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X +180°
+  cartesian_preferred: true
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+  target_group_key: Qf1i:group:1:280832da57119d866f32
+  source_member_ids:
+  - Qf1i_0002
+  possible_target_member_ids:
+  - Qf1i_0003
+  source_group_member_ids:
+  - Qf1i_0002
+  target_group_member_ids:
+  - Qf1i_0003
+  preview_source_member_id: Qf1i_0002
+  preview_target_member_id: Qf1i_0003
+  actuation_count: 1
+  total_absolute_angle_deg: 180.0
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: 180.0
+    start_quaternion_xyzw: *id073
+    end_quaternion_xyzw: *id074
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 0
+  - 1
+  - 180.0
+  - 0
+  prior_group_transfer_id: group:0->1:57366c67ee43a01d6ca3
+  source_pose_specific: true
+  source_group_id: 0
+  target_group_id: 1
+  applicable_source_pose_ids: &id188
+  - 0
+  accepted_target_pose_ids: *id025
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 0
+- &id149
+  source: 0
+  target: 1
+  edge_id: pose-group:fd1d51d6220c1a53ac06
+  witnesses:
+  - landing_model: observed_endpoint
+    landing_error_deg: 0.009376462847954703
+    endpoint_error_deg: 0.009376462847954703
+    settling_segments: []
+    possible_outcomes:
+    - member_id: Qf1i_0003
+      group_id: 1
+      retained: true
+    source_member_id: Qf1i_0002
+    target_member_id: Qf1i_0003
+    commands: &id075
+    - axis: z
+      actuation: free_z
+      signed_angle_deg: -180.0
+      start_quaternion_xyzw: &id076
+      - 9.875694961207378e-05
+      - -0.7071008130164302
+      - -0.7071127397899267
+      - 6.0871602096386766e-05
+      end_quaternion_xyzw: &id077
+      - 0.7071008130164302
+      - 9.875694961211708e-05
+      - 6.087160209643007e-05
+      - 0.7071127397899267
+    is_composite: false
+  commands: *id075
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: Z -180°
+  cartesian_preferred: true
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+  target_group_key: Qf1i:group:1:280832da57119d866f32
+  source_member_ids:
+  - Qf1i_0002
+  possible_target_member_ids:
+  - Qf1i_0003
+  source_group_member_ids:
+  - Qf1i_0002
+  target_group_member_ids:
+  - Qf1i_0003
+  preview_source_member_id: Qf1i_0002
+  preview_target_member_id: Qf1i_0003
+  actuation_count: 1
+  total_absolute_angle_deg: 180.0
+  preview_segments:
+  - axis: z
+    actuation: free_z
+    signed_angle_deg: -180.0
+    start_quaternion_xyzw: *id076
+    end_quaternion_xyzw: *id077
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 0
+  - 1
+  - 180.0
+  - 0
+  prior_group_transfer_id: group:0->1:d16708c7e0ddeaf89afa
+  source_pose_specific: true
+  source_group_id: 0
+  target_group_id: 1
+  applicable_source_pose_ids: &id189
+  - 0
+  accepted_target_pose_ids: *id025
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 0
+- &id150
+  source: 2
+  target: 1
+  edge_id: pose-group:f06c7ecde4a6a25aa8b0
+  witnesses:
+  - origin_edge_id: member:2->1:2bfcc29415c758b0
+    landing_model: known_member_endpoint
+    settling_segments: []
+    endpoint_error_deg: null
+    possible_outcomes:
+    - member_id: Qf1i_0003
+      group_id: 1
+      retained: true
+    source_member_id: Qf1i_0004
+    target_member_id: Qf1i_0003
+    commands: &id078
+    - axis: x
+      actuation: x
+      signed_angle_deg: 89.9984558815779
+      start_quaternion_xyzw: &id079
+      - 1.1458691235755047e-05
+      - 1.6398717408213132e-05
+      - 1.126111532009181e-05
+      - 0.999999999736484
+      end_quaternion_xyzw: &id080
+      - 0.707105355317099
+      - 3.633096824919934e-06
+      - 1.9558406334555878e-05
+      - 0.7071082067732978
+    is_composite: false
+  commands: *id078
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X +89.998456°
+  cartesian_preferred: false
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+  target_group_key: Qf1i:group:1:280832da57119d866f32
+  source_member_ids:
+  - Qf1i_0004
+  possible_target_member_ids:
+  - Qf1i_0003
+  source_group_member_ids:
+  - Qf1i_0004
+  target_group_member_ids:
+  - Qf1i_0003
+  preview_source_member_id: Qf1i_0004
+  preview_target_member_id: Qf1i_0003
+  actuation_count: 1
+  total_absolute_angle_deg: 89.9984558815779
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: 89.9984558815779
+    start_quaternion_xyzw: *id079
+    end_quaternion_xyzw: *id080
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 1
+  - 1
+  - 89.9984558815779
+  - 0
+  prior_group_transfer_id: group:2->1:dce3757412f593c9d038
+  source_pose_specific: true
+  source_group_id: 2
+  target_group_id: 1
+  applicable_source_pose_ids: &id190
+  - 2
+  accepted_target_pose_ids: *id025
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 2
+- &id151
+  source: 1
+  target: 2
+  edge_id: pose-group:f62a3d276409ba767a3f
+  witnesses:
+  - origin_edge_id: member:1->2:81cedd990236a66e
+    landing_model: known_member_endpoint
+    settling_segments: []
+    endpoint_error_deg: null
+    possible_outcomes:
+    - member_id: Qf1i_0004
+      group_id: 2
+      retained: true
+    source_member_id: Qf1i_0003
+    target_member_id: Qf1i_0004
+    commands: &id081
+    - axis: x
+      actuation: x
+      signed_angle_deg: -89.99845588157791
+      start_quaternion_xyzw: &id082
+      - -3.22910768125048e-05
+      - 0.7071053551318355
+      - -0.7071082063706638
+      - 1.3580505107376417e-05
+      end_quaternion_xyzw: &id083
+      - 3.2436284915294515e-05
+      - -1.1458844934197906e-05
+      - 0.9999999993207755
+      - 1.3229935055638012e-05
+    is_composite: false
+  commands: *id081
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X -89.998456°
+  cartesian_preferred: false
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:1:280832da57119d866f32
+  target_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+  source_member_ids:
+  - Qf1i_0003
+  possible_target_member_ids:
+  - Qf1i_0004
+  source_group_member_ids:
+  - Qf1i_0003
+  target_group_member_ids:
+  - Qf1i_0004
+  preview_source_member_id: Qf1i_0003
+  preview_target_member_id: Qf1i_0004
+  actuation_count: 1
+  total_absolute_angle_deg: 89.99845588157791
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: -89.99845588157791
+    start_quaternion_xyzw: *id082
+    end_quaternion_xyzw: *id083
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 1
+  - 1
+  - 89.99845588157791
+  - 0
+  prior_group_transfer_id: group:1->2:ad90b4edf25c44750296
+  source_pose_specific: true
+  source_group_id: 1
+  target_group_id: 2
+  applicable_source_pose_ids: &id191
+  - 1
+  accepted_target_pose_ids: *id017
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 1
+- &id152
+  source: 0
+  target: 3
+  edge_id: pose-group:3c3f9c17c7c6a6aea2d7
+  witnesses:
+  - origin_edge_id: member:0->3:335720b248d14b22
+    landing_model: known_member_endpoint
+    settling_segments: []
+    endpoint_error_deg: null
+    possible_outcomes:
+    - member_id: Qf1i_0001
+      group_id: 3
+      retained: true
+    source_member_id: Qf1i_0002
+    target_member_id: Qf1i_0001
+    commands: &id084
+    - axis: x
+      actuation: x
+      signed_angle_deg: -89.99911889286689
+      start_quaternion_xyzw: &id085
+      - 9.875694961207376e-05
+      - -0.7071008130164301
+      - -0.7071127397899266
+      - 6.087160209638676e-05
+      end_quaternion_xyzw: &id086
+      - 2.6789854039108616e-05
+      - -0.9999999931408872
+      - -1.6122612632507582e-05
+      - 0.00011287422539723482
+    is_composite: false
+  commands: *id084
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X -89.999119°
+  cartesian_preferred: false
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+  target_group_key: Qf1i:group:3:268cae743ecc8e9df028
+  source_member_ids:
+  - Qf1i_0002
+  possible_target_member_ids:
+  - Qf1i_0001
+  source_group_member_ids:
+  - Qf1i_0002
+  target_group_member_ids:
+  - Qf1i_0001
+  preview_source_member_id: Qf1i_0002
+  preview_target_member_id: Qf1i_0001
+  actuation_count: 1
+  total_absolute_angle_deg: 89.99911889286689
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: -89.99911889286689
+    start_quaternion_xyzw: *id085
+    end_quaternion_xyzw: *id086
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 1
+  - 1
+  - 89.99911889286689
+  - 0
+  prior_group_transfer_id: group:0->3:a5e929534bf0bf34ecc5
+  source_pose_specific: true
+  source_group_id: 0
+  target_group_id: 3
+  applicable_source_pose_ids: &id192
+  - 0
+  accepted_target_pose_ids: *id021
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 0
+- &id153
+  source: 3
+  target: 0
+  edge_id: pose-group:ac42e8d28a1c73da57fd
+  witnesses:
+  - origin_edge_id: member:3->0:00212e2684622cec
+    landing_model: known_member_endpoint
+    settling_segments: []
+    endpoint_error_deg: null
+    possible_outcomes:
+    - member_id: Qf1i_0002
+      group_id: 0
+      retained: true
+    source_member_id: Qf1i_0001
+    target_member_id: Qf1i_0002
+    commands: &id087
+    - axis: x
+      actuation: x
+      signed_angle_deg: 89.99911889286689
+      start_quaternion_xyzw: &id088
+      - -0.9999999994857665
+      - 2.093652165202255e-05
+      - 1.816362267882401e-05
+      - 1.613108656850493e-05
+      end_quaternion_xyzw: &id089
+      - -0.7071008115110403
+      - 1.9609482557813256e-06
+      - 2.7647962124584286e-05
+      - 0.707112750268423
+    is_composite: false
+  commands: *id087
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X +89.999119°
+  cartesian_preferred: false
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+  target_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+  source_member_ids:
+  - Qf1i_0001
+  possible_target_member_ids:
+  - Qf1i_0002
+  source_group_member_ids:
+  - Qf1i_0001
+  target_group_member_ids:
+  - Qf1i_0002
+  preview_source_member_id: Qf1i_0001
+  preview_target_member_id: Qf1i_0002
+  actuation_count: 1
+  total_absolute_angle_deg: 89.99911889286689
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: 89.99911889286689
+    start_quaternion_xyzw: *id088
+    end_quaternion_xyzw: *id089
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 1
+  - 1
+  - 89.99911889286689
+  - 0
+  prior_group_transfer_id: group:3->0:e15904e8344915482003
+  source_pose_specific: true
+  source_group_id: 3
+  target_group_id: 0
+  applicable_source_pose_ids: &id193
+  - 3
+  accepted_target_pose_ids: *id029
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 3
+- &id154
+  source: 0
+  target: 2
+  edge_id: pose-group:5987a38049247a27ab86
+  witnesses:
+  - origin_edge_id: member:0->2:18345a6117799629
+    landing_model: known_member_endpoint
+    settling_segments: []
+    endpoint_error_deg: null
+    possible_outcomes:
+    - member_id: Qf1i_0004
+      group_id: 2
+      retained: true
+    source_member_id: Qf1i_0002
+    target_member_id: Qf1i_0004
+    commands: &id090
+    - axis: x
+      actuation: x
+      signed_angle_deg: 90.00034760623035
+      start_quaternion_xyzw: &id091
+      - 9.875694961207376e-05
+      - -0.7071008130164301
+      - -0.7071127397899266
+      - 6.087160209638676e-05
+      end_quaternion_xyzw: &id092
+      - -0.00011287435012082928
+      - -1.1466939006443688e-05
+      - 0.9999999932051111
+      - 2.6789328533260428e-05
+    is_composite: false
+  commands: *id090
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X +90.000348°
+  cartesian_preferred: false
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+  target_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+  source_member_ids:
+  - Qf1i_0002
+  possible_target_member_ids:
+  - Qf1i_0004
+  source_group_member_ids:
+  - Qf1i_0002
+  target_group_member_ids:
+  - Qf1i_0004
+  preview_source_member_id: Qf1i_0002
+  preview_target_member_id: Qf1i_0004
+  actuation_count: 1
+  total_absolute_angle_deg: 90.00034760623035
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: 90.00034760623035
+    start_quaternion_xyzw: *id091
+    end_quaternion_xyzw: *id092
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 1
+  - 1
+  - 90.00034760623035
+  - 0
+  prior_group_transfer_id: group:0->2:d0fa8cc50ead9b61344b
+  source_pose_specific: true
+  source_group_id: 0
+  target_group_id: 2
+  applicable_source_pose_ids: &id194
+  - 0
+  accepted_target_pose_ids: *id017
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 0
+- &id155
+  source: 2
+  target: 0
+  edge_id: pose-group:4f7f61ba8e0ccf585513
+  witnesses:
+  - origin_edge_id: member:2->0:9ded8e686fa21116
+    landing_model: known_member_endpoint
+    settling_segments: []
+    endpoint_error_deg: null
+    possible_outcomes:
+    - member_id: Qf1i_0002
+      group_id: 0
+      retained: true
+    source_member_id: Qf1i_0004
+    target_member_id: Qf1i_0002
+    commands: &id093
+    - axis: x
+      actuation: x
+      signed_angle_deg: -90.00034760623036
+      start_quaternion_xyzw: &id094
+      - 1.1458691235755047e-05
+      - 1.6398717408213132e-05
+      - 1.126111532009181e-05
+      - 0.999999999736484
+      end_quaternion_xyzw: &id095
+      - -0.7071008234668592
+      - 1.9558444268610586e-05
+      - -3.632892604866348e-06
+      - 0.7071127385762183
+    is_composite: false
+  commands: *id093
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X -90.000348°
+  cartesian_preferred: false
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+  target_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+  source_member_ids:
+  - Qf1i_0004
+  possible_target_member_ids:
+  - Qf1i_0002
+  source_group_member_ids:
+  - Qf1i_0004
+  target_group_member_ids:
+  - Qf1i_0002
+  preview_source_member_id: Qf1i_0004
+  preview_target_member_id: Qf1i_0002
+  actuation_count: 1
+  total_absolute_angle_deg: 90.00034760623036
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: -90.00034760623036
+    start_quaternion_xyzw: *id094
+    end_quaternion_xyzw: *id095
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 1
+  - 1
+  - 90.00034760623036
+  - 0
+  prior_group_transfer_id: group:2->0:784416dfb951d4d96864
+  source_pose_specific: true
+  source_group_id: 2
+  target_group_id: 0
+  applicable_source_pose_ids: &id195
+  - 2
+  accepted_target_pose_ids: *id029
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 2
+- &id156
+  source: 1
+  target: 3
+  edge_id: pose-group:c867da04573c6c2af6fa
+  witnesses:
+  - origin_edge_id: member:1->3:13f72731e4525fff
+    landing_model: known_member_endpoint
+    settling_segments: []
+    endpoint_error_deg: null
+    possible_outcomes:
+    - member_id: Qf1i_0001
+      group_id: 3
+      retained: true
+    source_member_id: Qf1i_0003
+    target_member_id: Qf1i_0001
+    commands: &id096
+    - axis: x
+      actuation: x
+      signed_angle_deg: 90.00207978173158
+      start_quaternion_xyzw: &id097
+      - -3.22910768125048e-05
+      - 0.7071053551318355
+      - -0.7071082063706638
+      - 1.3580505107376417e-05
+      end_quaternion_xyzw: &id098
+      - -1.3229783430645418e-05
+      - 0.9999999992562851
+      - 1.6133389147243715e-05
+      - 3.243634675885652e-05
+    is_composite: false
+  commands: *id096
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X +90.00208°
+  cartesian_preferred: false
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:1:280832da57119d866f32
+  target_group_key: Qf1i:group:3:268cae743ecc8e9df028
+  source_member_ids:
+  - Qf1i_0003
+  possible_target_member_ids:
+  - Qf1i_0001
+  source_group_member_ids:
+  - Qf1i_0003
+  target_group_member_ids:
+  - Qf1i_0001
+  preview_source_member_id: Qf1i_0003
+  preview_target_member_id: Qf1i_0001
+  actuation_count: 1
+  total_absolute_angle_deg: 90.00207978173158
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: 90.00207978173158
+    start_quaternion_xyzw: *id097
+    end_quaternion_xyzw: *id098
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 1
+  - 1
+  - 90.00207978173158
+  - 0
+  prior_group_transfer_id: group:1->3:f886adb8736e48153c47
+  source_pose_specific: true
+  source_group_id: 1
+  target_group_id: 3
+  applicable_source_pose_ids: &id196
+  - 1
+  accepted_target_pose_ids: *id021
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 1
+- &id157
+  source: 3
+  target: 1
+  edge_id: pose-group:d8fd4b2c80282d40a194
+  witnesses:
+  - origin_edge_id: member:3->1:bf278d38d5c05bf6
+    landing_model: known_member_endpoint
+    settling_segments: []
+    endpoint_error_deg: null
+    possible_outcomes:
+    - member_id: Qf1i_0003
+      group_id: 1
+      retained: true
+    source_member_id: Qf1i_0001
+    target_member_id: Qf1i_0003
+    commands: &id099
+    - axis: x
+      actuation: x
+      signed_angle_deg: -90.00207978173158
+      start_quaternion_xyzw: &id100
+      - -0.9999999994857665
+      - 2.093652165202255e-05
+      - 1.816362267882401e-05
+      - 1.613108656850493e-05
+      end_quaternion_xyzw: &id101
+      - 0.7071053536659017
+      - -2.764794161075048e-05
+      - 1.96123746467145e-06
+      - 0.7071082081610741
+    is_composite: false
+  commands: *id099
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X -90.00208°
+  cartesian_preferred: false
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+  target_group_key: Qf1i:group:1:280832da57119d866f32
+  source_member_ids:
+  - Qf1i_0001
+  possible_target_member_ids:
+  - Qf1i_0003
+  source_group_member_ids:
+  - Qf1i_0001
+  target_group_member_ids:
+  - Qf1i_0003
+  preview_source_member_id: Qf1i_0001
+  preview_target_member_id: Qf1i_0003
+  actuation_count: 1
+  total_absolute_angle_deg: 90.00207978173158
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: -90.00207978173158
+    start_quaternion_xyzw: *id100
+    end_quaternion_xyzw: *id101
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 1
+  - 1
+  - 90.00207978173158
+  - 0
+  prior_group_transfer_id: group:3->1:6548e51224c7859545ce
+  source_pose_specific: true
+  source_group_id: 3
+  target_group_id: 1
+  applicable_source_pose_ids: &id197
+  - 3
+  accepted_target_pose_ids: *id025
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 3
+- &id158
+  source: 1
+  target: 0
+  edge_id: pose-group:cb9b67a65c191d05e24c
+  witnesses:
+  - origin_edge_id: member:1->0:567871071481bbf0
+    landing_model: known_member_endpoint
+    settling_segments: []
+    endpoint_error_deg: null
+    possible_outcomes:
+    - member_id: Qf1i_0002
+      group_id: 0
+      retained: true
+    source_member_id: Qf1i_0003
+    target_member_id: Qf1i_0002
+    commands: &id102
+    - axis: z
+      actuation: free_z
+      signed_angle_deg: -179.99078244033808
+      start_quaternion_xyzw: &id103
+      - -3.22910768125048e-05
+      - 0.7071053551318355
+      - -0.7071082063706638
+      - 1.3580505107376417e-05
+      end_quaternion_xyzw: &id104
+      - -0.7071053502467897
+      - -8.916948770576214e-05
+      - 7.045914541020494e-05
+      - 0.707108202990657
+    is_composite: false
+  commands: *id102
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: Z -179.99078°
+  cartesian_preferred: false
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:1:280832da57119d866f32
+  target_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+  source_member_ids:
+  - Qf1i_0003
+  possible_target_member_ids:
+  - Qf1i_0002
+  source_group_member_ids:
+  - Qf1i_0003
+  target_group_member_ids:
+  - Qf1i_0002
+  preview_source_member_id: Qf1i_0003
+  preview_target_member_id: Qf1i_0002
+  actuation_count: 1
+  total_absolute_angle_deg: 179.99078244033808
+  preview_segments:
+  - axis: z
+    actuation: free_z
+    signed_angle_deg: -179.99078244033808
+    start_quaternion_xyzw: *id103
+    end_quaternion_xyzw: *id104
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 1
+  - 1
+  - 179.99078244033808
+  - 0
+  prior_group_transfer_id: group:1->0:a3355bb5a85cffbe69a3
+  source_pose_specific: true
+  source_group_id: 1
+  target_group_id: 0
+  applicable_source_pose_ids: &id198
+  - 1
+  accepted_target_pose_ids: *id029
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 1
+- &id159
+  source: 0
+  target: 1
+  edge_id: pose-group:dc9eec1bfa30d90b2654
+  witnesses:
+  - origin_edge_id: member:0->1:83b0de4d99b32281
+    landing_model: known_member_endpoint
+    settling_segments: []
+    endpoint_error_deg: null
+    possible_outcomes:
+    - member_id: Qf1i_0003
+      group_id: 1
+      retained: true
+    source_member_id: Qf1i_0002
+    target_member_id: Qf1i_0003
+    commands: &id105
+    - axis: z
+      actuation: free_z
+      signed_angle_deg: 179.99078244033808
+      start_quaternion_xyzw: &id106
+      - 9.875694961207376e-05
+      - -0.7071008130164301
+      - -0.7071127397899266
+      - 6.087160209638676e-05
+      end_quaternion_xyzw: &id107
+      - 0.7071008186726904
+      - 4.187890365527038e-05
+      - 3.992596891780725e-06
+      - 0.7071127423987122
+    is_composite: false
+  commands: *id105
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: Z +179.99078°
+  cartesian_preferred: false
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+  target_group_key: Qf1i:group:1:280832da57119d866f32
+  source_member_ids:
+  - Qf1i_0002
+  possible_target_member_ids:
+  - Qf1i_0003
+  source_group_member_ids:
+  - Qf1i_0002
+  target_group_member_ids:
+  - Qf1i_0003
+  preview_source_member_id: Qf1i_0002
+  preview_target_member_id: Qf1i_0003
+  actuation_count: 1
+  total_absolute_angle_deg: 179.99078244033808
+  preview_segments:
+  - axis: z
+    actuation: free_z
+    signed_angle_deg: 179.99078244033808
+    start_quaternion_xyzw: *id106
+    end_quaternion_xyzw: *id107
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 1
+  - 1
+  - 179.99078244033808
+  - 0
+  prior_group_transfer_id: group:0->1:8e74802144d45bc0a5d1
+  source_pose_specific: true
+  source_group_id: 0
+  target_group_id: 1
+  applicable_source_pose_ids: &id199
+  - 0
+  accepted_target_pose_ids: *id025
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 0
+- &id160
+  source: 0
+  target: 1
+  edge_id: pose-group:1d603ef63aa90c180bf6
+  witnesses:
+  - origin_edge_id: member:0->1:17fae2640040db8d
+    landing_model: known_member_endpoint
+    settling_segments: []
+    endpoint_error_deg: null
+    possible_outcomes:
+    - member_id: Qf1i_0003
+      group_id: 1
+      retained: true
+    source_member_id: Qf1i_0002
+    target_member_id: Qf1i_0003
+    commands: &id108
+    - axis: x
+      actuation: x
+      signed_angle_deg: 179.99880283099645
+      start_quaternion_xyzw: &id109
+      - 9.875694961207376e-05
+      - -0.7071008130164301
+      - -0.7071127397899266
+      - 6.087160209638676e-05
+      end_quaternion_xyzw: &id110
+      - -6.087263383362201e-05
+      - -0.7071053524779389
+      - 0.7071082003758427
+      - 9.875631366459712e-05
+    is_composite: false
+  commands: *id108
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X +179.9988°
+  cartesian_preferred: false
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+  target_group_key: Qf1i:group:1:280832da57119d866f32
+  source_member_ids:
+  - Qf1i_0002
+  possible_target_member_ids:
+  - Qf1i_0003
+  source_group_member_ids:
+  - Qf1i_0002
+  target_group_member_ids:
+  - Qf1i_0003
+  preview_source_member_id: Qf1i_0002
+  preview_target_member_id: Qf1i_0003
+  actuation_count: 1
+  total_absolute_angle_deg: 179.99880283099645
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: 179.99880283099645
+    start_quaternion_xyzw: *id109
+    end_quaternion_xyzw: *id110
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 1
+  - 1
+  - 179.99880283099645
+  - 0
+  prior_group_transfer_id: group:0->1:990c636d04d045c60325
+  source_pose_specific: true
+  source_group_id: 0
+  target_group_id: 1
+  applicable_source_pose_ids: &id200
+  - 0
+  accepted_target_pose_ids: *id025
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 0
+- &id161
+  source: 1
+  target: 0
+  edge_id: pose-group:e53dee8df90ace7f8c11
+  witnesses:
+  - origin_edge_id: member:1->0:9a734e501b353a25
+    landing_model: known_member_endpoint
+    settling_segments: []
+    endpoint_error_deg: null
+    possible_outcomes:
+    - member_id: Qf1i_0002
+      group_id: 0
+      retained: true
+    source_member_id: Qf1i_0003
+    target_member_id: Qf1i_0002
+    commands: &id111
+    - axis: x
+      actuation: x
+      signed_angle_deg: -179.99880283099645
+      start_quaternion_xyzw: &id112
+      - -3.22910768125048e-05
+      - 0.7071053551318355
+      - -0.7071082063706638
+      - 1.3580505107376417e-05
+      end_quaternion_xyzw: &id113
+      - 1.3580842460246489e-05
+      - 0.7071008190112237
+      - 0.7071127424438858
+      - 3.2290934931533475e-05
+    is_composite: false
+  commands: *id111
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X -179.9988°
+  cartesian_preferred: false
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:1:280832da57119d866f32
+  target_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+  source_member_ids:
+  - Qf1i_0003
+  possible_target_member_ids:
+  - Qf1i_0002
+  source_group_member_ids:
+  - Qf1i_0003
+  target_group_member_ids:
+  - Qf1i_0002
+  preview_source_member_id: Qf1i_0003
+  preview_target_member_id: Qf1i_0002
+  actuation_count: 1
+  total_absolute_angle_deg: 179.99880283099645
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: -179.99880283099645
+    start_quaternion_xyzw: *id112
+    end_quaternion_xyzw: *id113
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 1
+  - 1
+  - 179.99880283099645
+  - 0
+  prior_group_transfer_id: group:1->0:facc21e9007f5d0f561b
+  source_pose_specific: true
+  source_group_id: 1
+  target_group_id: 0
+  applicable_source_pose_ids: &id201
+  - 1
+  accepted_target_pose_ids: *id029
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 1
+- &id162
+  source: 3
+  target: 2
+  edge_id: pose-group:3413751b9e7b0a4b0cc0
+  witnesses:
+  - origin_edge_id: member:3->2:ad02137003d76515
+    landing_model: known_member_endpoint
+    settling_segments: []
+    endpoint_error_deg: null
+    possible_outcomes:
+    - member_id: Qf1i_0004
+      group_id: 2
+      retained: true
+    source_member_id: Qf1i_0001
+    target_member_id: Qf1i_0004
+    commands: &id114
+    - axis: x
+      actuation: x
+      signed_angle_deg: 179.99946452015243
+      start_quaternion_xyzw: &id115
+      - -0.9999999994857665
+      - 2.093652165202255e-05
+      - 1.816362267882401e-05
+      - 1.613108656850493e-05
+      end_quaternion_xyzw: &id116
+      - 1.1458143361637805e-05
+      - -1.8163524843449018e-05
+      - 2.093660652937121e-05
+      - 0.9999999995502279
+    is_composite: false
+  commands: *id114
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X +179.99946°
+  cartesian_preferred: false
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+  target_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+  source_member_ids:
+  - Qf1i_0001
+  possible_target_member_ids:
+  - Qf1i_0004
+  source_group_member_ids:
+  - Qf1i_0001
+  target_group_member_ids:
+  - Qf1i_0004
+  preview_source_member_id: Qf1i_0001
+  preview_target_member_id: Qf1i_0004
+  actuation_count: 1
+  total_absolute_angle_deg: 179.99946452015243
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: 179.99946452015243
+    start_quaternion_xyzw: *id115
+    end_quaternion_xyzw: *id116
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 1
+  - 1
+  - 179.99946452015243
+  - 0
+  prior_group_transfer_id: group:3->2:27a5cb2adddae7ed83ec
+  source_pose_specific: true
+  source_group_id: 3
+  target_group_id: 2
+  applicable_source_pose_ids: &id202
+  - 3
+  accepted_target_pose_ids: *id017
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 3
+- &id163
+  source: 2
+  target: 3
+  edge_id: pose-group:3c2c2b2ec7ebfbbac8e4
+  witnesses:
+  - origin_edge_id: member:2->3:f1e494e59ec25894
+    landing_model: known_member_endpoint
+    settling_segments: []
+    endpoint_error_deg: null
+    possible_outcomes:
+    - member_id: Qf1i_0001
+      group_id: 3
+      retained: true
+    source_member_id: Qf1i_0004
+    target_member_id: Qf1i_0001
+    commands: &id117
+    - axis: x
+      actuation: x
+      signed_angle_deg: -179.99946452015243
+      start_quaternion_xyzw: &id118
+      - 1.1458691235755047e-05
+      - 1.6398717408213132e-05
+      - 1.126111532009181e-05
+      - 0.999999999736484
+      end_quaternion_xyzw: &id119
+      - -0.9999999996720199
+      - 1.126119195024401e-05
+      - -1.6398664785481724e-05
+      - 1.613163444349253e-05
+    is_composite: false
+  commands: *id117
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: X -179.99946°
+  cartesian_preferred: false
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+  target_group_key: Qf1i:group:3:268cae743ecc8e9df028
+  source_member_ids:
+  - Qf1i_0004
+  possible_target_member_ids:
+  - Qf1i_0001
+  source_group_member_ids:
+  - Qf1i_0004
+  target_group_member_ids:
+  - Qf1i_0001
+  preview_source_member_id: Qf1i_0004
+  preview_target_member_id: Qf1i_0001
+  actuation_count: 1
+  total_absolute_angle_deg: 179.99946452015243
+  preview_segments:
+  - axis: x
+    actuation: x
+    signed_angle_deg: -179.99946452015243
+    start_quaternion_xyzw: *id118
+    end_quaternion_xyzw: *id119
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 1
+  - 1
+  - 179.99946452015243
+  - 0
+  prior_group_transfer_id: group:2->3:5bcdfb71e401e31d3890
+  source_pose_specific: true
+  source_group_id: 2
+  target_group_id: 3
+  applicable_source_pose_ids: &id203
+  - 2
+  accepted_target_pose_ids: *id021
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 2
+- &id164
+  source: 2
+  target: 3
+  edge_id: pose-group:9ee6352a236ab7d965ca
+  witnesses:
+  - origin_edge_id: member:2->3:9dc8e11e9f90bae0
+    landing_model: known_member_endpoint
+    settling_segments: []
+    endpoint_error_deg: null
+    possible_outcomes:
+    - member_id: Qf1i_0001
+      group_id: 3
+      retained: true
+    source_member_id: Qf1i_0004
+    target_member_id: Qf1i_0001
+    commands: &id120
+    - axis: y
+      actuation: free_y
+      signed_angle_deg: -179.99979780506024
+      start_quaternion_xyzw: &id121
+      - 1.1458691235755047e-05
+      - 1.6398717408213132e-05
+      - 1.126111532009181e-05
+      - 0.999999999736484
+      end_quaternion_xyzw: &id122
+      - -1.1261095101400199e-05
+      - -0.999999999705992
+      - 1.1458711105791804e-05
+      - 1.8163201122699616e-05
+    is_composite: false
+  commands: *id120
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: Y -179.9998°
+  cartesian_preferred: false
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+  target_group_key: Qf1i:group:3:268cae743ecc8e9df028
+  source_member_ids:
+  - Qf1i_0004
+  possible_target_member_ids:
+  - Qf1i_0001
+  source_group_member_ids:
+  - Qf1i_0004
+  target_group_member_ids:
+  - Qf1i_0001
+  preview_source_member_id: Qf1i_0004
+  preview_target_member_id: Qf1i_0001
+  actuation_count: 1
+  total_absolute_angle_deg: 179.99979780506024
+  preview_segments:
+  - axis: y
+    actuation: free_y
+    signed_angle_deg: -179.99979780506024
+    start_quaternion_xyzw: *id121
+    end_quaternion_xyzw: *id122
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 1
+  - 1
+  - 179.99979780506024
+  - 0
+  prior_group_transfer_id: group:2->3:9c0b547ac00b50b87f2a
+  source_pose_specific: true
+  source_group_id: 2
+  target_group_id: 3
+  applicable_source_pose_ids: &id204
+  - 2
+  accepted_target_pose_ids: *id021
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 2
+- &id165
+  source: 3
+  target: 2
+  edge_id: pose-group:ab2cb957089887bd24f7
+  witnesses:
+  - origin_edge_id: member:3->2:223f977743f2eac0
+    landing_model: known_member_endpoint
+    settling_segments: []
+    endpoint_error_deg: null
+    possible_outcomes:
+    - member_id: Qf1i_0004
+      group_id: 2
+      retained: true
+    source_member_id: Qf1i_0001
+    target_member_id: Qf1i_0004
+    commands: &id123
+    - axis: y
+      actuation: free_y
+      signed_angle_deg: 179.99979780506024
+      start_quaternion_xyzw: &id124
+      - -0.9999999994857665
+      - 2.093652165202255e-05
+      - 1.816362267882401e-05
+      - 1.613108656850493e-05
+      end_quaternion_xyzw: &id125
+      - -1.639913896472611e-05
+      - -1.6131123510631324e-05
+      - -0.9999999995162592
+      - 2.0936493188950404e-05
+    is_composite: false
+  commands: *id123
+  directed: true
+  transition_kind: group_transfer
+  evidence_status: geometry_only
+  experimental_status: untested
+  actuation: group_reorientation
+  display_name: Y +179.9998°
+  cartesian_preferred: false
+  is_composite: false
+  settling_required: false
+  source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+  target_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+  source_member_ids:
+  - Qf1i_0001
+  possible_target_member_ids:
+  - Qf1i_0004
+  source_group_member_ids:
+  - Qf1i_0001
+  target_group_member_ids:
+  - Qf1i_0004
+  preview_source_member_id: Qf1i_0001
+  preview_target_member_id: Qf1i_0004
+  actuation_count: 1
+  total_absolute_angle_deg: 179.99979780506024
+  preview_segments:
+  - axis: y
+    actuation: free_y
+    signed_angle_deg: 179.99979780506024
+    start_quaternion_xyzw: *id124
+    end_quaternion_xyzw: *id125
+    segment_kind: command
+  planning_assumption: 'pose_to_group: exact source pose; any qualifying target member'
+  contact_feasibility_evaluated: false
+  preference_cost:
+  - 1
+  - 1
+  - 179.99979780506024
+  - 0
+  prior_group_transfer_id: group:3->2:34a17623b82e4c53cc55
+  source_pose_specific: true
+  source_group_id: 3
+  target_group_id: 2
+  applicable_source_pose_ids: &id205
+  - 3
+  accepted_target_pose_ids: *id017
+  profile_requirements:
+    assigned_profile: true
+    explicit_source_group_calibration: true
+    required_source_pose_ids:
+    - 3
+pose_group_routes:
+- edge_id: pose-group-route:e32a00e19ebb1400ecf5
+  source: 0
+  target: 1
+  target_group_id: 1
+  target_group_key: Qf1i:group:1:280832da57119d866f32
+  accepted_target_pose_ids: *id025
+  component_edge_ids:
+  - pose-group:420d6506513803d5e68e
+  preference_cost:
+  - 0
+  - 1
+  - 180.0
+  - 0
+- edge_id: pose-group-route:7ecfdd27b3c7cbe4c283
+  source: 0
+  target: 2
+  target_group_id: 2
+  target_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+  accepted_target_pose_ids: *id017
+  component_edge_ids:
+  - pose-group:4a0cff90a65a88178317
+  preference_cost:
+  - 0
+  - 1
+  - 90.0
+  - 0
+- edge_id: pose-group-route:7aed72f57cfeec493317
+  source: 0
+  target: 3
+  target_group_id: 3
+  target_group_key: Qf1i:group:3:268cae743ecc8e9df028
+  accepted_target_pose_ids: *id021
+  component_edge_ids:
+  - pose-group:60f892617afe0d110837
+  preference_cost:
+  - 0
+  - 1
+  - 90.0
+  - 0
+- edge_id: pose-group-route:cbcaaffb179b9e2303cf
+  source: 1
+  target: 0
+  target_group_id: 0
+  target_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+  accepted_target_pose_ids: *id029
+  component_edge_ids:
+  - pose-group:17266e9f1ec1225793fc
+  preference_cost:
+  - 0
+  - 1
+  - 180.0
+  - 0
+- edge_id: pose-group-route:46ffde03ce1fe880c086
+  source: 1
+  target: 2
+  target_group_id: 2
+  target_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+  accepted_target_pose_ids: *id017
+  component_edge_ids:
+  - pose-group:3f07c3793e6b014a07af
+  preference_cost:
+  - 0
+  - 1
+  - 90.0
+  - 0
+- edge_id: pose-group-route:fa8c499c9cbeda4ea3f4
+  source: 1
+  target: 3
+  target_group_id: 3
+  target_group_key: Qf1i:group:3:268cae743ecc8e9df028
+  accepted_target_pose_ids: *id021
+  component_edge_ids:
+  - pose-group:300b0788f92091b637c5
+  preference_cost:
+  - 0
+  - 1
+  - 90.0
+  - 0
+- edge_id: pose-group-route:f7e4c6507b3d83e08b98
+  source: 2
+  target: 0
+  target_group_id: 0
+  target_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+  accepted_target_pose_ids: *id029
+  component_edge_ids:
+  - pose-group:b0bb8776061012759359
+  preference_cost:
+  - 0
+  - 1
+  - 90.0
+  - 0
+- edge_id: pose-group-route:4b0d9491b68174db2033
+  source: 2
+  target: 1
+  target_group_id: 1
+  target_group_key: Qf1i:group:1:280832da57119d866f32
+  accepted_target_pose_ids: *id025
+  component_edge_ids:
+  - pose-group:8a5334a5fcd7ebf17ee3
+  preference_cost:
+  - 0
+  - 1
+  - 90.0
+  - 0
+- edge_id: pose-group-route:9e7137df534f2696926e
+  source: 2
+  target: 3
+  target_group_id: 3
+  target_group_key: Qf1i:group:3:268cae743ecc8e9df028
+  accepted_target_pose_ids: *id021
+  component_edge_ids:
+  - pose-group:533a81cdab6679b7e137
+  preference_cost:
+  - 0
+  - 1
+  - 180.0
+  - 0
+- edge_id: pose-group-route:b1c5f1b327545b681b5f
+  source: 3
+  target: 0
+  target_group_id: 0
+  target_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+  accepted_target_pose_ids: *id029
+  component_edge_ids:
+  - pose-group:092cb8e11ef69ca9c204
+  preference_cost:
+  - 0
+  - 1
+  - 90.0
+  - 0
+- edge_id: pose-group-route:27b5149cff26fbb655da
+  source: 3
+  target: 1
+  target_group_id: 1
+  target_group_key: Qf1i:group:1:280832da57119d866f32
+  accepted_target_pose_ids: *id025
+  component_edge_ids:
+  - pose-group:393c1e14258e05dd6582
+  preference_cost:
+  - 0
+  - 1
+  - 90.0
+  - 0
+- edge_id: pose-group-route:a8a8d347348b8c6ca921
+  source: 3
+  target: 2
+  target_group_id: 2
+  target_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+  accepted_target_pose_ids: *id017
+  component_edge_ids:
+  - pose-group:5ceccdd274e9cf7e098f
+  preference_cost:
+  - 0
+  - 1
+  - 180.0
+  - 0
+pose_groups:
+- group_id: 0
+  group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+  observed_count: 2664
+  observed_frequency_percent: 26.64
+  original_member_ids:
+  - Qf1i_0002
+  planning_member_ids:
+  - Qf1i_0002
+  pose_ids: *id029
+- group_id: 1
+  group_key: Qf1i:group:1:280832da57119d866f32
+  observed_count: 2587
+  observed_frequency_percent: 25.87
+  original_member_ids:
+  - Qf1i_0003
+  planning_member_ids:
+  - Qf1i_0003
+  pose_ids: *id025
+- group_id: 2
+  group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+  observed_count: 2494
+  observed_frequency_percent: 24.94
+  original_member_ids:
+  - Qf1i_0004
+  planning_member_ids:
+  - Qf1i_0004
+  pose_ids: *id017
+- group_id: 3
+  group_key: Qf1i:group:3:268cae743ecc8e9df028
+  observed_count: 2234
+  observed_frequency_percent: 22.34
+  original_member_ids:
+  - Qf1i_0001
+  planning_member_ids:
+  - Qf1i_0001
+  pose_ids: *id021
+pose_to_group:
+  '0': Qf1i:group:0:ae23a5a3e577f9402e0b
+  '1': Qf1i:group:1:280832da57119d866f32
+  '2': Qf1i:group:2:a2ddd1d0f3444759381b
+  '3': Qf1i:group:3:268cae743ecc8e9df028
+filtering:
+  minimum_frequency_percent: 1.0
+  denominator: 10000
+  excluded_members:
+  - Qf1i_0005
+  - Qf1i_0006
+  composite_fallbacks: false
+consumer_export:
+  version: 3
+  planning_semantics: pose_to_group
+  group_keys:
+    '0': Qf1i:group:0:ae23a5a3e577f9402e0b
+    '1': Qf1i:group:1:280832da57119d866f32
+    '2': Qf1i:group:2:a2ddd1d0f3444759381b
+    '3': Qf1i:group:3:268cae743ecc8e9df028
+  calibration_choices:
+  - *id126
+  - *id127
+  - *id128
+  - *id129
+  - *id130
+  - *id131
+  - *id132
+  - *id133
+  - *id134
+  - *id135
+  - *id136
+  - *id137
+  - *id138
+  - *id139
+  - *id140
+  - *id141
+  - *id142
+  - *id143
+  - *id144
+  - *id145
+  - *id146
+  - *id147
+  - *id148
+  - *id149
+  - *id150
+  - *id151
+  - *id152
+  - *id153
+  - *id154
+  - *id155
+  - *id156
+  - *id157
+  - *id158
+  - *id159
+  - *id160
+  - *id161
+  - *id162
+  - *id163
+  - *id164
+  - *id165
+  execution_routes:
+  - route_id: pose-group:092cb8e11ef69ca9c204:profile
+    source: 3
+    target: 0
+    source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+    target_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id166
+    accepted_target_pose_ids: *id029
+    profile_edge_ids:
+    - pose-group:092cb8e11ef69ca9c204
+    steps:
+    - edge_id: pose-group:092cb8e11ef69ca9c204
+      source: 3
+      target: 0
+      required_source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+      required_source_pose_ids: *id166
+      possible_target_pose_ids: *id029
+    priority:
+    - 0
+    - 1
+    - 90.0
+    - 0
+    - 0
+    tie_breaker: pose-group:092cb8e11ef69ca9c204
+    evidence_status: geometry_only
+  - route_id: pose-group:300b0788f92091b637c5:profile
+    source: 1
+    target: 3
+    source_group_key: Qf1i:group:1:280832da57119d866f32
+    target_group_key: Qf1i:group:3:268cae743ecc8e9df028
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id167
+    accepted_target_pose_ids: *id021
+    profile_edge_ids:
+    - pose-group:300b0788f92091b637c5
+    steps:
+    - edge_id: pose-group:300b0788f92091b637c5
+      source: 1
+      target: 3
+      required_source_group_key: Qf1i:group:1:280832da57119d866f32
+      required_source_pose_ids: *id167
+      possible_target_pose_ids: *id021
+    priority:
+    - 0
+    - 1
+    - 90.0
+    - 0
+    - 0
+    tie_breaker: pose-group:300b0788f92091b637c5
+    evidence_status: geometry_only
+  - route_id: pose-group:393c1e14258e05dd6582:profile
+    source: 3
+    target: 1
+    source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+    target_group_key: Qf1i:group:1:280832da57119d866f32
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id168
+    accepted_target_pose_ids: *id025
+    profile_edge_ids:
+    - pose-group:393c1e14258e05dd6582
+    steps:
+    - edge_id: pose-group:393c1e14258e05dd6582
+      source: 3
+      target: 1
+      required_source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+      required_source_pose_ids: *id168
+      possible_target_pose_ids: *id025
+    priority:
+    - 0
+    - 1
+    - 90.0
+    - 0
+    - 0
+    tie_breaker: pose-group:393c1e14258e05dd6582
+    evidence_status: geometry_only
+  - route_id: pose-group:3f07c3793e6b014a07af:profile
+    source: 1
+    target: 2
+    source_group_key: Qf1i:group:1:280832da57119d866f32
+    target_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id169
+    accepted_target_pose_ids: *id017
+    profile_edge_ids:
+    - pose-group:3f07c3793e6b014a07af
+    steps:
+    - edge_id: pose-group:3f07c3793e6b014a07af
+      source: 1
+      target: 2
+      required_source_group_key: Qf1i:group:1:280832da57119d866f32
+      required_source_pose_ids: *id169
+      possible_target_pose_ids: *id017
+    priority:
+    - 0
+    - 1
+    - 90.0
+    - 0
+    - 0
+    tie_breaker: pose-group:3f07c3793e6b014a07af
+    evidence_status: geometry_only
+  - route_id: pose-group:4a0cff90a65a88178317:profile
+    source: 0
+    target: 2
+    source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+    target_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id170
+    accepted_target_pose_ids: *id017
+    profile_edge_ids:
+    - pose-group:4a0cff90a65a88178317
+    steps:
+    - edge_id: pose-group:4a0cff90a65a88178317
+      source: 0
+      target: 2
+      required_source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+      required_source_pose_ids: *id170
+      possible_target_pose_ids: *id017
+    priority:
+    - 0
+    - 1
+    - 90.0
+    - 0
+    - 0
+    tie_breaker: pose-group:4a0cff90a65a88178317
+    evidence_status: geometry_only
+  - route_id: pose-group:60f892617afe0d110837:profile
+    source: 0
+    target: 3
+    source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+    target_group_key: Qf1i:group:3:268cae743ecc8e9df028
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id171
+    accepted_target_pose_ids: *id021
+    profile_edge_ids:
+    - pose-group:60f892617afe0d110837
+    steps:
+    - edge_id: pose-group:60f892617afe0d110837
+      source: 0
+      target: 3
+      required_source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+      required_source_pose_ids: *id171
+      possible_target_pose_ids: *id021
+    priority:
+    - 0
+    - 1
+    - 90.0
+    - 0
+    - 0
+    tie_breaker: pose-group:60f892617afe0d110837
+    evidence_status: geometry_only
+  - route_id: pose-group:8a5334a5fcd7ebf17ee3:profile
+    source: 2
+    target: 1
+    source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+    target_group_key: Qf1i:group:1:280832da57119d866f32
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id172
+    accepted_target_pose_ids: *id025
+    profile_edge_ids:
+    - pose-group:8a5334a5fcd7ebf17ee3
+    steps:
+    - edge_id: pose-group:8a5334a5fcd7ebf17ee3
+      source: 2
+      target: 1
+      required_source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+      required_source_pose_ids: *id172
+      possible_target_pose_ids: *id025
+    priority:
+    - 0
+    - 1
+    - 90.0
+    - 0
+    - 0
+    tie_breaker: pose-group:8a5334a5fcd7ebf17ee3
+    evidence_status: geometry_only
+  - route_id: pose-group:b0bb8776061012759359:profile
+    source: 2
+    target: 0
+    source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+    target_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id173
+    accepted_target_pose_ids: *id029
+    profile_edge_ids:
+    - pose-group:b0bb8776061012759359
+    steps:
+    - edge_id: pose-group:b0bb8776061012759359
+      source: 2
+      target: 0
+      required_source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+      required_source_pose_ids: *id173
+      possible_target_pose_ids: *id029
+    priority:
+    - 0
+    - 1
+    - 90.0
+    - 0
+    - 0
+    tie_breaker: pose-group:b0bb8776061012759359
+    evidence_status: geometry_only
+  - route_id: pose-group:17266e9f1ec1225793fc:profile
+    source: 1
+    target: 0
+    source_group_key: Qf1i:group:1:280832da57119d866f32
+    target_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id174
+    accepted_target_pose_ids: *id029
+    profile_edge_ids:
+    - pose-group:17266e9f1ec1225793fc
+    steps:
+    - edge_id: pose-group:17266e9f1ec1225793fc
+      source: 1
+      target: 0
+      required_source_group_key: Qf1i:group:1:280832da57119d866f32
+      required_source_pose_ids: *id174
+      possible_target_pose_ids: *id029
+    priority:
+    - 0
+    - 1
+    - 180.0
+    - 0
+    - 0
+    tie_breaker: pose-group:17266e9f1ec1225793fc
+    evidence_status: geometry_only
+  - route_id: pose-group:2fa3e85af1d8c0eae270:profile
+    source: 1
+    target: 0
+    source_group_key: Qf1i:group:1:280832da57119d866f32
+    target_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id175
+    accepted_target_pose_ids: *id029
+    profile_edge_ids:
+    - pose-group:2fa3e85af1d8c0eae270
+    steps:
+    - edge_id: pose-group:2fa3e85af1d8c0eae270
+      source: 1
+      target: 0
+      required_source_group_key: Qf1i:group:1:280832da57119d866f32
+      required_source_pose_ids: *id175
+      possible_target_pose_ids: *id029
+    priority:
+    - 0
+    - 1
+    - 180.0
+    - 0
+    - 0
+    tie_breaker: pose-group:2fa3e85af1d8c0eae270
+    evidence_status: geometry_only
+  - route_id: pose-group:420d6506513803d5e68e:profile
+    source: 0
+    target: 1
+    source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+    target_group_key: Qf1i:group:1:280832da57119d866f32
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id176
+    accepted_target_pose_ids: *id025
+    profile_edge_ids:
+    - pose-group:420d6506513803d5e68e
+    steps:
+    - edge_id: pose-group:420d6506513803d5e68e
+      source: 0
+      target: 1
+      required_source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+      required_source_pose_ids: *id176
+      possible_target_pose_ids: *id025
+    priority:
+    - 0
+    - 1
+    - 180.0
+    - 0
+    - 0
+    tie_breaker: pose-group:420d6506513803d5e68e
+    evidence_status: geometry_only
+  - route_id: pose-group:533a81cdab6679b7e137:profile
+    source: 2
+    target: 3
+    source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+    target_group_key: Qf1i:group:3:268cae743ecc8e9df028
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id177
+    accepted_target_pose_ids: *id021
+    profile_edge_ids:
+    - pose-group:533a81cdab6679b7e137
+    steps:
+    - edge_id: pose-group:533a81cdab6679b7e137
+      source: 2
+      target: 3
+      required_source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+      required_source_pose_ids: *id177
+      possible_target_pose_ids: *id021
+    priority:
+    - 0
+    - 1
+    - 180.0
+    - 0
+    - 0
+    tie_breaker: pose-group:533a81cdab6679b7e137
+    evidence_status: geometry_only
+  - route_id: pose-group:5ceccdd274e9cf7e098f:profile
+    source: 3
+    target: 2
+    source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+    target_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id178
+    accepted_target_pose_ids: *id017
+    profile_edge_ids:
+    - pose-group:5ceccdd274e9cf7e098f
+    steps:
+    - edge_id: pose-group:5ceccdd274e9cf7e098f
+      source: 3
+      target: 2
+      required_source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+      required_source_pose_ids: *id178
+      possible_target_pose_ids: *id017
+    priority:
+    - 0
+    - 1
+    - 180.0
+    - 0
+    - 0
+    tie_breaker: pose-group:5ceccdd274e9cf7e098f
+    evidence_status: geometry_only
+  - route_id: pose-group:7f598f809d9aec35bf36:profile
+    source: 2
+    target: 3
+    source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+    target_group_key: Qf1i:group:3:268cae743ecc8e9df028
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id179
+    accepted_target_pose_ids: *id021
+    profile_edge_ids:
+    - pose-group:7f598f809d9aec35bf36
+    steps:
+    - edge_id: pose-group:7f598f809d9aec35bf36
+      source: 2
+      target: 3
+      required_source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+      required_source_pose_ids: *id179
+      possible_target_pose_ids: *id021
+    priority:
+    - 0
+    - 1
+    - 180.0
+    - 0
+    - 0
+    tie_breaker: pose-group:7f598f809d9aec35bf36
+    evidence_status: geometry_only
+  - route_id: pose-group:896690831d537f46753e:profile
+    source: 1
+    target: 0
+    source_group_key: Qf1i:group:1:280832da57119d866f32
+    target_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id180
+    accepted_target_pose_ids: *id029
+    profile_edge_ids:
+    - pose-group:896690831d537f46753e
+    steps:
+    - edge_id: pose-group:896690831d537f46753e
+      source: 1
+      target: 0
+      required_source_group_key: Qf1i:group:1:280832da57119d866f32
+      required_source_pose_ids: *id180
+      possible_target_pose_ids: *id029
+    priority:
+    - 0
+    - 1
+    - 180.0
+    - 0
+    - 0
+    tie_breaker: pose-group:896690831d537f46753e
+    evidence_status: geometry_only
+  - route_id: pose-group:9143c97852cc199d3d1b:profile
+    source: 3
+    target: 2
+    source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+    target_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id181
+    accepted_target_pose_ids: *id017
+    profile_edge_ids:
+    - pose-group:9143c97852cc199d3d1b
+    steps:
+    - edge_id: pose-group:9143c97852cc199d3d1b
+      source: 3
+      target: 2
+      required_source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+      required_source_pose_ids: *id181
+      possible_target_pose_ids: *id017
+    priority:
+    - 0
+    - 1
+    - 180.0
+    - 0
+    - 0
+    tie_breaker: pose-group:9143c97852cc199d3d1b
+    evidence_status: geometry_only
+  - route_id: pose-group:91e1365b584a4b8c2145:profile
+    source: 2
+    target: 3
+    source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+    target_group_key: Qf1i:group:3:268cae743ecc8e9df028
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id182
+    accepted_target_pose_ids: *id021
+    profile_edge_ids:
+    - pose-group:91e1365b584a4b8c2145
+    steps:
+    - edge_id: pose-group:91e1365b584a4b8c2145
+      source: 2
+      target: 3
+      required_source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+      required_source_pose_ids: *id182
+      possible_target_pose_ids: *id021
+    priority:
+    - 0
+    - 1
+    - 180.0
+    - 0
+    - 0
+    tie_breaker: pose-group:91e1365b584a4b8c2145
+    evidence_status: geometry_only
+  - route_id: pose-group:97eddb5bd449caf50f68:profile
+    source: 1
+    target: 0
+    source_group_key: Qf1i:group:1:280832da57119d866f32
+    target_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id183
+    accepted_target_pose_ids: *id029
+    profile_edge_ids:
+    - pose-group:97eddb5bd449caf50f68
+    steps:
+    - edge_id: pose-group:97eddb5bd449caf50f68
+      source: 1
+      target: 0
+      required_source_group_key: Qf1i:group:1:280832da57119d866f32
+      required_source_pose_ids: *id183
+      possible_target_pose_ids: *id029
+    priority:
+    - 0
+    - 1
+    - 180.0
+    - 0
+    - 0
+    tie_breaker: pose-group:97eddb5bd449caf50f68
+    evidence_status: geometry_only
+  - route_id: pose-group:c4aa43edf4d56d6184d0:profile
+    source: 2
+    target: 3
+    source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+    target_group_key: Qf1i:group:3:268cae743ecc8e9df028
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id184
+    accepted_target_pose_ids: *id021
+    profile_edge_ids:
+    - pose-group:c4aa43edf4d56d6184d0
+    steps:
+    - edge_id: pose-group:c4aa43edf4d56d6184d0
+      source: 2
+      target: 3
+      required_source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+      required_source_pose_ids: *id184
+      possible_target_pose_ids: *id021
+    priority:
+    - 0
+    - 1
+    - 180.0
+    - 0
+    - 0
+    tie_breaker: pose-group:c4aa43edf4d56d6184d0
+    evidence_status: geometry_only
+  - route_id: pose-group:d159c997a7486ae11701:profile
+    source: 3
+    target: 2
+    source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+    target_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id185
+    accepted_target_pose_ids: *id017
+    profile_edge_ids:
+    - pose-group:d159c997a7486ae11701
+    steps:
+    - edge_id: pose-group:d159c997a7486ae11701
+      source: 3
+      target: 2
+      required_source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+      required_source_pose_ids: *id185
+      possible_target_pose_ids: *id017
+    priority:
+    - 0
+    - 1
+    - 180.0
+    - 0
+    - 0
+    tie_breaker: pose-group:d159c997a7486ae11701
+    evidence_status: geometry_only
+  - route_id: pose-group:ebfef174cd93efd8f9b5:profile
+    source: 0
+    target: 1
+    source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+    target_group_key: Qf1i:group:1:280832da57119d866f32
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id186
+    accepted_target_pose_ids: *id025
+    profile_edge_ids:
+    - pose-group:ebfef174cd93efd8f9b5
+    steps:
+    - edge_id: pose-group:ebfef174cd93efd8f9b5
+      source: 0
+      target: 1
+      required_source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+      required_source_pose_ids: *id186
+      possible_target_pose_ids: *id025
+    priority:
+    - 0
+    - 1
+    - 180.0
+    - 0
+    - 0
+    tie_breaker: pose-group:ebfef174cd93efd8f9b5
+    evidence_status: geometry_only
+  - route_id: pose-group:f02f5c2f0ab8fdd6b63b:profile
+    source: 3
+    target: 2
+    source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+    target_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id187
+    accepted_target_pose_ids: *id017
+    profile_edge_ids:
+    - pose-group:f02f5c2f0ab8fdd6b63b
+    steps:
+    - edge_id: pose-group:f02f5c2f0ab8fdd6b63b
+      source: 3
+      target: 2
+      required_source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+      required_source_pose_ids: *id187
+      possible_target_pose_ids: *id017
+    priority:
+    - 0
+    - 1
+    - 180.0
+    - 0
+    - 0
+    tie_breaker: pose-group:f02f5c2f0ab8fdd6b63b
+    evidence_status: geometry_only
+  - route_id: pose-group:f6942feb08a1c4b43695:profile
+    source: 0
+    target: 1
+    source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+    target_group_key: Qf1i:group:1:280832da57119d866f32
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id188
+    accepted_target_pose_ids: *id025
+    profile_edge_ids:
+    - pose-group:f6942feb08a1c4b43695
+    steps:
+    - edge_id: pose-group:f6942feb08a1c4b43695
+      source: 0
+      target: 1
+      required_source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+      required_source_pose_ids: *id188
+      possible_target_pose_ids: *id025
+    priority:
+    - 0
+    - 1
+    - 180.0
+    - 0
+    - 0
+    tie_breaker: pose-group:f6942feb08a1c4b43695
+    evidence_status: geometry_only
+  - route_id: pose-group:fd1d51d6220c1a53ac06:profile
+    source: 0
+    target: 1
+    source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+    target_group_key: Qf1i:group:1:280832da57119d866f32
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id189
+    accepted_target_pose_ids: *id025
+    profile_edge_ids:
+    - pose-group:fd1d51d6220c1a53ac06
+    steps:
+    - edge_id: pose-group:fd1d51d6220c1a53ac06
+      source: 0
+      target: 1
+      required_source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+      required_source_pose_ids: *id189
+      possible_target_pose_ids: *id025
+    priority:
+    - 0
+    - 1
+    - 180.0
+    - 0
+    - 0
+    tie_breaker: pose-group:fd1d51d6220c1a53ac06
+    evidence_status: geometry_only
+  - route_id: pose-group:f06c7ecde4a6a25aa8b0:profile
+    source: 2
+    target: 1
+    source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+    target_group_key: Qf1i:group:1:280832da57119d866f32
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id190
+    accepted_target_pose_ids: *id025
+    profile_edge_ids:
+    - pose-group:f06c7ecde4a6a25aa8b0
+    steps:
+    - edge_id: pose-group:f06c7ecde4a6a25aa8b0
+      source: 2
+      target: 1
+      required_source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+      required_source_pose_ids: *id190
+      possible_target_pose_ids: *id025
+    priority:
+    - 1
+    - 1
+    - 89.9984558815779
+    - 0
+    - 0
+    tie_breaker: pose-group:f06c7ecde4a6a25aa8b0
+    evidence_status: geometry_only
+  - route_id: pose-group:f62a3d276409ba767a3f:profile
+    source: 1
+    target: 2
+    source_group_key: Qf1i:group:1:280832da57119d866f32
+    target_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id191
+    accepted_target_pose_ids: *id017
+    profile_edge_ids:
+    - pose-group:f62a3d276409ba767a3f
+    steps:
+    - edge_id: pose-group:f62a3d276409ba767a3f
+      source: 1
+      target: 2
+      required_source_group_key: Qf1i:group:1:280832da57119d866f32
+      required_source_pose_ids: *id191
+      possible_target_pose_ids: *id017
+    priority:
+    - 1
+    - 1
+    - 89.99845588157791
+    - 0
+    - 0
+    tie_breaker: pose-group:f62a3d276409ba767a3f
+    evidence_status: geometry_only
+  - route_id: pose-group:3c3f9c17c7c6a6aea2d7:profile
+    source: 0
+    target: 3
+    source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+    target_group_key: Qf1i:group:3:268cae743ecc8e9df028
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id192
+    accepted_target_pose_ids: *id021
+    profile_edge_ids:
+    - pose-group:3c3f9c17c7c6a6aea2d7
+    steps:
+    - edge_id: pose-group:3c3f9c17c7c6a6aea2d7
+      source: 0
+      target: 3
+      required_source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+      required_source_pose_ids: *id192
+      possible_target_pose_ids: *id021
+    priority:
+    - 1
+    - 1
+    - 89.99911889286689
+    - 0
+    - 0
+    tie_breaker: pose-group:3c3f9c17c7c6a6aea2d7
+    evidence_status: geometry_only
+  - route_id: pose-group:ac42e8d28a1c73da57fd:profile
+    source: 3
+    target: 0
+    source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+    target_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id193
+    accepted_target_pose_ids: *id029
+    profile_edge_ids:
+    - pose-group:ac42e8d28a1c73da57fd
+    steps:
+    - edge_id: pose-group:ac42e8d28a1c73da57fd
+      source: 3
+      target: 0
+      required_source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+      required_source_pose_ids: *id193
+      possible_target_pose_ids: *id029
+    priority:
+    - 1
+    - 1
+    - 89.99911889286689
+    - 0
+    - 0
+    tie_breaker: pose-group:ac42e8d28a1c73da57fd
+    evidence_status: geometry_only
+  - route_id: pose-group:5987a38049247a27ab86:profile
+    source: 0
+    target: 2
+    source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+    target_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id194
+    accepted_target_pose_ids: *id017
+    profile_edge_ids:
+    - pose-group:5987a38049247a27ab86
+    steps:
+    - edge_id: pose-group:5987a38049247a27ab86
+      source: 0
+      target: 2
+      required_source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+      required_source_pose_ids: *id194
+      possible_target_pose_ids: *id017
+    priority:
+    - 1
+    - 1
+    - 90.00034760623035
+    - 0
+    - 0
+    tie_breaker: pose-group:5987a38049247a27ab86
+    evidence_status: geometry_only
+  - route_id: pose-group:4f7f61ba8e0ccf585513:profile
+    source: 2
+    target: 0
+    source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+    target_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id195
+    accepted_target_pose_ids: *id029
+    profile_edge_ids:
+    - pose-group:4f7f61ba8e0ccf585513
+    steps:
+    - edge_id: pose-group:4f7f61ba8e0ccf585513
+      source: 2
+      target: 0
+      required_source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+      required_source_pose_ids: *id195
+      possible_target_pose_ids: *id029
+    priority:
+    - 1
+    - 1
+    - 90.00034760623036
+    - 0
+    - 0
+    tie_breaker: pose-group:4f7f61ba8e0ccf585513
+    evidence_status: geometry_only
+  - route_id: pose-group:c867da04573c6c2af6fa:profile
+    source: 1
+    target: 3
+    source_group_key: Qf1i:group:1:280832da57119d866f32
+    target_group_key: Qf1i:group:3:268cae743ecc8e9df028
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id196
+    accepted_target_pose_ids: *id021
+    profile_edge_ids:
+    - pose-group:c867da04573c6c2af6fa
+    steps:
+    - edge_id: pose-group:c867da04573c6c2af6fa
+      source: 1
+      target: 3
+      required_source_group_key: Qf1i:group:1:280832da57119d866f32
+      required_source_pose_ids: *id196
+      possible_target_pose_ids: *id021
+    priority:
+    - 1
+    - 1
+    - 90.00207978173158
+    - 0
+    - 0
+    tie_breaker: pose-group:c867da04573c6c2af6fa
+    evidence_status: geometry_only
+  - route_id: pose-group:d8fd4b2c80282d40a194:profile
+    source: 3
+    target: 1
+    source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+    target_group_key: Qf1i:group:1:280832da57119d866f32
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id197
+    accepted_target_pose_ids: *id025
+    profile_edge_ids:
+    - pose-group:d8fd4b2c80282d40a194
+    steps:
+    - edge_id: pose-group:d8fd4b2c80282d40a194
+      source: 3
+      target: 1
+      required_source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+      required_source_pose_ids: *id197
+      possible_target_pose_ids: *id025
+    priority:
+    - 1
+    - 1
+    - 90.00207978173158
+    - 0
+    - 0
+    tie_breaker: pose-group:d8fd4b2c80282d40a194
+    evidence_status: geometry_only
+  - route_id: pose-group:cb9b67a65c191d05e24c:profile
+    source: 1
+    target: 0
+    source_group_key: Qf1i:group:1:280832da57119d866f32
+    target_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id198
+    accepted_target_pose_ids: *id029
+    profile_edge_ids:
+    - pose-group:cb9b67a65c191d05e24c
+    steps:
+    - edge_id: pose-group:cb9b67a65c191d05e24c
+      source: 1
+      target: 0
+      required_source_group_key: Qf1i:group:1:280832da57119d866f32
+      required_source_pose_ids: *id198
+      possible_target_pose_ids: *id029
+    priority:
+    - 1
+    - 1
+    - 179.99078244033808
+    - 0
+    - 0
+    tie_breaker: pose-group:cb9b67a65c191d05e24c
+    evidence_status: geometry_only
+  - route_id: pose-group:dc9eec1bfa30d90b2654:profile
+    source: 0
+    target: 1
+    source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+    target_group_key: Qf1i:group:1:280832da57119d866f32
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id199
+    accepted_target_pose_ids: *id025
+    profile_edge_ids:
+    - pose-group:dc9eec1bfa30d90b2654
+    steps:
+    - edge_id: pose-group:dc9eec1bfa30d90b2654
+      source: 0
+      target: 1
+      required_source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+      required_source_pose_ids: *id199
+      possible_target_pose_ids: *id025
+    priority:
+    - 1
+    - 1
+    - 179.99078244033808
+    - 0
+    - 0
+    tie_breaker: pose-group:dc9eec1bfa30d90b2654
+    evidence_status: geometry_only
+  - route_id: pose-group:1d603ef63aa90c180bf6:profile
+    source: 0
+    target: 1
+    source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+    target_group_key: Qf1i:group:1:280832da57119d866f32
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id200
+    accepted_target_pose_ids: *id025
+    profile_edge_ids:
+    - pose-group:1d603ef63aa90c180bf6
+    steps:
+    - edge_id: pose-group:1d603ef63aa90c180bf6
+      source: 0
+      target: 1
+      required_source_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+      required_source_pose_ids: *id200
+      possible_target_pose_ids: *id025
+    priority:
+    - 1
+    - 1
+    - 179.99880283099645
+    - 0
+    - 0
+    tie_breaker: pose-group:1d603ef63aa90c180bf6
+    evidence_status: geometry_only
+  - route_id: pose-group:e53dee8df90ace7f8c11:profile
+    source: 1
+    target: 0
+    source_group_key: Qf1i:group:1:280832da57119d866f32
+    target_group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id201
+    accepted_target_pose_ids: *id029
+    profile_edge_ids:
+    - pose-group:e53dee8df90ace7f8c11
+    steps:
+    - edge_id: pose-group:e53dee8df90ace7f8c11
+      source: 1
+      target: 0
+      required_source_group_key: Qf1i:group:1:280832da57119d866f32
+      required_source_pose_ids: *id201
+      possible_target_pose_ids: *id029
+    priority:
+    - 1
+    - 1
+    - 179.99880283099645
+    - 0
+    - 0
+    tie_breaker: pose-group:e53dee8df90ace7f8c11
+    evidence_status: geometry_only
+  - route_id: pose-group:3413751b9e7b0a4b0cc0:profile
+    source: 3
+    target: 2
+    source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+    target_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id202
+    accepted_target_pose_ids: *id017
+    profile_edge_ids:
+    - pose-group:3413751b9e7b0a4b0cc0
+    steps:
+    - edge_id: pose-group:3413751b9e7b0a4b0cc0
+      source: 3
+      target: 2
+      required_source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+      required_source_pose_ids: *id202
+      possible_target_pose_ids: *id017
+    priority:
+    - 1
+    - 1
+    - 179.99946452015243
+    - 0
+    - 0
+    tie_breaker: pose-group:3413751b9e7b0a4b0cc0
+    evidence_status: geometry_only
+  - route_id: pose-group:3c2c2b2ec7ebfbbac8e4:profile
+    source: 2
+    target: 3
+    source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+    target_group_key: Qf1i:group:3:268cae743ecc8e9df028
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id203
+    accepted_target_pose_ids: *id021
+    profile_edge_ids:
+    - pose-group:3c2c2b2ec7ebfbbac8e4
+    steps:
+    - edge_id: pose-group:3c2c2b2ec7ebfbbac8e4
+      source: 2
+      target: 3
+      required_source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+      required_source_pose_ids: *id203
+      possible_target_pose_ids: *id021
+    priority:
+    - 1
+    - 1
+    - 179.99946452015243
+    - 0
+    - 0
+    tie_breaker: pose-group:3c2c2b2ec7ebfbbac8e4
+    evidence_status: geometry_only
+  - route_id: pose-group:9ee6352a236ab7d965ca:profile
+    source: 2
+    target: 3
+    source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+    target_group_key: Qf1i:group:3:268cae743ecc8e9df028
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id204
+    accepted_target_pose_ids: *id021
+    profile_edge_ids:
+    - pose-group:9ee6352a236ab7d965ca
+    steps:
+    - edge_id: pose-group:9ee6352a236ab7d965ca
+      source: 2
+      target: 3
+      required_source_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+      required_source_pose_ids: *id204
+      possible_target_pose_ids: *id021
+    priority:
+    - 1
+    - 1
+    - 179.99979780506024
+    - 0
+    - 0
+    tie_breaker: pose-group:9ee6352a236ab7d965ca
+    evidence_status: geometry_only
+  - route_id: pose-group:ab2cb957089887bd24f7:profile
+    source: 3
+    target: 2
+    source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+    target_group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+    source_pose_specific: true
+    group_semantics: true
+    applicable_source_pose_ids: *id205
+    accepted_target_pose_ids: *id017
+    profile_edge_ids:
+    - pose-group:ab2cb957089887bd24f7
+    steps:
+    - edge_id: pose-group:ab2cb957089887bd24f7
+      source: 3
+      target: 2
+      required_source_group_key: Qf1i:group:3:268cae743ecc8e9df028
+      required_source_pose_ids: *id205
+      possible_target_pose_ids: *id017
+    priority:
+    - 1
+    - 1
+    - 179.99979780506024
+    - 0
+    - 0
+    tie_breaker: pose-group:ab2cb957089887bd24f7
+    evidence_status: geometry_only
+  legacy_execution_routes: []
+  route_policy: exported_only; exact observed source pose; assigned profile and source-group
+    calibration required
+  pose_groups:
+  - group_id: 0
+    group_key: Qf1i:group:0:ae23a5a3e577f9402e0b
+    observed_count: 2664
+    observed_frequency_percent: 26.64
+    original_member_ids:
+    - Qf1i_0002
+    planning_member_ids:
+    - Qf1i_0002
+    pose_ids:
+    - 0
+  - group_id: 1
+    group_key: Qf1i:group:1:280832da57119d866f32
+    observed_count: 2587
+    observed_frequency_percent: 25.87
+    original_member_ids:
+    - Qf1i_0003
+    planning_member_ids:
+    - Qf1i_0003
+    pose_ids:
+    - 1
+  - group_id: 2
+    group_key: Qf1i:group:2:a2ddd1d0f3444759381b
+    observed_count: 2494
+    observed_frequency_percent: 24.94
+    original_member_ids:
+    - Qf1i_0004
+    planning_member_ids:
+    - Qf1i_0004
+    pose_ids:
+    - 2
+  - group_id: 3
+    group_key: Qf1i:group:3:268cae743ecc8e9df028
+    observed_count: 2234
+    observed_frequency_percent: 22.34
+    original_member_ids:
+    - Qf1i_0001
+    planning_member_ids:
+    - Qf1i_0001
+    pose_ids:
+    - 3
+  same_group_target_satisfied: true
+  composite_fallbacks: false
+group_keys:
+  '0': Qf1i:group:0:ae23a5a3e577f9402e0b
+  '1': Qf1i:group:1:280832da57119d866f32
+  '2': Qf1i:group:2:a2ddd1d0f3444759381b
+  '3': Qf1i:group:3:268cae743ecc8e9df028
+group_transfers: []
+group_routes: []
+connectivity:
+  groups:
+    cartesian:
+      strongly_connected_components:
+      - - 0
+        - 1
+        - 2
+        - 3
+      unreachable_pairs: []
+      reachable_pair_count: 12
+      total_pair_count: 12
+      strongly_connected: true
+    all_candidates:
+      strongly_connected_components:
+      - - 0
+        - 1
+        - 2
+        - 3
+      unreachable_pairs: []
+      reachable_pair_count: 12
+      total_pair_count: 12
+      strongly_connected: true
+    transfer_count: 40
+    planning_assumption: Group projection only; exact source applicability is mandatory.
+      See pose_to_group.
+    endpoint_tolerance_deg: 1.0
+  poses:
+    same_group_no_motion_pairs: []
+    motion_reachable_pair_count: 12
+    unreachable_pairs: []
+  pose_to_group:
+    total_pair_count: 12
+    direct_pair_count: 12
+    reachable_pair_count: 12
+    unreachable_pairs: []
+    same_group_target_satisfied: true
+    intermediate_policy: Continue only when the accepted arrival group contains one
+      qualifying pose; otherwise observe the exact pose again.
+member_states:
+- member_id: Qf1i_0001
+  group_id: 3
+  quaternion_xyzw:
+  - -0.9999999994857665
+  - 2.093652165202255e-05
+  - 1.816362267882401e-05
+  - 1.613108656850493e-05
+  position_com_chute_mm:
+  - 443.90613415998973
+  - 39.99056649547103
+  - 5.279495690311167
+  retained: true
+  observed_count: 2234
+  observed_frequency_percent: 22.34
+- member_id: Qf1i_0002
+  group_id: 0
+  quaternion_xyzw:
+  - 9.875694961207379e-05
+  - -0.7071008130164302
+  - -0.7071127397899267
+  - 6.087160209638677e-05
+  position_com_chute_mm:
+  - 444.1598794304594
+  - 4.713827731030489
+  - 40.00396944725897
+  retained: true
+  observed_count: 2664
+  observed_frequency_percent: 26.64
+- member_id: Qf1i_0003
+  group_id: 1
+  quaternion_xyzw:
+  - -3.22910768125048e-05
+  - 0.7071053551318355
+  - -0.7071082063706638
+  - 1.3580505107376417e-05
+  position_com_chute_mm:
+  - 444.0290243775861
+  - 5.285202617831467
+  - 40.002423314591105
+  retained: true
+  observed_count: 2587
+  observed_frequency_percent: 25.87
+- member_id: Qf1i_0004
+  group_id: 2
+  quaternion_xyzw:
+  - 1.1458691235755047e-05
+  - 1.6398717408213132e-05
+  - 1.126111532009181e-05
+  - 0.999999999736484
+  position_com_chute_mm:
+  - 443.2482278237419
+  - 40.004131978201265
+  - 4.716130702241694
+  retained: true
+  observed_count: 2494
+  observed_frequency_percent: 24.94
+- member_id: Qf1i_0005
+  group_id: 4
+  quaternion_xyzw:
+  - -0.5000036240814771
+  - -0.49999815345987303
+  - 0.49999646015660254
+  - 0.5000017622698675
+  position_com_chute_mm:
+  - 443.61745703093277
+  - 39.996785665679106
+  - 39.996389282388954
+  retained: false
+  observed_count: 3
+  observed_frequency_percent: 0.03
+- member_id: Qf1i_0006
+  group_id: 5
+  quaternion_xyzw:
+  - -0.7071012216934488
+  - -2.330636671327158e-05
+  - -0.7071123398518238
+  - 2.3784965313244925e-05
+  position_com_chute_mm:
+  - 443.2249009016541
+  - 39.9948329944735
+  - 40.00076422927767
+  retained: false
+  observed_count: 2
+  observed_frequency_percent: 0.02
+member_transfers: []
+member_routes: []

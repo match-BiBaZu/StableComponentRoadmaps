@@ -179,7 +179,8 @@ def load_source(path: str | Path) -> PoseSource:
         files.add(other_registry)
     if config_path.is_file():
         files.add(config_path)
-    for name in ('original_observations.json', 'groups.json', 'membership.csv', 'grouping_geometry.json'):
+    for name in ('original_observations.json', 'groups.json', 'membership.csv', 'grouping_geometry.json',
+                 'catalogue.json', 'source_poses.json', 'grouping-evidence.json', 'group_memberships.csv'):
         evidence = path.with_name(name)
         if evidence.is_file():
             files.add(evidence)

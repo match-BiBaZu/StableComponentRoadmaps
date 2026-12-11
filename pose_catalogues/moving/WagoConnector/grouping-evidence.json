@@ -1,0 +1,1545 @@
+{
+  "model": "observed-seated-geodesic-basins-v1",
+  "barrier_mm": 0.5,
+  "max_angle_deg": 60.0,
+  "sampling_step_deg": 0.1,
+  "paths": [
+    {
+      "source": "WagoConnector_0001",
+      "target": "WagoConnector_0002",
+      "angle_deg": 90.00119806792547,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0001",
+      "target": "WagoConnector_0003",
+      "angle_deg": 89.99933217410282,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0001",
+      "target": "WagoConnector_0004",
+      "angle_deg": 90.69272287632464,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0001",
+      "target": "WagoConnector_0005",
+      "angle_deg": 120.00232726505958,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0001",
+      "target": "WagoConnector_0006",
+      "angle_deg": 120.39869461605682,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0001",
+      "target": "WagoConnector_0007",
+      "angle_deg": 179.47233520744965,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0001",
+      "target": "WagoConnector_0008",
+      "angle_deg": 179.63259838547071,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0001",
+      "target": "WagoConnector_0009",
+      "angle_deg": 179.99818302826571,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0001",
+      "target": "WagoConnector_0010",
+      "angle_deg": 179.99186486551025,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0001",
+      "target": "WagoConnector_0011",
+      "angle_deg": 179.99384681615007,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0001",
+      "target": "WagoConnector_0012",
+      "angle_deg": 179.9990802474854,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0001",
+      "target": "WagoConnector_0013",
+      "angle_deg": 179.9951867609244,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0001",
+      "target": "WagoConnector_0014",
+      "angle_deg": 119.99706593086903,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0001",
+      "target": "WagoConnector_0015",
+      "angle_deg": 119.60127918668864,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0001",
+      "target": "WagoConnector_0016",
+      "angle_deg": 89.98957012487564,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0001",
+      "target": "WagoConnector_0017",
+      "angle_deg": 120.00770597166503,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0001",
+      "target": "WagoConnector_0018",
+      "angle_deg": 120.39796524901574,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0001",
+      "target": "WagoConnector_0019",
+      "angle_deg": 179.64577509962626,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0001",
+      "target": "WagoConnector_0020",
+      "angle_deg": 121.79365413022094,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0001",
+      "target": "WagoConnector_0021",
+      "angle_deg": 90.00411808468601,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0002",
+      "target": "WagoConnector_0003",
+      "angle_deg": 119.9983335139145,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0002",
+      "target": "WagoConnector_0004",
+      "angle_deg": 120.40090067334177,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0002",
+      "target": "WagoConnector_0005",
+      "angle_deg": 90.00149447231286,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0002",
+      "target": "WagoConnector_0006",
+      "angle_deg": 90.69325313051104,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0002",
+      "target": "WagoConnector_0007",
+      "angle_deg": 179.62460284142816,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0002",
+      "target": "WagoConnector_0008",
+      "angle_deg": 179.47560458895623,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0002",
+      "target": "WagoConnector_0009",
+      "angle_deg": 179.99885634017653,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0002",
+      "target": "WagoConnector_0010",
+      "angle_deg": 90.00812695352084,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0002",
+      "target": "WagoConnector_0011",
+      "angle_deg": 120.00825095306342,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0002",
+      "target": "WagoConnector_0012",
+      "angle_deg": 179.99917909166172,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0002",
+      "target": "WagoConnector_0013",
+      "angle_deg": 119.60013863472905,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0002",
+      "target": "WagoConnector_0014",
+      "angle_deg": 179.99949559097075,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0002",
+      "target": "WagoConnector_0015",
+      "angle_deg": 179.998884100136,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0002",
+      "target": "WagoConnector_0016",
+      "angle_deg": 179.98959928174025,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0002",
+      "target": "WagoConnector_0017",
+      "angle_deg": 90.0050619609209,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0002",
+      "target": "WagoConnector_0018",
+      "angle_deg": 89.99748604074504,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0002",
+      "target": "WagoConnector_0019",
+      "angle_deg": 120.29111914250257,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0002",
+      "target": "WagoConnector_0020",
+      "angle_deg": 177.7976364080253,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0002",
+      "target": "WagoConnector_0021",
+      "angle_deg": 120.40385235173112,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0003",
+      "target": "WagoConnector_0004",
+      "angle_deg": 179.30794499240284,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0003",
+      "target": "WagoConnector_0005",
+      "angle_deg": 89.99858485282806,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0003",
+      "target": "WagoConnector_0006",
+      "angle_deg": 179.5153140624613,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0003",
+      "target": "WagoConnector_0007",
+      "angle_deg": 89.47300303445843,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0003",
+      "target": "WagoConnector_0008",
+      "angle_deg": 119.69932252487745,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0003",
+      "target": "WagoConnector_0009",
+      "angle_deg": 120.00112474958225,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0003",
+      "target": "WagoConnector_0010",
+      "angle_deg": 179.99533762817777,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0003",
+      "target": "WagoConnector_0011",
+      "angle_deg": 179.9915834386536,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0003",
+      "target": "WagoConnector_0012",
+      "angle_deg": 179.99997771552884,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0003",
+      "target": "WagoConnector_0013",
+      "angle_deg": 179.99908169288682,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0003",
+      "target": "WagoConnector_0014",
+      "angle_deg": 179.9920627048778,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0003",
+      "target": "WagoConnector_0015",
+      "angle_deg": 90.0025806152341,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0003",
+      "target": "WagoConnector_0016",
+      "angle_deg": 120.297160296896,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0003",
+      "target": "WagoConnector_0017",
+      "angle_deg": 90.00087204225585,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0003",
+      "target": "WagoConnector_0018",
+      "angle_deg": 179.51348615857728,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0003",
+      "target": "WagoConnector_0019",
+      "angle_deg": 119.71146446554552,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0003",
+      "target": "WagoConnector_0020",
+      "angle_deg": 179.51297906347764,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0003",
+      "target": "WagoConnector_0021",
+      "angle_deg": 120.40078659030772,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0004",
+      "target": "WagoConnector_0005",
+      "angle_deg": 179.50816070932655,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0004",
+      "target": "WagoConnector_0006",
+      "angle_deg": 90.00134757217589,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0004",
+      "target": "WagoConnector_0007",
+      "angle_deg": 89.83494199261847,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0004",
+      "target": "WagoConnector_0008",
+      "angle_deg": 119.89905537432253,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0004",
+      "target": "WagoConnector_0009",
+      "angle_deg": 119.59814060086445,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0004",
+      "target": "WagoConnector_0010",
+      "angle_deg": 179.99626623560897,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0004",
+      "target": "WagoConnector_0011",
+      "angle_deg": 179.99801535317837,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0004",
+      "target": "WagoConnector_0012",
+      "angle_deg": 179.99806955260254,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0004",
+      "target": "WagoConnector_0013",
+      "angle_deg": 179.99149695676002,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0004",
+      "target": "WagoConnector_0014",
+      "angle_deg": 90.00938319546472,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0004",
+      "target": "WagoConnector_0015",
+      "angle_deg": 179.9979908167998,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0004",
+      "target": "WagoConnector_0016",
+      "angle_deg": 120.09203674838166,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0004",
+      "target": "WagoConnector_0017",
+      "angle_deg": 179.50259278304452,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0004",
+      "target": "WagoConnector_0018",
+      "angle_deg": 89.99659572443306,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0004",
+      "target": "WagoConnector_0019",
+      "angle_deg": 119.88670611101782,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0004",
+      "target": "WagoConnector_0020",
+      "angle_deg": 92.4066693446233,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0004",
+      "target": "WagoConnector_0021",
+      "angle_deg": 120.00241787562948,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0005",
+      "target": "WagoConnector_0006",
+      "angle_deg": 179.30525259643238,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0005",
+      "target": "WagoConnector_0007",
+      "angle_deg": 119.69224209617305,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0005",
+      "target": "WagoConnector_0008",
+      "angle_deg": 89.4741101715144,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0005",
+      "target": "WagoConnector_0009",
+      "angle_deg": 179.99851791590888,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0005",
+      "target": "WagoConnector_0010",
+      "angle_deg": 120.30712937628678,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0005",
+      "target": "WagoConnector_0011",
+      "angle_deg": 179.98816945350663,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0005",
+      "target": "WagoConnector_0012",
+      "angle_deg": 120.00014213801612,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0005",
+      "target": "WagoConnector_0013",
+      "angle_deg": 90.00255607934946,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0005",
+      "target": "WagoConnector_0014",
+      "angle_deg": 179.99457537399118,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0005",
+      "target": "WagoConnector_0015",
+      "angle_deg": 179.99910015116717,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0005",
+      "target": "WagoConnector_0016",
+      "angle_deg": 179.99730037921657,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0005",
+      "target": "WagoConnector_0017",
+      "angle_deg": 120.00085499889488,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0005",
+      "target": "WagoConnector_0018",
+      "angle_deg": 120.40287485773327,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0005",
+      "target": "WagoConnector_0019",
+      "angle_deg": 179.63136515397713,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0005",
+      "target": "WagoConnector_0020",
+      "angle_deg": 118.21965541056117,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0005",
+      "target": "WagoConnector_0021",
+      "angle_deg": 179.50716616275278,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0006",
+      "target": "WagoConnector_0007",
+      "angle_deg": 119.91049796939612,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0006",
+      "target": "WagoConnector_0008",
+      "angle_deg": 89.83114266948296,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0006",
+      "target": "WagoConnector_0009",
+      "angle_deg": 179.9969290781419,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0006",
+      "target": "WagoConnector_0010",
+      "angle_deg": 120.10471753503819,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0006",
+      "target": "WagoConnector_0011",
+      "angle_deg": 89.9986581503995,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0006",
+      "target": "WagoConnector_0012",
+      "angle_deg": 119.59786133846916,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0006",
+      "target": "WagoConnector_0013",
+      "angle_deg": 179.99636383089899,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0006",
+      "target": "WagoConnector_0014",
+      "angle_deg": 179.99142958030185,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0006",
+      "target": "WagoConnector_0015",
+      "angle_deg": 179.99300299034664,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0006",
+      "target": "WagoConnector_0016",
+      "angle_deg": 179.9852503679995,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0006",
+      "target": "WagoConnector_0017",
+      "angle_deg": 120.40185957856362,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0006",
+      "target": "WagoConnector_0018",
+      "angle_deg": 119.99877222688323,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0006",
+      "target": "WagoConnector_0019",
+      "angle_deg": 89.99004878793978,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0006",
+      "target": "WagoConnector_0020",
+      "angle_deg": 121.40768220604437,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0006",
+      "target": "WagoConnector_0021",
+      "angle_deg": 89.99629253459173,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0007",
+      "target": "WagoConnector_0008",
+      "angle_deg": 89.99781725752015,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0007",
+      "target": "WagoConnector_0009",
+      "angle_deg": 89.99946837481528,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0007",
+      "target": "WagoConnector_0010",
+      "angle_deg": 179.9986770086809,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0007",
+      "target": "WagoConnector_0011",
+      "angle_deg": 179.99401993154845,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0007",
+      "target": "WagoConnector_0012",
+      "angle_deg": 179.99858392421862,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0007",
+      "target": "WagoConnector_0013",
+      "angle_deg": 179.99604755686784,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0007",
+      "target": "WagoConnector_0014",
+      "angle_deg": 120.31420423445742,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0007",
+      "target": "WagoConnector_0015",
+      "angle_deg": 120.09512231599689,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0007",
+      "target": "WagoConnector_0016",
+      "angle_deg": 179.9987866897545,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0007",
+      "target": "WagoConnector_0017",
+      "angle_deg": 119.68898231799874,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0007",
+      "target": "WagoConnector_0018",
+      "angle_deg": 119.90624075128332,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0007",
+      "target": "WagoConnector_0019",
+      "angle_deg": 89.99961658127636,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0007",
+      "target": "WagoConnector_0020",
+      "angle_deg": 121.29883342313406,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0007",
+      "target": "WagoConnector_0021",
+      "angle_deg": 179.88451924390284,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0008",
+      "target": "WagoConnector_0009",
+      "angle_deg": 179.9960565972555,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0008",
+      "target": "WagoConnector_0010",
+      "angle_deg": 179.99640416954398,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0008",
+      "target": "WagoConnector_0011",
+      "angle_deg": 120.29626084055676,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0008",
+      "target": "WagoConnector_0012",
+      "angle_deg": 90.00480514099684,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0008",
+      "target": "WagoConnector_0013",
+      "angle_deg": 120.09687094527777,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0008",
+      "target": "WagoConnector_0014",
+      "angle_deg": 179.99477894714593,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0008",
+      "target": "WagoConnector_0015",
+      "angle_deg": 179.99819445962083,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0008",
+      "target": "WagoConnector_0016",
+      "angle_deg": 179.98999562824744,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0008",
+      "target": "WagoConnector_0017",
+      "angle_deg": 179.62512301754003,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0008",
+      "target": "WagoConnector_0018",
+      "angle_deg": 179.87569593503557,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0008",
+      "target": "WagoConnector_0019",
+      "angle_deg": 119.99480502558283,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0008",
+      "target": "WagoConnector_0020",
+      "angle_deg": 90.02966852654157,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0008",
+      "target": "WagoConnector_0021",
+      "angle_deg": 119.90117092288055,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0009",
+      "target": "WagoConnector_0010",
+      "angle_deg": 179.63186545549573,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0009",
+      "target": "WagoConnector_0011",
+      "angle_deg": 119.98389526151178,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0009",
+      "target": "WagoConnector_0012",
+      "angle_deg": 90.00033808469463,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0009",
+      "target": "WagoConnector_0013",
+      "angle_deg": 120.39286443046929,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0009",
+      "target": "WagoConnector_0014",
+      "angle_deg": 90.00317246482359,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0009",
+      "target": "WagoConnector_0015",
+      "angle_deg": 90.69062898865174,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0009",
+      "target": "WagoConnector_0016",
+      "angle_deg": 179.48104210435318,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0009",
+      "target": "WagoConnector_0017",
+      "angle_deg": 89.9960818534478,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0009",
+      "target": "WagoConnector_0018",
+      "angle_deg": 90.00557952866441,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0009",
+      "target": "WagoConnector_0019",
+      "angle_deg": 120.30484407913781,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0009",
+      "target": "WagoConnector_0020",
+      "angle_deg": 178.80133322424507,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0009",
+      "target": "WagoConnector_0021",
+      "angle_deg": 120.40106086662315,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0010",
+      "target": "WagoConnector_0011",
+      "angle_deg": 89.50196916363741,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0010",
+      "target": "WagoConnector_0012",
+      "angle_deg": 179.47802085488394,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0010",
+      "target": "WagoConnector_0013",
+      "angle_deg": 89.83629487041668,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0010",
+      "target": "WagoConnector_0014",
+      "angle_deg": 119.6929304065762,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0010",
+      "target": "WagoConnector_0015",
+      "angle_deg": 119.89944427943334,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0010",
+      "target": "WagoConnector_0016",
+      "angle_deg": 90.00349624490616,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0010",
+      "target": "WagoConnector_0017",
+      "angle_deg": 119.70287444717418,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0010",
+      "target": "WagoConnector_0018",
+      "angle_deg": 119.90263891512504,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0010",
+      "target": "WagoConnector_0019",
+      "angle_deg": 90.00171216480072,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0010",
+      "target": "WagoConnector_0020",
+      "angle_deg": 118.50421484769223,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0010",
+      "target": "WagoConnector_0021",
+      "angle_deg": 179.8721708349049,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0011",
+      "target": "WagoConnector_0012",
+      "angle_deg": 89.97605321200658,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0011",
+      "target": "WagoConnector_0013",
+      "angle_deg": 179.33826182380855,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0011",
+      "target": "WagoConnector_0014",
+      "angle_deg": 89.9948133849646,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0011",
+      "target": "WagoConnector_0015",
+      "angle_deg": 179.53563190978903,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0011",
+      "target": "WagoConnector_0016",
+      "angle_deg": 119.73032962204326,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0011",
+      "target": "WagoConnector_0017",
+      "angle_deg": 89.9907145164716,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0011",
+      "target": "WagoConnector_0018",
+      "angle_deg": 179.52099466734347,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0011",
+      "target": "WagoConnector_0019",
+      "angle_deg": 119.71212538226473,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0011",
+      "target": "WagoConnector_0020",
+      "angle_deg": 179.5042107562597,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0011",
+      "target": "WagoConnector_0021",
+      "angle_deg": 120.38180985367043,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0012",
+      "target": "WagoConnector_0013",
+      "angle_deg": 90.68568526967985,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0012",
+      "target": "WagoConnector_0014",
+      "angle_deg": 119.9931395668626,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0012",
+      "target": "WagoConnector_0015",
+      "angle_deg": 120.3983411954924,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0012",
+      "target": "WagoConnector_0016",
+      "angle_deg": 179.63726946221007,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0012",
+      "target": "WagoConnector_0017",
+      "angle_deg": 119.9990029509616,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0012",
+      "target": "WagoConnector_0018",
+      "angle_deg": 120.40499346173915,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0012",
+      "target": "WagoConnector_0019",
+      "angle_deg": 179.62470186373707,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0012",
+      "target": "WagoConnector_0020",
+      "angle_deg": 119.04578912262744,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0012",
+      "target": "WagoConnector_0021",
+      "angle_deg": 90.00099868720346,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0013",
+      "target": "WagoConnector_0014",
+      "angle_deg": 179.5224975623858,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0013",
+      "target": "WagoConnector_0015",
+      "angle_deg": 90.0004618192148,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0013",
+      "target": "WagoConnector_0016",
+      "angle_deg": 119.91051368807986,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0013",
+      "target": "WagoConnector_0017",
+      "angle_deg": 179.51507884080806,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0013",
+      "target": "WagoConnector_0018",
+      "angle_deg": 89.99490209418161,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0013",
+      "target": "WagoConnector_0019",
+      "angle_deg": 119.9084021194991,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0013",
+      "target": "WagoConnector_0020",
+      "angle_deg": 87.60183749859632,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0013",
+      "target": "WagoConnector_0021",
+      "angle_deg": 119.99762163691612,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0014",
+      "target": "WagoConnector_0015",
+      "angle_deg": 179.30619928609414,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0014",
+      "target": "WagoConnector_0016",
+      "angle_deg": 89.47787229931704,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0014",
+      "target": "WagoConnector_0017",
+      "angle_deg": 119.99522900501617,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0014",
+      "target": "WagoConnector_0018",
+      "angle_deg": 120.40572113147596,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0014",
+      "target": "WagoConnector_0019",
+      "angle_deg": 179.62907376065743,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0014",
+      "target": "WagoConnector_0020",
+      "angle_deg": 120.98794265985511,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0014",
+      "target": "WagoConnector_0021",
+      "angle_deg": 179.51315981706347,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0015",
+      "target": "WagoConnector_0016",
+      "angle_deg": 89.82832922401558,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0015",
+      "target": "WagoConnector_0017",
+      "angle_deg": 120.39900608536146,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0015",
+      "target": "WagoConnector_0018",
+      "angle_deg": 120.00236387463366,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0015",
+      "target": "WagoConnector_0019",
+      "angle_deg": 90.01721878342391,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0015",
+      "target": "WagoConnector_0020",
+      "angle_deg": 118.62831015054373,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0015",
+      "target": "WagoConnector_0021",
+      "angle_deg": 89.99671054620497,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0016",
+      "target": "WagoConnector_0017",
+      "angle_deg": 179.63637683599194,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0016",
+      "target": "WagoConnector_0018",
+      "angle_deg": 179.8844907393995,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0016",
+      "target": "WagoConnector_0019",
+      "angle_deg": 120.02137748874252,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0016",
+      "target": "WagoConnector_0020",
+      "angle_deg": 90.01130631356828,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0016",
+      "target": "WagoConnector_0021",
+      "angle_deg": 119.88913338116978,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0017",
+      "target": "WagoConnector_0018",
+      "angle_deg": 179.99956838130865,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0017",
+      "target": "WagoConnector_0019",
+      "angle_deg": 179.99338504261215,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0017",
+      "target": "WagoConnector_0020",
+      "angle_deg": 179.28669775099638,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0017",
+      "target": "WagoConnector_0021",
+      "angle_deg": 90.69885676454668,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0018",
+      "target": "WagoConnector_0019",
+      "angle_deg": 89.82140828768513,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0018",
+      "target": "WagoConnector_0020",
+      "angle_deg": 177.59673543945297,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0018",
+      "target": "WagoConnector_0021",
+      "angle_deg": 179.99760216195008,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0019",
+      "target": "WagoConnector_0020",
+      "angle_deg": 178.30593037490408,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0019",
+      "target": "WagoConnector_0021",
+      "angle_deg": 179.9862058239443,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    },
+    {
+      "source": "WagoConnector_0020",
+      "target": "WagoConnector_0021",
+      "angle_deg": 90.03987367894533,
+      "forward_barrier_mm": null,
+      "reverse_barrier_mm": null
+    }
+  ],
+  "groups": [
+    [
+      "WagoConnector_0001"
+    ],
+    [
+      "WagoConnector_0002"
+    ],
+    [
+      "WagoConnector_0003"
+    ],
+    [
+      "WagoConnector_0004"
+    ],
+    [
+      "WagoConnector_0005"
+    ],
+    [
+      "WagoConnector_0006"
+    ],
+    [
+      "WagoConnector_0007"
+    ],
+    [
+      "WagoConnector_0008"
+    ],
+    [
+      "WagoConnector_0009"
+    ],
+    [
+      "WagoConnector_0010"
+    ],
+    [
+      "WagoConnector_0011"
+    ],
+    [
+      "WagoConnector_0012"
+    ],
+    [
+      "WagoConnector_0013"
+    ],
+    [
+      "WagoConnector_0014"
+    ],
+    [
+      "WagoConnector_0015"
+    ],
+    [
+      "WagoConnector_0016"
+    ],
+    [
+      "WagoConnector_0017"
+    ],
+    [
+      "WagoConnector_0018"
+    ],
+    [
+      "WagoConnector_0019"
+    ],
+    [
+      "WagoConnector_0020"
+    ],
+    [
+      "WagoConnector_0021"
+    ]
+  ],
+  "review": [],
+  "interpretation": "Sampled seated shortest-rotation paths; barriers are geometric estimates, not minimum-action proofs."
+}

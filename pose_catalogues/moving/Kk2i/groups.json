@@ -1,0 +1,146 @@
+{
+  "source_provenance": {
+    "pose_repository": "https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses",
+    "pose_revision": "99e73c9fd31684beeb1143de1dc4cc8e0bd3f606",
+    "catalogue_path": "Kk2i/catalogue/impulse_10000/moving/catalogue.json",
+    "catalogue_sha256": "9c935f1a8ffffe40677e0074ab10ad36673c718cb93fcdda60396b63b6e1850c",
+    "condition": "moving",
+    "classification_method": "geometry-rounded-support-families-v2",
+    "representative_policy": "unchanged published catalogue quaternion",
+    "reference_revision": "37258791c28013ef76321456770de902edf7ae43",
+    "reference_poses_path": "ImpulseTest/Kk2i/reference_poses.json",
+    "reference_poses_sha256": "02559f48e6892aa86c40c807a75416eac9767f90a4089f748fb9f632d908fca7",
+    "simulator_revision": "01de1c6b63fc62aba4897d75af6a07da26d5af8e",
+    "catalogue_anchors_path": "Kk2i/catalogue/impulse_100/moving/source_poses.json",
+    "catalogue_anchors_sha256": "f0df69fb837d0f6f05bae890c05e375a89f0264fc98e0c2a0dd906372e2b276f",
+    "result_path": "Kk2i/simulations/20261209_impulse_10000/100mm_s",
+    "mesh_path": "Kk2i/Kk2i.stl",
+    "mesh_sha256": "ec6ebb3923fcab8e0a02546aac25cb13f893584b551a81ced4315e1059195ef7",
+    "archive_sha256": "1ff10c6e46e2eb2b4d6681a719ac2b9592fb3f02f6ed4e3377b76c7f64996985",
+    "raw_trials_sha256": "b4c4ab361f217c5dc5116c1c254c1012558d0331bf27dfbc00096054a8e12251",
+    "config_sha256": "6a01c3031067565e3536e10e98df1911928059d5ae9ba44c400424b9e622b5c9",
+    "manifest_sha256": "419a3a3cbeb44b0e6385d6791d5f9c1e15948a9a4971f14f739e985d13333765",
+    "source_poses_sha256": "777e7ad4bf2d967cd721f31080866f58c6b574b7c79c3e0d6c00c76b49de8e21",
+    "group_adapter": "published_groups_with_original_observations-v1"
+  },
+  "groups": [
+    {
+      "id": "G0",
+      "members": [
+        "Kk2i_0008",
+        "Kk2i_0011",
+        "Kk2i_0013",
+        "Kk2i_0015",
+        "Kk2i_0017",
+        "Kk2i_0019",
+        "Kk2i_0020",
+        "Kk2i_0022",
+        "Kk2i_0036",
+        "Kk2i_0037",
+        "Kk2i_0038",
+        "Kk2i_0039",
+        "Kk2i_0040",
+        "Kk2i_0041",
+        "Kk2i_0042",
+        "Kk2i_0043",
+        "Kk2i_0045",
+        "Kk2i_0047",
+        "Kk2i_0048",
+        "Kk2i_0050",
+        "Kk2i_0053",
+        "Kk2i_0056",
+        "Kk2i_0059",
+        "Kk2i_0063"
+      ],
+      "count": 4954,
+      "frequency_percent": 49.54
+    },
+    {
+      "id": "G1",
+      "members": [
+        "Kk2i_0005",
+        "Kk2i_0010",
+        "Kk2i_0012",
+        "Kk2i_0014",
+        "Kk2i_0016",
+        "Kk2i_0018",
+        "Kk2i_0021",
+        "Kk2i_0044",
+        "Kk2i_0046",
+        "Kk2i_0051",
+        "Kk2i_0054",
+        "Kk2i_0057",
+        "Kk2i_0060",
+        "Kk2i_0061",
+        "Kk2i_0062",
+        "Kk2i_0064",
+        "Kk2i_0065"
+      ],
+      "count": 682,
+      "frequency_percent": 6.82
+    },
+    {
+      "id": "G2",
+      "members": [
+        "Kk2i_0001",
+        "Kk2i_0002",
+        "Kk2i_0004",
+        "Kk2i_0009",
+        "Kk2i_0024",
+        "Kk2i_0025",
+        "Kk2i_0026",
+        "Kk2i_0027",
+        "Kk2i_0028",
+        "Kk2i_0029",
+        "Kk2i_0030",
+        "Kk2i_0031",
+        "Kk2i_0032",
+        "Kk2i_0033",
+        "Kk2i_0034",
+        "Kk2i_0035",
+        "Kk2i_0049",
+        "Kk2i_0052",
+        "Kk2i_0055",
+        "Kk2i_0058",
+        "Kk2i_0066",
+        "Kk2i_0067",
+        "Kk2i_0068",
+        "Kk2i_0069"
+      ],
+      "count": 669,
+      "frequency_percent": 6.69
+    },
+    {
+      "id": "G3",
+      "members": [
+        "Kk2i_0007"
+      ],
+      "count": 492,
+      "frequency_percent": 4.92
+    },
+    {
+      "id": "G4",
+      "members": [
+        "Kk2i_0023"
+      ],
+      "count": 487,
+      "frequency_percent": 4.87
+    },
+    {
+      "id": "G5",
+      "members": [
+        "Kk2i_0003"
+      ],
+      "count": 167,
+      "frequency_percent": 1.67
+    },
+    {
+      "id": "G6",
+      "members": [
+        "Kk2i_0006"
+      ],
+      "count": 156,
+      "frequency_percent": 1.56
+    }
+  ]
+}

@@ -47,215 +47,62 @@ classification:
       frequency_denominator: all completed drop trials, including unsettled outcomes
       numbering_tie_break: original source ID
       source_file: poses.json
-      source_sha256: 0541b503f60e676155e4d9eb74013e85075acd1d8f4dadf5355d4c4261e6b83a
-      generated_utc: '2026-11-19T09:24:09.742161+00:00'
+      source_sha256: 77f8b151f91ac6c9113bd62915885bc052c473009781eb8c7ed630b69795df41
+      generated_utc: '2026-12-10T23:46:06.638442+00:00'
       pose_id_mapping:
-        Kl4i_0032: 0
-        Kl4i_0081: 1
-        Kl4i_0028: 2
-        Kl4i_0078: 3
-        Kl4i_0075: 4
-        Kl4i_0024: 5
-        Kl4i_0083: 6
-        Kl4i_0036: 7
-      removed_poses:
-      - source_pose_id: Kl4i_0070
-        frequency_percent: 0.71
-      - source_pose_id: Kl4i_0020
-        frequency_percent: 0.69
-      - source_pose_id: Kl4i_0042
-        frequency_percent: 0.58
-      - source_pose_id: Kl4i_0085
-        frequency_percent: 0.58
-      - source_pose_id: Kl4i_0040
-        frequency_percent: 0.55
-      - source_pose_id: Kl4i_0045
-        frequency_percent: 0.53
-      - source_pose_id: Kl4i_0026
-        frequency_percent: 0.49
-      - source_pose_id: Kl4i_0030
-        frequency_percent: 0.43
-      - source_pose_id: Kl4i_0013
-        frequency_percent: 0.39
-      - source_pose_id: Kl4i_0044
-        frequency_percent: 0.38
-      - source_pose_id: Kl4i_0077
-        frequency_percent: 0.38
-      - source_pose_id: Kl4i_0080
-        frequency_percent: 0.38
-      - source_pose_id: Kl4i_0021
-        frequency_percent: 0.37
-      - source_pose_id: Kl4i_0046
-        frequency_percent: 0.37
-      - source_pose_id: Kl4i_0025
-        frequency_percent: 0.34
-      - source_pose_id: Kl4i_0034
-        frequency_percent: 0.34
-      - source_pose_id: Kl4i_0082
-        frequency_percent: 0.3
-      - source_pose_id: Kl4i_0068
-        frequency_percent: 0.23
-      - source_pose_id: Kl4i_0017
-        frequency_percent: 0.18
-      - source_pose_id: Kl4i_0010
-        frequency_percent: 0.17
-      - source_pose_id: Kl4i_0029
-        frequency_percent: 0.17
-      - source_pose_id: Kl4i_0008
-        frequency_percent: 0.16
-      - source_pose_id: Kl4i_0022
-        frequency_percent: 0.16
-      - source_pose_id: Kl4i_0072
-        frequency_percent: 0.13
-      - source_pose_id: Kl4i_0073
-        frequency_percent: 0.13
-      - source_pose_id: Kl4i_0058
-        frequency_percent: 0.12
-      - source_pose_id: Kl4i_0069
-        frequency_percent: 0.12
-      - source_pose_id: Kl4i_0041
-        frequency_percent: 0.11
-      - source_pose_id: Kl4i_0066
-        frequency_percent: 0.11
-      - source_pose_id: Kl4i_0071
-        frequency_percent: 0.11
-      - source_pose_id: Kl4i_0016
-        frequency_percent: 0.1
-      - source_pose_id: Kl4i_0037
-        frequency_percent: 0.1
-      - source_pose_id: Kl4i_0049
-        frequency_percent: 0.1
-      - source_pose_id: Kl4i_0057
-        frequency_percent: 0.1
-      - source_pose_id: Kl4i_0007
-        frequency_percent: 0.09
-      - source_pose_id: Kl4i_0023
-        frequency_percent: 0.08
-      - source_pose_id: Kl4i_0039
-        frequency_percent: 0.08
-      - source_pose_id: Kl4i_0051
-        frequency_percent: 0.08
-      - source_pose_id: Kl4i_0009
-        frequency_percent: 0.07
-      - source_pose_id: Kl4i_0033
-        frequency_percent: 0.07
-      - source_pose_id: Kl4i_0035
-        frequency_percent: 0.07
-      - source_pose_id: Kl4i_0038
-        frequency_percent: 0.07
-      - source_pose_id: Kl4i_0047
-        frequency_percent: 0.07
-      - source_pose_id: Kl4i_0011
-        frequency_percent: 0.06
-      - source_pose_id: Kl4i_0027
-        frequency_percent: 0.05
-      - source_pose_id: Kl4i_0064
-        frequency_percent: 0.05
-      - source_pose_id: Kl4i_0076
-        frequency_percent: 0.05
-      - source_pose_id: Kl4i_0079
-        frequency_percent: 0.05
-      - source_pose_id: Kl4i_0084
-        frequency_percent: 0.05
-      - source_pose_id: Kl4i_0015
-        frequency_percent: 0.04
-      - source_pose_id: Kl4i_0052
-        frequency_percent: 0.04
-      - source_pose_id: Kl4i_0053
-        frequency_percent: 0.04
-      - source_pose_id: Kl4i_0055
-        frequency_percent: 0.04
-      - source_pose_id: Kl4i_0056
-        frequency_percent: 0.04
-      - source_pose_id: Kl4i_0086
-        frequency_percent: 0.04
-      - source_pose_id: Kl4i_0004
-        frequency_percent: 0.03
-      - source_pose_id: Kl4i_0005
-        frequency_percent: 0.03
-      - source_pose_id: Kl4i_0018
-        frequency_percent: 0.03
-      - source_pose_id: Kl4i_0062
-        frequency_percent: 0.03
-      - source_pose_id: Kl4i_0065
-        frequency_percent: 0.03
-      - source_pose_id: Kl4i_0002
-        frequency_percent: 0.02
-      - source_pose_id: Kl4i_0003
-        frequency_percent: 0.02
-      - source_pose_id: Kl4i_0006
-        frequency_percent: 0.02
-      - source_pose_id: Kl4i_0019
-        frequency_percent: 0.02
-      - source_pose_id: Kl4i_0043
-        frequency_percent: 0.02
-      - source_pose_id: Kl4i_0050
-        frequency_percent: 0.02
-      - source_pose_id: Kl4i_0054
-        frequency_percent: 0.02
-      - source_pose_id: Kl4i_0074
-        frequency_percent: 0.02
-      - source_pose_id: Kl4i_0087
-        frequency_percent: 0.02
-      - source_pose_id: Kl4i_0001
-        frequency_percent: 0.01
-      - source_pose_id: Kl4i_0012
-        frequency_percent: 0.01
-      - source_pose_id: Kl4i_0014
-        frequency_percent: 0.01
-      - source_pose_id: Kl4i_0031
-        frequency_percent: 0.01
-      - source_pose_id: Kl4i_0048
-        frequency_percent: 0.01
-      - source_pose_id: Kl4i_0059
-        frequency_percent: 0.01
-      - source_pose_id: Kl4i_0060
-        frequency_percent: 0.01
-      - source_pose_id: Kl4i_0061
-        frequency_percent: 0.01
-      - source_pose_id: Kl4i_0063
-        frequency_percent: 0.01
-      - source_pose_id: Kl4i_0067
-        frequency_percent: 0.01
+        Kl4i_0003: 0
+        Kl4i_0002: 1
+        Kl4i_0012: 2
+        Kl4i_0010: 3
+        Kl4i_0008: 4
+        Kl4i_0014: 5
+        Kl4i_0001: 6
+        Kl4i_0005: 7
+      removed_poses: []
       evaluation_phase: transport
       source_provenance:
         pose_repository: https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses
-        pose_revision: b045887db591ff969b182d4a4ab1e9e14f11ab30
-        catalogue_path: Kl4i/catalogue/grouped_10000/moving/catalogue.json
-        catalogue_sha256: fe54931f676c771df3c322bd213a7ff9b3dd6d2ca20df3509a71b7d3a5b82fce
+        pose_revision: 99e73c9fd31684beeb1143de1dc4cc8e0bd3f606
+        catalogue_path: Kl4i/catalogue/impulse_10000/moving/catalogue.json
+        catalogue_sha256: 06a49b100a9debe8a2940983e1ca866686c047032937d58de90d68b4c791e4b6
         condition: moving
-        classification_method: scoped-persistent-seated-energy-basins-v2
+        classification_method: geometry-rounded-support-families-v2
         representative_policy: unchanged published catalogue quaternion
-        catalogue_revision: 0cc7a4a95c9fd472c379700ffded127e32022233
-        simulator_revision: e890ae90998c17bac7e3a67b6dfaf2deea8047b9
-        raw_simulator_revision: 72b1ba08aa9b317804cd60e1e2ae6e636910f3fd
-        builder_sha256: 855796addf0107445fe6fa3897f30b61c0b718537412d2fae5ff0f9763a5756e
-        run_dir: Kl4i/simulations/20261110_10000/100mm_s
-        archive_path: Kl4i/simulations/20261110_10000/100mm_s/simulation_results.tar.xz
-        archive_sha256: b8d98ead9087c203a37d414e96901b197b4debc0da5c80e60b721e7ea8629a08
-        raw_trials_sha256: aa420321bd6ae2eb55b88553fb39650306b3c7048ee8701010cab655b1b875ca
+        reference_revision: 37258791c28013ef76321456770de902edf7ae43
+        reference_poses_path: ImpulseTest/Kl4i/reference_poses.json
+        reference_poses_sha256: 8d993cd41781c184c2b3886e1c721f1a16aaf3b8537b5efcdecd78a88b66b5f8
+        simulator_revision: 01de1c6b63fc62aba4897d75af6a07da26d5af8e
+        catalogue_anchors_path: Kl4i/catalogue/impulse_100/moving/source_poses.json
+        catalogue_anchors_sha256: 3b794955d80f4903870e9c8ca8235f14b1384b65fd628662a799824ea42f4bdb
+        result_path: Kl4i/simulations/20261209_impulse_10000/100mm_s
         mesh_path: Kl4i/Kl4i.stl
         mesh_sha256: 3b1586a009406e6108f590bbe6316004d9a6a18944d92b64d5f2e5acdff6e831
-        manifest_sha256: b6e1f0b95155c040d6bbb959a7d363ef2496fdff92637964749acb38fefe6d32
-        config_sha256: 61c399fffaaac238fda51144a1c4ae21dfce68bc4b3ac7811a432bc3ff929529
-        archive_checksums_sha256: 4a9fec3f1cc37d5f79ac8818caa4dfb16d0dd81e8d1c267c3e245b953bcce826
+        archive_sha256: 7c4b0676e12535030aba6a509ffa850047cd1d61389da85490888c782b872b06
+        raw_trials_sha256: f0653952cac7df6d387fec8a94b045e0f309a167313f8e997ed4a1ddb0f1851a
+        config_sha256: d58c59bc0a2ac0164bed04bdebc4c738305969038130bd6671e241dd22c79506
+        manifest_sha256: 2999be04305eab3969c720bcbad7467a4fbcef2c3f3b9cd1065c91ddc2cd516a
+        source_poses_sha256: 651942f210218841a7364e90d17bb06f53d865b54b955bae4ae5dc6407b54368
+        group_adapter: published_groups_with_original_observations-v1
 poses:
 - id: 0
+  group_id: 0
+  group_key: Kl4i:group:0:6e3e53c3077bad5e1133
+  pose_key: Kl4i:pose:Kl4i_0003
   original_catalog_pose_id: 0
   equivalent_catalog_pose_ids:
   - 0
   source_pose_ids:
-  - Kl4i_0032
+  - Kl4i_0003
   stability: robust
   planner_role: stable_target
   classification_basis: observed_simulation
   orientation_quaternion_xyzw:
-  - 0.23683295622052564
-  - 0.6662541997998147
-  - -0.23684591968323696
-  - -0.6662728438307814
-  observed_count: 1759
-  observed_frequency_percent: 17.59
+  - -0.23680707673365578
+  - -0.666239454941726
+  - 0.23684644242367192
+  - 0.6662966004708886
+  observed_count: 1780
+  observed_frequency_percent: 17.8
   rocking_barrier_mm: null
   csa_stability_index: null
   cad_status: provisional
@@ -269,21 +116,55 @@ poses:
     main_face_on_floor: false
     main_face_on_wall: false
 - id: 1
+  group_id: 0
+  group_key: Kl4i:group:0:6e3e53c3077bad5e1133
+  pose_key: Kl4i:pose:Kl4i_0002
   original_catalog_pose_id: 1
   equivalent_catalog_pose_ids:
   - 1
   source_pose_ids:
-  - Kl4i_0081
+  - Kl4i_0002
   stability: robust
   planner_role: stable_target
   classification_basis: observed_simulation
   orientation_quaternion_xyzw:
-  - 0.6662624267396802
-  - 0.2368269962348541
-  - 0.6662696513229927
-  - 0.23683771721427033
-  observed_count: 1615
-  observed_frequency_percent: 16.15
+  - -0.3034670499229686
+  - -0.6386423008421009
+  - 0.30350306636426994
+  - 0.6386937058509686
+  observed_count: 1595
+  observed_frequency_percent: 15.95
+  rocking_barrier_mm: null
+  csa_stability_index: null
+  cad_status: provisional
+  csa_feasible_fraction: null
+  csa_feasible_solid_angle_sr: null
+  csa_angular_clearance_deg: null
+  csa_applicable: null
+  contacts:
+    floor: edge
+    wall: face
+    main_face_on_floor: false
+    main_face_on_wall: false
+- id: 2
+  group_id: 1
+  group_key: Kl4i:group:1:9a5e3e0acabcd1caeb75
+  pose_key: Kl4i:pose:Kl4i_0012
+  original_catalog_pose_id: 2
+  equivalent_catalog_pose_ids:
+  - 2
+  source_pose_ids:
+  - Kl4i_0012
+  stability: robust
+  planner_role: stable_target
+  classification_basis: observed_simulation
+  orientation_quaternion_xyzw:
+  - 0.666195542499248
+  - 0.23712010021513502
+  - 0.6662328164841779
+  - 0.23683621232332025
+  observed_count: 1577
+  observed_frequency_percent: 15.77
   rocking_barrier_mm: null
   csa_stability_index: null
   cad_status: provisional
@@ -296,50 +177,25 @@ poses:
     wall: edge
     main_face_on_floor: false
     main_face_on_wall: false
-- id: 2
-  original_catalog_pose_id: 2
-  equivalent_catalog_pose_ids:
-  - 2
-  source_pose_ids:
-  - Kl4i_0028
-  stability: robust
-  planner_role: stable_target
-  classification_basis: observed_simulation
-  orientation_quaternion_xyzw:
-  - 0.3036296839676604
-  - 0.6385861788426789
-  - -0.3036812573027828
-  - -0.6385878178980602
-  observed_count: 1601
-  observed_frequency_percent: 16.01
-  rocking_barrier_mm: null
-  csa_stability_index: null
-  cad_status: provisional
-  csa_feasible_fraction: null
-  csa_feasible_solid_angle_sr: null
-  csa_angular_clearance_deg: null
-  csa_applicable: null
-  contacts:
-    floor: edge
-    wall: face
-    main_face_on_floor: false
-    main_face_on_wall: false
 - id: 3
+  group_id: 1
+  group_key: Kl4i:group:1:9a5e3e0acabcd1caeb75
+  pose_key: Kl4i:pose:Kl4i_0010
   original_catalog_pose_id: 3
   equivalent_catalog_pose_ids:
   - 3
   source_pose_ids:
-  - Kl4i_0078
+  - Kl4i_0010
   stability: robust
   planner_role: stable_target
   classification_basis: observed_simulation
   orientation_quaternion_xyzw:
-  - -0.6385794832480695
-  - -0.30367360908172414
-  - -0.6385668630920514
-  - -0.3036954791936917
-  observed_count: 1572
-  observed_frequency_percent: 15.72
+  - -0.6279390562332514
+  - -0.325090960247148
+  - -0.6279092160662879
+  - -0.32517445410348694
+  observed_count: 1534
+  observed_frequency_percent: 15.34
   rocking_barrier_mm: null
   csa_stability_index: null
   cad_status: provisional
@@ -348,26 +204,29 @@ poses:
   csa_angular_clearance_deg: null
   csa_applicable: null
   contacts:
-    floor: edge
-    wall: face
+    floor: face
+    wall: edge
     main_face_on_floor: false
     main_face_on_wall: false
 - id: 4
+  group_id: 1
+  group_key: Kl4i:group:1:9a5e3e0acabcd1caeb75
+  pose_key: Kl4i:pose:Kl4i_0008
   original_catalog_pose_id: 4
   equivalent_catalog_pose_ids:
   - 4
   source_pose_ids:
-  - Kl4i_0075
+  - Kl4i_0008
   stability: robust
   planner_role: stable_target
   classification_basis: observed_simulation
   orientation_quaternion_xyzw:
-  - 0.5913033402068226
-  - 0.3877880130140438
-  - 0.591301894886193
-  - 0.38774074576561085
-  observed_count: 635
-  observed_frequency_percent: 6.35
+  - 0.5913071210317525
+  - 0.38774753947615603
+  - 0.5913186426467121
+  - 0.38774991567475176
+  observed_count: 674
+  observed_frequency_percent: 6.74
   rocking_barrier_mm: null
   csa_stability_index: null
   cad_status: provisional
@@ -381,49 +240,24 @@ poses:
     main_face_on_floor: false
     main_face_on_wall: false
 - id: 5
+  group_id: 1
+  group_key: Kl4i:group:1:9a5e3e0acabcd1caeb75
+  pose_key: Kl4i:pose:Kl4i_0014
   original_catalog_pose_id: 5
   equivalent_catalog_pose_ids:
   - 5
   source_pose_ids:
-  - Kl4i_0024
+  - Kl4i_0014
   stability: robust
   planner_role: stable_target
   classification_basis: observed_simulation
   orientation_quaternion_xyzw:
-  - -0.38782101337080827
-  - -0.5912656546964826
-  - 0.3878249705411477
-  - 0.5912626991356188
-  observed_count: 539
-  observed_frequency_percent: 5.39
-  rocking_barrier_mm: null
-  csa_stability_index: null
-  cad_status: provisional
-  csa_feasible_fraction: null
-  csa_feasible_solid_angle_sr: null
-  csa_angular_clearance_deg: null
-  csa_applicable: null
-  contacts:
-    floor: edge
-    wall: face
-    main_face_on_floor: false
-    main_face_on_wall: false
-- id: 6
-  original_catalog_pose_id: 6
-  equivalent_catalog_pose_ids:
-  - 6
-  source_pose_ids:
-  - Kl4i_0083
-  stability: robust
-  planner_role: stable_target
-  classification_basis: observed_simulation
-  orientation_quaternion_xyzw:
-  - 0.6922738832855405
-  - 0.1440303432621695
-  - 0.692303062424737
-  - 0.14397430499179395
-  observed_count: 530
-  observed_frequency_percent: 5.3
+  - 0.6923131005201381
+  - 0.14392865294402815
+  - 0.6923042486870786
+  - 0.14388169084261754
+  observed_count: 576
+  observed_frequency_percent: 5.76
   rocking_barrier_mm: null
   csa_stability_index: null
   cad_status: provisional
@@ -436,22 +270,56 @@ poses:
     wall: edge
     main_face_on_floor: false
     main_face_on_wall: false
-- id: 7
-  original_catalog_pose_id: 7
+- id: 6
+  group_id: 0
+  group_key: Kl4i:group:0:6e3e53c3077bad5e1133
+  pose_key: Kl4i:pose:Kl4i_0001
+  original_catalog_pose_id: 6
   equivalent_catalog_pose_ids:
-  - 7
+  - 6
   source_pose_ids:
-  - Kl4i_0036
+  - Kl4i_0001
   stability: robust
   planner_role: stable_target
   classification_basis: observed_simulation
   orientation_quaternion_xyzw:
-  - 0.14394893109835466
-  - 0.6922847164380131
-  - -0.1438577105246539
-  - -0.692333399269879
-  observed_count: 511
-  observed_frequency_percent: 5.11
+  - 0.38790098482418883
+  - 0.5912094446195109
+  - -0.38794989911054223
+  - -0.5911844841885097
+  observed_count: 550
+  observed_frequency_percent: 5.5
+  rocking_barrier_mm: null
+  csa_stability_index: null
+  cad_status: provisional
+  csa_feasible_fraction: null
+  csa_feasible_solid_angle_sr: null
+  csa_angular_clearance_deg: null
+  csa_applicable: null
+  contacts:
+    floor: edge
+    wall: face
+    main_face_on_floor: false
+    main_face_on_wall: false
+- id: 7
+  group_id: 0
+  group_key: Kl4i:group:0:6e3e53c3077bad5e1133
+  pose_key: Kl4i:pose:Kl4i_0005
+  original_catalog_pose_id: 7
+  equivalent_catalog_pose_ids:
+  - 7
+  source_pose_ids:
+  - Kl4i_0005
+  stability: robust
+  planner_role: stable_target
+  classification_basis: observed_simulation
+  orientation_quaternion_xyzw:
+  - 0.1438439851990719
+  - 0.6923160391809465
+  - -0.14385099865086468
+  - -0.6923252848206572
+  observed_count: 505
+  observed_frequency_percent: 5.05
   rocking_barrier_mm: null
   csa_stability_index: null
   cad_status: provisional
@@ -466,3 +334,1450 @@ poses:
     main_face_on_wall: false
 transitions: []
 generation: *id001
+planning_semantics: pose_to_group
+pose_group_transfers: []
+pose_group_routes: []
+pose_groups:
+- group_id: 0
+  group_key: Kl4i:group:0:6e3e53c3077bad5e1133
+  observed_count: 4679
+  observed_frequency_percent: 46.79
+  original_member_ids:
+  - Kl4i_0001
+  - Kl4i_0002
+  - Kl4i_0003
+  - Kl4i_0005
+  - Kl4i_0009
+  - Kl4i_0011
+  - Kl4i_0013
+  - Kl4i_0025
+  - Kl4i_0027
+  - Kl4i_0042
+  - Kl4i_0057
+  - Kl4i_0070
+  - Kl4i_0074
+  planning_member_ids:
+  - Kl4i_0001
+  - Kl4i_0002
+  - Kl4i_0003
+  - Kl4i_0005
+  pose_ids:
+  - 0
+  - 1
+  - 6
+  - 7
+- group_id: 1
+  group_key: Kl4i:group:1:9a5e3e0acabcd1caeb75
+  observed_count: 4654
+  observed_frequency_percent: 46.54
+  original_member_ids:
+  - Kl4i_0004
+  - Kl4i_0007
+  - Kl4i_0008
+  - Kl4i_0010
+  - Kl4i_0012
+  - Kl4i_0014
+  - Kl4i_0015
+  - Kl4i_0020
+  - Kl4i_0029
+  - Kl4i_0032
+  - Kl4i_0035
+  - Kl4i_0040
+  - Kl4i_0064
+  - Kl4i_0067
+  planning_member_ids:
+  - Kl4i_0008
+  - Kl4i_0010
+  - Kl4i_0012
+  - Kl4i_0014
+  pose_ids:
+  - 2
+  - 3
+  - 4
+  - 5
+pose_to_group:
+  '0': Kl4i:group:0:6e3e53c3077bad5e1133
+  '1': Kl4i:group:0:6e3e53c3077bad5e1133
+  '2': Kl4i:group:1:9a5e3e0acabcd1caeb75
+  '3': Kl4i:group:1:9a5e3e0acabcd1caeb75
+  '4': Kl4i:group:1:9a5e3e0acabcd1caeb75
+  '5': Kl4i:group:1:9a5e3e0acabcd1caeb75
+  '6': Kl4i:group:0:6e3e53c3077bad5e1133
+  '7': Kl4i:group:0:6e3e53c3077bad5e1133
+filtering:
+  minimum_frequency_percent: 1.0
+  denominator: 10000
+  excluded_members:
+  - Kl4i_0004
+  - Kl4i_0006
+  - Kl4i_0007
+  - Kl4i_0009
+  - Kl4i_0011
+  - Kl4i_0013
+  - Kl4i_0015
+  - Kl4i_0016
+  - Kl4i_0017
+  - Kl4i_0018
+  - Kl4i_0019
+  - Kl4i_0020
+  - Kl4i_0021
+  - Kl4i_0022
+  - Kl4i_0023
+  - Kl4i_0024
+  - Kl4i_0025
+  - Kl4i_0026
+  - Kl4i_0027
+  - Kl4i_0028
+  - Kl4i_0029
+  - Kl4i_0030
+  - Kl4i_0031
+  - Kl4i_0032
+  - Kl4i_0033
+  - Kl4i_0034
+  - Kl4i_0035
+  - Kl4i_0036
+  - Kl4i_0037
+  - Kl4i_0038
+  - Kl4i_0039
+  - Kl4i_0040
+  - Kl4i_0041
+  - Kl4i_0042
+  - Kl4i_0043
+  - Kl4i_0044
+  - Kl4i_0045
+  - Kl4i_0046
+  - Kl4i_0047
+  - Kl4i_0048
+  - Kl4i_0049
+  - Kl4i_0050
+  - Kl4i_0051
+  - Kl4i_0052
+  - Kl4i_0053
+  - Kl4i_0054
+  - Kl4i_0055
+  - Kl4i_0056
+  - Kl4i_0057
+  - Kl4i_0058
+  - Kl4i_0059
+  - Kl4i_0060
+  - Kl4i_0061
+  - Kl4i_0062
+  - Kl4i_0063
+  - Kl4i_0064
+  - Kl4i_0065
+  - Kl4i_0066
+  - Kl4i_0067
+  - Kl4i_0068
+  - Kl4i_0069
+  - Kl4i_0070
+  - Kl4i_0071
+  - Kl4i_0072
+  - Kl4i_0073
+  - Kl4i_0074
+  - Kl4i_0075
+  composite_fallbacks: false
+consumer_export:
+  version: 3
+  planning_semantics: pose_to_group
+  group_keys:
+    '0': Kl4i:group:0:6e3e53c3077bad5e1133
+    '1': Kl4i:group:0:6e3e53c3077bad5e1133
+    '2': Kl4i:group:1:9a5e3e0acabcd1caeb75
+    '3': Kl4i:group:1:9a5e3e0acabcd1caeb75
+    '4': Kl4i:group:1:9a5e3e0acabcd1caeb75
+    '5': Kl4i:group:1:9a5e3e0acabcd1caeb75
+    '6': Kl4i:group:0:6e3e53c3077bad5e1133
+    '7': Kl4i:group:0:6e3e53c3077bad5e1133
+  calibration_choices: []
+  execution_routes: []
+  legacy_execution_routes: []
+  route_policy: exported_only; exact observed source pose; assigned profile and source-group
+    calibration required
+  pose_groups:
+  - group_id: 0
+    group_key: Kl4i:group:0:6e3e53c3077bad5e1133
+    observed_count: 4679
+    observed_frequency_percent: 46.79
+    original_member_ids:
+    - Kl4i_0001
+    - Kl4i_0002
+    - Kl4i_0003
+    - Kl4i_0005
+    - Kl4i_0009
+    - Kl4i_0011
+    - Kl4i_0013
+    - Kl4i_0025
+    - Kl4i_0027
+    - Kl4i_0042
+    - Kl4i_0057
+    - Kl4i_0070
+    - Kl4i_0074
+    planning_member_ids:
+    - Kl4i_0001
+    - Kl4i_0002
+    - Kl4i_0003
+    - Kl4i_0005
+    pose_ids:
+    - 0
+    - 1
+    - 6
+    - 7
+  - group_id: 1
+    group_key: Kl4i:group:1:9a5e3e0acabcd1caeb75
+    observed_count: 4654
+    observed_frequency_percent: 46.54
+    original_member_ids:
+    - Kl4i_0004
+    - Kl4i_0007
+    - Kl4i_0008
+    - Kl4i_0010
+    - Kl4i_0012
+    - Kl4i_0014
+    - Kl4i_0015
+    - Kl4i_0020
+    - Kl4i_0029
+    - Kl4i_0032
+    - Kl4i_0035
+    - Kl4i_0040
+    - Kl4i_0064
+    - Kl4i_0067
+    planning_member_ids:
+    - Kl4i_0008
+    - Kl4i_0010
+    - Kl4i_0012
+    - Kl4i_0014
+    pose_ids:
+    - 2
+    - 3
+    - 4
+    - 5
+  same_group_target_satisfied: true
+  composite_fallbacks: false
+group_keys:
+  '0': Kl4i:group:0:6e3e53c3077bad5e1133
+  '1': Kl4i:group:1:9a5e3e0acabcd1caeb75
+group_transfers: []
+group_routes: []
+connectivity:
+  groups:
+    cartesian:
+      strongly_connected_components:
+      - - 0
+      - - 1
+      unreachable_pairs:
+      - - 0
+        - 1
+      - - 1
+        - 0
+      reachable_pair_count: 0
+      total_pair_count: 2
+      strongly_connected: false
+    all_candidates:
+      strongly_connected_components:
+      - - 0
+      - - 1
+      unreachable_pairs:
+      - - 0
+        - 1
+      - - 1
+        - 0
+      reachable_pair_count: 0
+      total_pair_count: 2
+      strongly_connected: false
+    transfer_count: 0
+    planning_assumption: Group projection only; exact source applicability is mandatory.
+      See pose_to_group.
+    endpoint_tolerance_deg: 1.0
+  poses:
+    same_group_no_motion_pairs:
+    - - 0
+      - 1
+    - - 0
+      - 6
+    - - 0
+      - 7
+    - - 1
+      - 0
+    - - 1
+      - 6
+    - - 1
+      - 7
+    - - 2
+      - 3
+    - - 2
+      - 4
+    - - 2
+      - 5
+    - - 3
+      - 2
+    - - 3
+      - 4
+    - - 3
+      - 5
+    - - 4
+      - 2
+    - - 4
+      - 3
+    - - 4
+      - 5
+    - - 5
+      - 2
+    - - 5
+      - 3
+    - - 5
+      - 4
+    - - 6
+      - 0
+    - - 6
+      - 1
+    - - 6
+      - 7
+    - - 7
+      - 0
+    - - 7
+      - 1
+    - - 7
+      - 6
+    motion_reachable_pair_count: 0
+    unreachable_pairs:
+    - - 0
+      - 2
+    - - 0
+      - 3
+    - - 0
+      - 4
+    - - 0
+      - 5
+    - - 1
+      - 2
+    - - 1
+      - 3
+    - - 1
+      - 4
+    - - 1
+      - 5
+    - - 2
+      - 0
+    - - 2
+      - 1
+    - - 2
+      - 6
+    - - 2
+      - 7
+    - - 3
+      - 0
+    - - 3
+      - 1
+    - - 3
+      - 6
+    - - 3
+      - 7
+    - - 4
+      - 0
+    - - 4
+      - 1
+    - - 4
+      - 6
+    - - 4
+      - 7
+    - - 5
+      - 0
+    - - 5
+      - 1
+    - - 5
+      - 6
+    - - 5
+      - 7
+    - - 6
+      - 2
+    - - 6
+      - 3
+    - - 6
+      - 4
+    - - 6
+      - 5
+    - - 7
+      - 2
+    - - 7
+      - 3
+    - - 7
+      - 4
+    - - 7
+      - 5
+  pose_to_group:
+    total_pair_count: 8
+    direct_pair_count: 0
+    reachable_pair_count: 0
+    unreachable_pairs:
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 2
+      - 0
+    - - 3
+      - 0
+    - - 4
+      - 0
+    - - 5
+      - 0
+    - - 6
+      - 1
+    - - 7
+      - 1
+    same_group_target_satisfied: true
+    intermediate_policy: Continue only when the accepted arrival group contains one
+      qualifying pose; otherwise observe the exact pose again.
+member_states:
+- member_id: Kl4i_0001
+  group_id: 0
+  quaternion_xyzw:
+  - -0.38790098482418883
+  - -0.5912094446195109
+  - 0.38794989911054223
+  - 0.5911844841885097
+  position_com_chute_mm:
+  - 452.9425810668262
+  - 8.624593204231525
+  - 9.415266646780564
+  retained: true
+  observed_count: 550
+  observed_frequency_percent: 5.5
+- member_id: Kl4i_0002
+  group_id: 0
+  quaternion_xyzw:
+  - -0.3034670499229686
+  - -0.6386423008421009
+  - 0.30350306636426994
+  - 0.6386937058509686
+  position_com_chute_mm:
+  - 452.3462311150533
+  - 8.819053761457575
+  - 9.088120549569709
+  retained: true
+  observed_count: 1595
+  observed_frequency_percent: 15.95
+- member_id: Kl4i_0003
+  group_id: 0
+  quaternion_xyzw:
+  - -0.23680707673365578
+  - -0.666239454941726
+  - 0.23684644242367192
+  - 0.6662966004708886
+  position_com_chute_mm:
+  - 452.6827475643574
+  - 9.093607661993238
+  - 8.813184953442704
+  retained: true
+  observed_count: 1780
+  observed_frequency_percent: 17.8
+- member_id: Kl4i_0004
+  group_id: 1
+  quaternion_xyzw:
+  - -0.16745919187594663
+  - 0.6870287791942749
+  - -0.1674577229651056
+  - 0.6869547194935204
+  position_com_chute_mm:
+  - 453.0540270866731
+  - 10.55137473284202
+  - 11.218720250313329
+  retained: false
+  observed_count: 29
+  observed_frequency_percent: 0.29
+- member_id: Kl4i_0005
+  group_id: 0
+  quaternion_xyzw:
+  - -0.1438439851990719
+  - -0.6923160391809465
+  - 0.14385099865086468
+  - 0.6923252848206572
+  position_com_chute_mm:
+  - 452.9216714770182
+  - 9.417236736433681
+  - 8.619385364658237
+  retained: true
+  observed_count: 505
+  observed_frequency_percent: 5.05
+- member_id: Kl4i_0006
+  group_id: 2
+  quaternion_xyzw:
+  - -9.385764440317246e-06
+  - -2.1580954392086404e-05
+  - 0.6570157683959009
+  - 0.7538768331268138
+  position_com_chute_mm:
+  - 452.42635255625464
+  - 8.515194907633791
+  - 33.3273488712214
+  retained: false
+  observed_count: 41
+  observed_frequency_percent: 0.41
+- member_id: Kl4i_0007
+  group_id: 1
+  quaternion_xyzw:
+  - 0.5329712802029127
+  - 0.4646764620230175
+  - 0.5329836200101793
+  - 0.4646997535199309
+  position_com_chute_mm:
+  - 452.42820195104974
+  - 8.520804933815201
+  - 9.786572807732295
+  retained: false
+  observed_count: 71
+  observed_frequency_percent: 0.71
+- member_id: Kl4i_0008
+  group_id: 1
+  quaternion_xyzw:
+  - 0.5913071210317525
+  - 0.38774753947615603
+  - 0.5913186426467121
+  - 0.38774991567475176
+  position_com_chute_mm:
+  - 452.67645090841165
+  - 8.622426837894656
+  - 9.419673157664143
+  retained: true
+  observed_count: 674
+  observed_frequency_percent: 6.74
+- member_id: Kl4i_0009
+  group_id: 0
+  quaternion_xyzw:
+  - 0.6041830414035849
+  - -0.3674274814452915
+  - -0.6041058565453894
+  - 0.3674452509512752
+  position_com_chute_mm:
+  - 452.9433172029798
+  - 11.220638543119998
+  - 10.549455229148117
+  retained: false
+  observed_count: 35
+  observed_frequency_percent: 0.35
+- member_id: Kl4i_0010
+  group_id: 1
+  quaternion_xyzw:
+  - 0.6279390562332514
+  - 0.325090960247148
+  - 0.6279092160662879
+  - 0.32517445410348694
+  position_com_chute_mm:
+  - 452.5420805074678
+  - 8.830978492748805
+  - 9.094600958316224
+  retained: true
+  observed_count: 1534
+  observed_frequency_percent: 15.34
+- member_id: Kl4i_0011
+  group_id: 0
+  quaternion_xyzw:
+  - 0.648631594157791
+  - -0.28158515949828317
+  - -0.6486088959795389
+  - 0.2815907545834075
+  position_com_chute_mm:
+  - 452.8990597574325
+  - 10.999588594197858
+  - 10.863088124563815
+  retained: false
+  observed_count: 34
+  observed_frequency_percent: 0.34
+- member_id: Kl4i_0012
+  group_id: 1
+  quaternion_xyzw:
+  - 0.666195542499248
+  - 0.23712010021513502
+  - 0.6662328164841779
+  - 0.23683621232332025
+  position_com_chute_mm:
+  - 452.7670556387857
+  - 9.09403244661597
+  - 8.816701972092062
+  retained: true
+  observed_count: 1577
+  observed_frequency_percent: 15.77
+- member_id: Kl4i_0013
+  group_id: 0
+  quaternion_xyzw:
+  - 0.686985013564333
+  - -0.16736557551889059
+  - -0.6870309849547416
+  - 0.16741798284939857
+  position_com_chute_mm:
+  - 452.8153518469989
+  - 10.550401461601089
+  - 11.222871637057192
+  retained: false
+  observed_count: 29
+  observed_frequency_percent: 0.29
+- member_id: Kl4i_0014
+  group_id: 1
+  quaternion_xyzw:
+  - 0.692313100520138
+  - 0.14392865294402812
+  - 0.6923042486870785
+  - 0.1438816908426175
+  position_com_chute_mm:
+  - 452.85008267865373
+  - 9.411488121501758
+  - 8.61922959828266
+  retained: true
+  observed_count: 576
+  observed_frequency_percent: 5.76
+- member_id: Kl4i_0015
+  group_id: 1
+  quaternion_xyzw:
+  - 0.7054590305651003
+  - 0.04818641205150562
+  - 0.7054590178881066
+  - 0.04830320867291926
+  position_com_chute_mm:
+  - 452.28810793961406
+  - 9.783300120611315
+  - 8.515647442573725
+  retained: false
+  observed_count: 53
+  observed_frequency_percent: 0.53
+- member_id: Kl4i_0016
+  group_id: 4
+  quaternion_xyzw:
+  - -0.9030815861921282
+  - -0.4294689950723985
+  - 0.00011838183029114215
+  - 0.00013014590389959227
+  position_com_chute_mm:
+  - 452.7468563210463
+  - 8.818760103541697
+  - 46.667754612601065
+  retained: false
+  observed_count: 3
+  observed_frequency_percent: 0.03
+- member_id: Kl4i_0017
+  group_id: 4
+  quaternion_xyzw:
+  - 0.833929283207425
+  - 0.5518463450208104
+  - 0.004360510352176605
+  - 0.002923704121790549
+  position_com_chute_mm:
+  - 452.7238468883758
+  - 8.618639243206202
+  - 46.757411556981424
+  retained: false
+  observed_count: 3
+  observed_frequency_percent: 0.03
+- member_id: Kl4i_0018
+  group_id: 4
+  quaternion_xyzw:
+  - -0.7966941870441382
+  - 0.6043826294662009
+  - -3.699887783462086e-05
+  - 9.033650224749001e-05
+  position_com_chute_mm:
+  - 452.6670338760986
+  - 11.259338992166915
+  - 46.665357967512286
+  retained: false
+  observed_count: 1
+  observed_frequency_percent: 0.01
+- member_id: Kl4i_0019
+  group_id: 4
+  quaternion_xyzw:
+  - 0.7537650673499573
+  - 0.6571439869077754
+  - -5.358878821562496e-05
+  - 2.901912760178149e-05
+  position_com_chute_mm:
+  - 452.6632967235747
+  - 8.515057225045302
+  - 46.6672076432994
+  retained: false
+  observed_count: 14
+  observed_frequency_percent: 0.14
+- member_id: Kl4i_0020
+  group_id: 1
+  quaternion_xyzw:
+  - -0.7054108024850302
+  - 0.04825936771007272
+  - -0.7055099713680385
+  - 0.04819038769214812
+  position_com_chute_mm:
+  - 453.1106288675334
+  - 10.163983755849356
+  - 8.51195349287482
+  retained: false
+  observed_count: 8
+  observed_frequency_percent: 0.08
+- member_id: Kl4i_0021
+  group_id: 4
+  quaternion_xyzw:
+  - 0.6540215066912292
+  - 0.7564759486566336
+  - 1.4081885643224547e-05
+  - 8.769881101580725e-05
+  position_com_chute_mm:
+  - 452.47189581498134
+  - 8.52238019643416
+  - 46.66499007254747
+  retained: false
+  observed_count: 12
+  observed_frequency_percent: 0.12
+- member_id: Kl4i_0022
+  group_id: 4
+  quaternion_xyzw:
+  - -0.604283958656193
+  - 0.7967690141743478
+  - -0.00013594631184643546
+  - 0.00012992705216943734
+  position_com_chute_mm:
+  - 452.739341971288
+  - 11.262415305470599
+  - 46.662160567020806
+  retained: false
+  observed_count: 1
+  observed_frequency_percent: 0.01
+- member_id: Kl4i_0023
+  group_id: 3
+  quaternion_xyzw:
+  - -0.5908294738059259
+  - -0.38848059930827805
+  - -0.38847004718954864
+  - 0.5908420933547675
+  position_com_chute_mm:
+  - 452.60183739096624
+  - 33.32901867138204
+  - 8.618192728769783
+  retained: false
+  observed_count: 11
+  observed_frequency_percent: 0.11
+- member_id: Kl4i_0024
+  group_id: 3
+  quaternion_xyzw:
+  - -0.5634202089798936
+  - 0.4272915562368579
+  - 0.4272865321732132
+  - 0.5633878002807009
+  position_com_chute_mm:
+  - 453.02760722453337
+  - 33.328839158064675
+  - 11.25872567096097
+  retained: false
+  observed_count: 1
+  observed_frequency_percent: 0.01
+- member_id: Kl4i_0025
+  group_id: 0
+  quaternion_xyzw:
+  - -0.5327956520685174
+  - -0.4649108498394333
+  - 0.532775432101122
+  - 0.46490540305305356
+  position_com_chute_mm:
+  - 452.6159006726694
+  - 8.520992923677886
+  - 10.163455047926009
+  retained: false
+  observed_count: 7
+  observed_frequency_percent: 0.07
+- member_id: Kl4i_0026
+  group_id: 3
+  quaternion_xyzw:
+  - -0.5329626262474563
+  - -0.4647119809737224
+  - -0.4647057673097497
+  - 0.5329560615960285
+  position_com_chute_mm:
+  - 452.9812276609324
+  - 33.32915546732552
+  - 8.512517104355254
+  retained: false
+  observed_count: 15
+  observed_frequency_percent: 0.15
+- member_id: Kl4i_0027
+  group_id: 0
+  quaternion_xyzw:
+  - -0.46467156373278307
+  - -0.5329729447931962
+  - 0.4646600944782291
+  - 0.5330208012602154
+  position_com_chute_mm:
+  - 452.5708579431204
+  - 8.515250461553919
+  - 9.783325601291265
+  retained: false
+  observed_count: 65
+  observed_frequency_percent: 0.65
+- member_id: Kl4i_0028
+  group_id: 3
+  quaternion_xyzw:
+  - -0.4646800407067076
+  - -0.5329863459001379
+  - -0.5330063761572171
+  - 0.4646527927695931
+  position_com_chute_mm:
+  - 452.29154809623986
+  - 33.33324610114457
+  - 8.517004570924323
+  retained: false
+  observed_count: 24
+  observed_frequency_percent: 0.24
+- member_id: Kl4i_0029
+  group_id: 1
+  quaternion_xyzw:
+  - -0.446247224426216
+  - 0.548480361158103
+  - -0.4463461005604652
+  - 0.5484595396474043
+  position_com_chute_mm:
+  - 452.8128996407402
+  - 11.344668786880309
+  - 10.1920402513312
+  retained: false
+  observed_count: 11
+  observed_frequency_percent: 0.11
+- member_id: Kl4i_0030
+  group_id: 3
+  quaternion_xyzw:
+  - -0.4273478766905079
+  - 0.5633477670024872
+  - 0.5633599734262943
+  - 0.42736240597711794
+  position_com_chute_mm:
+  - 452.8714048609903
+  - 33.319824852273214
+  - 11.259627110914952
+  retained: false
+  observed_count: 3
+  observed_frequency_percent: 0.03
+- member_id: Kl4i_0031
+  group_id: 3
+  quaternion_xyzw:
+  - -0.3878202784962625
+  - -0.5912606410094126
+  - -0.5912735364702416
+  - 0.38781682667232736
+  position_com_chute_mm:
+  - 452.76356707238523
+  - 33.3359717351652
+  - 8.618408666911339
+  retained: false
+  observed_count: 16
+  observed_frequency_percent: 0.16
+- member_id: Kl4i_0032
+  group_id: 1
+  quaternion_xyzw:
+  - -0.3672784083122282
+  - 0.6042520130231083
+  - -0.36716486310534374
+  - 0.6042979719029279
+  position_com_chute_mm:
+  - 452.57718632748634
+  - 11.22002953791173
+  - 10.554403547973923
+  retained: false
+  observed_count: 45
+  observed_frequency_percent: 0.45
+- member_id: Kl4i_0033
+  group_id: 3
+  quaternion_xyzw:
+  - -0.349187414997465
+  - 0.614886456534841
+  - 0.6142289520548292
+  - 0.35029357578328724
+  position_com_chute_mm:
+  - 452.9407260489103
+  - 33.356261202782534
+  - 11.127006090476549
+  retained: false
+  observed_count: 2
+  observed_frequency_percent: 0.02
+- member_id: Kl4i_0034
+  group_id: 3
+  quaternion_xyzw:
+  - -0.30368934894472754
+  - -0.6385734679734154
+  - -0.63859900074584
+  - 0.30362480396757396
+  position_com_chute_mm:
+  - 452.3090412687049
+  - 33.340099342230744
+  - 8.81756087308634
+  retained: false
+  observed_count: 9
+  observed_frequency_percent: 0.09
+- member_id: Kl4i_0035
+  group_id: 1
+  quaternion_xyzw:
+  - -0.25944010783501303
+  - 0.6577892092118931
+  - -0.25944880870125214
+  - 0.6577921422109345
+  position_com_chute_mm:
+  - 452.84766047816044
+  - 10.863529698253249
+  - 11.000660266646033
+  retained: false
+  observed_count: 44
+  observed_frequency_percent: 0.44
+- member_id: Kl4i_0036
+  group_id: 3
+  quaternion_xyzw:
+  - -0.2594011193609834
+  - 0.6578205306649676
+  - 0.6577854120019563
+  - 0.2594254429838097
+  position_com_chute_mm:
+  - 453.14383742528616
+  - 33.33142841074324
+  - 10.862712820617269
+  retained: false
+  observed_count: 1
+  observed_frequency_percent: 0.01
+- member_id: Kl4i_0037
+  group_id: 3
+  quaternion_xyzw:
+  - -0.2139311471335805
+  - -0.6739653376196371
+  - -0.6739703428524345
+  - 0.213934954901556
+  position_com_chute_mm:
+  - 452.3802502772802
+  - 33.33557201472322
+  - 9.098144771144787
+  retained: false
+  observed_count: 4
+  observed_frequency_percent: 0.04
+- member_id: Kl4i_0038
+  group_id: 3
+  quaternion_xyzw:
+  - -0.16745051312584275
+  - 0.6869908188470756
+  - 0.6870197256829308
+  - 0.16735542117382185
+  position_com_chute_mm:
+  - 453.10312902226
+  - 33.3324188402688
+  - 10.551435901288599
+  retained: false
+  observed_count: 3
+  observed_frequency_percent: 0.03
+- member_id: Kl4i_0039
+  group_id: 3
+  quaternion_xyzw:
+  - -0.12029460650434212
+  - -0.6967802084986294
+  - -0.696842935774697
+  - 0.1201518686973845
+  position_com_chute_mm:
+  - 453.09021571250787
+  - 33.33610591304222
+  - 9.438272264426379
+  retained: false
+  observed_count: 2
+  observed_frequency_percent: 0.02
+- member_id: Kl4i_0040
+  group_id: 1
+  quaternion_xyzw:
+  - -0.07207196558797793
+  - 0.7033001900174888
+  - -0.07214646706469341
+  - 0.7035405900072381
+  position_com_chute_mm:
+  - 452.88021576305454
+  - 10.193581517865137
+  - 11.351610036711556
+  retained: false
+  observed_count: 9
+  observed_frequency_percent: 0.09
+- member_id: Kl4i_0041
+  group_id: 3
+  quaternion_xyzw:
+  - -0.0707791795625793
+  - 0.7035551862856354
+  - 0.7035548608058421
+  - 0.07078817293521186
+  position_com_chute_mm:
+  - 453.13530624218004
+  - 33.333565951345875
+  - 10.19116942672158
+  retained: false
+  observed_count: 1
+  observed_frequency_percent: 0.01
+- member_id: Kl4i_0042
+  group_id: 0
+  quaternion_xyzw:
+  - -0.04845475912000558
+  - -0.7054448781244292
+  - 0.04846795374343752
+  - 0.7054434900873036
+  position_com_chute_mm:
+  - 452.7077632184953
+  - 9.78938746932862
+  - 8.518070480715432
+  retained: false
+  observed_count: 53
+  observed_frequency_percent: 0.53
+- member_id: Kl4i_0043
+  group_id: 2
+  quaternion_xyzw:
+  - 4.687939910036354e-05
+  - 1.0806881461988826e-05
+  - 0.75370647224607
+  - 0.6572111923726782
+  position_com_chute_mm:
+  - 453.09741065605806
+  - 8.51636150077632
+  - 33.32509636776577
+  retained: false
+  observed_count: 31
+  observed_frequency_percent: 0.31
+- member_id: Kl4i_0044
+  group_id: 2
+  quaternion_xyzw:
+  - -2.696860789463962e-05
+  - -2.8700702009443194e-08
+  - 0.4294581106242878
+  - 0.9030867790482321
+  position_com_chute_mm:
+  - 453.2139031746255
+  - 8.820547315739448
+  - 33.332381307328646
+  retained: false
+  observed_count: 5
+  observed_frequency_percent: 0.05
+- member_id: Kl4i_0045
+  group_id: 2
+  quaternion_xyzw:
+  - -2.0615323775230454e-05
+  - -1.6245258764591153e-06
+  - 0.548488584600131
+  - 0.8361580425587704
+  position_com_chute_mm:
+  - 452.6692787002083
+  - 8.615845516776758
+  - 33.3286211886222
+  retained: false
+  observed_count: 20
+  observed_frequency_percent: 0.2
+- member_id: Kl4i_0046
+  group_id: 2
+  quaternion_xyzw:
+  - -1.5268221736641774e-06
+  - -5.002916050822481e-06
+  - 0.836084691315118
+  - 0.548600390923251
+  position_com_chute_mm:
+  - 452.304579212347
+  - 8.61884286570917
+  - 33.33339808712459
+  retained: false
+  observed_count: 17
+  observed_frequency_percent: 0.17
+- member_id: Kl4i_0047
+  group_id: 2
+  quaternion_xyzw:
+  - -6.022591186150007e-06
+  - -2.3258196084285924e-05
+  - 0.8887172076054607
+  - 0.45845580411718784
+  position_com_chute_mm:
+  - 452.83181377548556
+  - 8.831749145020183
+  - 33.331225588478944
+  retained: false
+  observed_count: 6
+  observed_frequency_percent: 0.06
+- member_id: Kl4i_0048
+  group_id: 2
+  quaternion_xyzw:
+  - -2.2211781958325627e-05
+  - -1.694141925623338e-05
+  - -0.4899493956568635
+  - 0.8717508754885764
+  position_com_chute_mm:
+  - 452.89259296001603
+  - 11.104811796922858
+  - 33.33066613180397
+  retained: false
+  observed_count: 1
+  observed_frequency_percent: 0.01
+- member_id: Kl4i_0049
+  group_id: 2
+  quaternion_xyzw:
+  - -1.237194719250212e-05
+  - 1.843227790593316e-05
+  - -0.6043718053825805
+  - 0.7967024038910554
+  position_com_chute_mm:
+  - 452.60956978017964
+  - 11.263886117702612
+  - 33.32719513760223
+  retained: false
+  observed_count: 5
+  observed_frequency_percent: 0.05
+- member_id: Kl4i_0050
+  group_id: 2
+  quaternion_xyzw:
+  - -1.4987855370685035e-06
+  - 7.6228222721241865e-06
+  - 0.30257997236679096
+  - 0.9531240004648704
+  position_com_chute_mm:
+  - 452.5398161330137
+  - 9.096811799609537
+  - 33.32345421465252
+  retained: false
+  observed_count: 1
+  observed_frequency_percent: 0.01
+- member_id: Kl4i_0051
+  group_id: 2
+  quaternion_xyzw:
+  - 2.6423123244273543e-06
+  - 1.0213042041518074e-05
+  - -0.9721254501910558
+  - 0.23446131659518854
+  position_com_chute_mm:
+  - 452.96989478543424
+  - 10.552105658222704
+  - 33.32856023513095
+  retained: false
+  observed_count: 1
+  observed_frequency_percent: 0.01
+- member_id: Kl4i_0052
+  group_id: 2
+  quaternion_xyzw:
+  - 8.248477120997856e-06
+  - 8.179100874361468e-08
+  - -0.7968211587736611
+  - 0.6042152272680291
+  position_com_chute_mm:
+  - 452.5789869711946
+  - 11.255745527950712
+  - 33.32952271278468
+  retained: false
+  observed_count: 2
+  observed_frequency_percent: 0.02
+- member_id: Kl4i_0053
+  group_id: 2
+  quaternion_xyzw:
+  - 1.9247635718311343e-05
+  - 9.994087362308336e-05
+  - -0.8711246361268685
+  - 0.4910619695865088
+  position_com_chute_mm:
+  - 452.5568050973841
+  - 11.105020276660065
+  - 33.33180031708847
+  retained: false
+  observed_count: 1
+  observed_frequency_percent: 0.01
+- member_id: Kl4i_0054
+  group_id: 2
+  quaternion_xyzw:
+  - 2.3093160222475984e-05
+  - -6.882046451550661e-05
+  - 0.9819751912432222
+  - 0.18900983708073787
+  position_com_chute_mm:
+  - 452.3458214456259
+  - 9.4317266878241
+  - 33.32694649887545
+  retained: false
+  observed_count: 1
+  observed_frequency_percent: 0.01
+- member_id: Kl4i_0055
+  group_id: 2
+  quaternion_xyzw:
+  - 3.270622840598203e-05
+  - -2.361604924949745e-07
+  - -0.9316940844105986
+  - 0.36324390153799313
+  position_com_chute_mm:
+  - 452.284128303145
+  - 10.864002973431694
+  - 33.327729243815
+  retained: false
+  observed_count: 1
+  observed_frequency_percent: 0.01
+- member_id: Kl4i_0056
+  group_id: 2
+  quaternion_xyzw:
+  - 3.861522593590072e-05
+  - 2.7634788671460075e-05
+  - -0.2130161862290388
+  - 0.9770486692839914
+  position_com_chute_mm:
+  - 452.85736334969346
+  - 10.542059938975136
+  - 33.3275032549847
+  retained: false
+  observed_count: 1
+  observed_frequency_percent: 0.01
+- member_id: Kl4i_0057
+  group_id: 0
+  quaternion_xyzw:
+  - 0.04831750985583583
+  - -0.7054402447170747
+  - -0.04832741467104337
+  - 0.7054671788014366
+  position_com_chute_mm:
+  - 452.55227271204706
+  - 10.166685128740562
+  - 8.517843615891763
+  retained: false
+  observed_count: 14
+  observed_frequency_percent: 0.14
+- member_id: Kl4i_0058
+  group_id: 5
+  quaternion_xyzw:
+  - 0.07212133886967208
+  - 0.7034086246313622
+  - -0.7034118306707595
+  - 0.07229533696077538
+  position_com_chute_mm:
+  - 452.87791328651434
+  - 46.65503710987276
+  - 10.187707499411825
+  retained: false
+  observed_count: 1
+  observed_frequency_percent: 0.01
+- member_id: Kl4i_0059
+  group_id: 5
+  quaternion_xyzw:
+  - 0.21404441638519633
+  - -0.6739193501717632
+  - 0.6740097937050067
+  - 0.21384222049942225
+  position_com_chute_mm:
+  - 452.29542569288157
+  - 46.66273563036968
+  - 9.095364337911544
+  retained: false
+  observed_count: 1
+  observed_frequency_percent: 0.01
+- member_id: Kl4i_0060
+  group_id: 5
+  quaternion_xyzw:
+  - 0.2593406350671662
+  - 0.6578214320326343
+  - -0.6577701680986476
+  - 0.2595222620912706
+  position_com_chute_mm:
+  - 452.7012249761793
+  - 46.66229681717292
+  - 10.86364862759949
+  retained: false
+  observed_count: 1
+  observed_frequency_percent: 0.01
+- member_id: Kl4i_0061
+  group_id: 5
+  quaternion_xyzw:
+  - 0.3037766463901127
+  - -0.6385136377402256
+  - 0.6386301637136299
+  - 0.30359775612283896
+  position_com_chute_mm:
+  - 453.1157060774528
+  - 46.66347074569825
+  - 8.815564307914814
+  retained: false
+  observed_count: 5
+  observed_frequency_percent: 0.05
+- member_id: Kl4i_0062
+  group_id: 5
+  quaternion_xyzw:
+  - 0.3464432405691296
+  - 0.6164279742350339
+  - -0.6163931821758823
+  - 0.3464867654204733
+  position_com_chute_mm:
+  - 452.9190797142171
+  - 46.667346545004676
+  - 11.103975245144694
+  retained: false
+  observed_count: 1
+  observed_frequency_percent: 0.01
+- member_id: Kl4i_0063
+  group_id: 5
+  quaternion_xyzw:
+  - 0.3878480468545835
+  - -0.5912768394048019
+  - 0.5912760322603814
+  - 0.3877605516410527
+  position_com_chute_mm:
+  - 452.40491061284695
+  - 46.660644394088266
+  - 8.61848681033768
+  retained: false
+  observed_count: 4
+  observed_frequency_percent: 0.04
+- member_id: Kl4i_0064
+  group_id: 1
+  quaternion_xyzw:
+  - 0.38793893554013364
+  - 0.591208095641206
+  - 0.3877893069991747
+  - 0.5912662879933088
+  position_com_chute_mm:
+  - 452.4611584582808
+  - 8.615432528926002
+  - 10.537724727048731
+  retained: false
+  observed_count: 1
+  observed_frequency_percent: 0.01
+- member_id: Kl4i_0065
+  group_id: 4
+  quaternion_xyzw:
+  - 0.43017317859951604
+  - 0.9027463670998019
+  - 6.727537283218732e-05
+  - 0.00016904355312163943
+  position_com_chute_mm:
+  - 452.8973261816951
+  - 8.818579276732374
+  - 46.66027147965154
+  retained: false
+  observed_count: 4
+  observed_frequency_percent: 0.04
+- member_id: Kl4i_0066
+  group_id: 5
+  quaternion_xyzw:
+  - 0.4647147608380778
+  - -0.5329580664766422
+  - 0.5329345892486805
+  - 0.46473284155418515
+  position_com_chute_mm:
+  - 452.96851325989223
+  - 46.666509554383666
+  - 8.508313682972078
+  retained: false
+  observed_count: 6
+  observed_frequency_percent: 0.06
+- member_id: Kl4i_0067
+  group_id: 1
+  quaternion_xyzw:
+  - 0.464685701995592
+  - 0.532989632001663
+  - 0.46468129543785686
+  - 0.5329733053444525
+  position_com_chute_mm:
+  - 452.7160043720833
+  - 8.518838548236996
+  - 10.166254752058155
+  retained: false
+  observed_count: 22
+  observed_frequency_percent: 0.22
+- member_id: Kl4i_0068
+  group_id: 5
+  quaternion_xyzw:
+  - 0.5322843062260874
+  - -0.4654531738059076
+  - 0.46363279183496264
+  - 0.5339207756537843
+  position_com_chute_mm:
+  - 452.61339433597294
+  - 46.686756361560384
+  - 8.51646958540371
+  retained: false
+  observed_count: 8
+  observed_frequency_percent: 0.08
+- member_id: Kl4i_0069
+  group_id: 4
+  quaternion_xyzw:
+  - 0.5485657619622046
+  - 0.8361073820256393
+  - 0.0002161592191808337
+  - 6.164616450707316e-05
+  position_com_chute_mm:
+  - 452.34572744224613
+  - 8.619490902427048
+  - 46.670400599425356
+  retained: false
+  observed_count: 9
+  observed_frequency_percent: 0.09
+- member_id: Kl4i_0070
+  group_id: 0
+  quaternion_xyzw:
+  - 0.5485771597986026
+  - -0.44619166850959874
+  - -0.5484585252713847
+  - 0.4462839239285421
+  position_com_chute_mm:
+  - 452.83957265476784
+  - 11.3453177443568
+  - 10.18907206388261
+  retained: false
+  observed_count: 10
+  observed_frequency_percent: 0.1
+- member_id: Kl4i_0071
+  group_id: 5
+  quaternion_xyzw:
+  - 0.5648447886674163
+  - 0.4255048124738141
+  - -0.4257378203142277
+  - 0.5644850109887566
+  position_com_chute_mm:
+  - 452.98053343680135
+  - 46.6606227514811
+  - 11.265305147490508
+  retained: false
+  observed_count: 3
+  observed_frequency_percent: 0.03
+- member_id: Kl4i_0072
+  group_id: 5
+  quaternion_xyzw:
+  - 0.5911831627823215
+  - -0.3879935532541586
+  - 0.38778596266283694
+  - 0.5912575731756511
+  position_com_chute_mm:
+  - 452.3926217852721
+  - 46.65989449294826
+  - 8.616508325226452
+  retained: false
+  observed_count: 4
+  observed_frequency_percent: 0.04
+- member_id: Kl4i_0073
+  group_id: 5
+  quaternion_xyzw:
+  - 0.6384861726941375
+  - -0.3038218816019782
+  - 0.30364504813158666
+  - 0.6386136204962998
+  position_com_chute_mm:
+  - 453.0113923023706
+  - 46.669053869849016
+  - 8.81848001575727
+  retained: false
+  observed_count: 1
+  observed_frequency_percent: 0.01
+- member_id: Kl4i_0074
+  group_id: 0
+  quaternion_xyzw:
+  - 0.7035233077131668
+  - -0.072305076559365
+  - -0.703286188286051
+  - 0.07221820251256933
+  position_com_chute_mm:
+  - 452.5672475092327
+  - 10.195476790724136
+  - 11.3524922454828
+  retained: false
+  observed_count: 2
+  observed_frequency_percent: 0.02
+- member_id: Kl4i_0075
+  group_id: 4
+  quaternion_xyzw:
+  - 0.7049893257467386
+  - -0.7092165301034068
+  - 0.0013973335114243757
+  - 0.00010709948856066354
+  position_com_chute_mm:
+  - 452.3893378433274
+  - 11.33188186152194
+  - 46.6857208202015
+  retained: false
+  observed_count: 2
+  observed_frequency_percent: 0.02
+member_transfers: []
+member_routes: []

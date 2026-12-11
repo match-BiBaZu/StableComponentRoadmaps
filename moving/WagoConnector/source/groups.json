@@ -1,0 +1,185 @@
+{
+  "source_provenance": {
+    "pose_repository": "https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses",
+    "pose_revision": "99e73c9fd31684beeb1143de1dc4cc8e0bd3f606",
+    "catalogue_path": "WagoConnector/poses.json",
+    "catalogue_sha256": "4d6132795d5ed30a35d0c9e4b2ba7c91e8baedfd2cc2246f86813e3a5080af30",
+    "condition": "moving",
+    "classification_method": "observed-seated-geodesic-basins-v1",
+    "representative_policy": "unchanged published catalogue quaternion",
+    "simulator_commit": "b71a97298109d958b9468448b55b59bba899a907",
+    "settings_reference": "f748937da3b7c486696a9ef98198bc107e48c62c",
+    "settings_path": "IndustrialComponents/WagoConnector/native_config.json",
+    "group_adapter": "published_groups_with_original_observations-v1"
+  },
+  "groups": [
+    {
+      "id": 0,
+      "members": [
+        "WagoConnector_0002"
+      ],
+      "count": 1066,
+      "frequency_percent": 10.66
+    },
+    {
+      "id": 1,
+      "members": [
+        "WagoConnector_0009"
+      ],
+      "count": 1064,
+      "frequency_percent": 10.64
+    },
+    {
+      "id": 2,
+      "members": [
+        "WagoConnector_0012"
+      ],
+      "count": 1006,
+      "frequency_percent": 10.06
+    },
+    {
+      "id": 3,
+      "members": [
+        "WagoConnector_0001"
+      ],
+      "count": 952,
+      "frequency_percent": 9.52
+    },
+    {
+      "id": 4,
+      "members": [
+        "WagoConnector_0016"
+      ],
+      "count": 759,
+      "frequency_percent": 7.59
+    },
+    {
+      "id": 5,
+      "members": [
+        "WagoConnector_0008"
+      ],
+      "count": 753,
+      "frequency_percent": 7.53
+    },
+    {
+      "id": 6,
+      "members": [
+        "WagoConnector_0007"
+      ],
+      "count": 729,
+      "frequency_percent": 7.29
+    },
+    {
+      "id": 7,
+      "members": [
+        "WagoConnector_0010"
+      ],
+      "count": 659,
+      "frequency_percent": 6.59
+    },
+    {
+      "id": 8,
+      "members": [
+        "WagoConnector_0006"
+      ],
+      "count": 424,
+      "frequency_percent": 4.24
+    },
+    {
+      "id": 9,
+      "members": [
+        "WagoConnector_0014"
+      ],
+      "count": 414,
+      "frequency_percent": 4.14
+    },
+    {
+      "id": 10,
+      "members": [
+        "WagoConnector_0015"
+      ],
+      "count": 407,
+      "frequency_percent": 4.07
+    },
+    {
+      "id": 11,
+      "members": [
+        "WagoConnector_0013"
+      ],
+      "count": 366,
+      "frequency_percent": 3.66
+    },
+    {
+      "id": 12,
+      "members": [
+        "WagoConnector_0005"
+      ],
+      "count": 362,
+      "frequency_percent": 3.62
+    },
+    {
+      "id": 13,
+      "members": [
+        "WagoConnector_0004"
+      ],
+      "count": 360,
+      "frequency_percent": 3.6
+    },
+    {
+      "id": 14,
+      "members": [
+        "WagoConnector_0011"
+      ],
+      "count": 344,
+      "frequency_percent": 3.44
+    },
+    {
+      "id": 15,
+      "members": [
+        "WagoConnector_0003"
+      ],
+      "count": 327,
+      "frequency_percent": 3.27
+    },
+    {
+      "id": 16,
+      "members": [
+        "WagoConnector_0018"
+      ],
+      "count": 3,
+      "frequency_percent": 0.03
+    },
+    {
+      "id": 17,
+      "members": [
+        "WagoConnector_0020"
+      ],
+      "count": 2,
+      "frequency_percent": 0.02
+    },
+    {
+      "id": 18,
+      "members": [
+        "WagoConnector_0017"
+      ],
+      "count": 1,
+      "frequency_percent": 0.01
+    },
+    {
+      "id": 19,
+      "members": [
+        "WagoConnector_0019"
+      ],
+      "count": 1,
+      "frequency_percent": 0.01
+    },
+    {
+      "id": 20,
+      "members": [
+        "WagoConnector_0021"
+      ],
+      "count": 1,
+      "frequency_percent": 0.01
+    }
+  ]
+}

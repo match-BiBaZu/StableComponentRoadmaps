@@ -2,7 +2,7 @@
   "format": "bibazu_observed_roadmap_generation",
   "schema_version": 1,
   "workpiece": "Kl4i",
-  "generated_utc": "2026-11-19T09:24:09.742161+00:00",
+  "generated_utc": "2026-12-10T23:46:06.638442+00:00",
   "pose_count": 8,
   "transition_count": 0,
   "minimum_frequency_percent": 1.0,
@@ -19,7 +19,11 @@
       "roadmap_png",
       "poses_svg",
       "poses_png"
-    ]
+    ],
+    "include_composites": false,
+    "include_members": true,
+    "estimate_capture_intervals": false,
+    "planning_semantics": "pose_to_group"
   },
   "input": {
     "minimum_frequency_percent": 1.0,
@@ -27,358 +31,43 @@
     "frequency_denominator": "all completed drop trials, including unsettled outcomes",
     "numbering_tie_break": "original source ID",
     "source_file": "poses.json",
-    "source_sha256": "0541b503f60e676155e4d9eb74013e85075acd1d8f4dadf5355d4c4261e6b83a",
-    "generated_utc": "2026-11-19T09:24:09.742161+00:00",
+    "source_sha256": "77f8b151f91ac6c9113bd62915885bc052c473009781eb8c7ed630b69795df41",
+    "generated_utc": "2026-12-10T23:46:06.638442+00:00",
     "pose_id_mapping": {
-      "Kl4i_0032": 0,
-      "Kl4i_0081": 1,
-      "Kl4i_0028": 2,
-      "Kl4i_0078": 3,
-      "Kl4i_0075": 4,
-      "Kl4i_0024": 5,
-      "Kl4i_0083": 6,
-      "Kl4i_0036": 7
+      "Kl4i_0003": 0,
+      "Kl4i_0002": 1,
+      "Kl4i_0012": 2,
+      "Kl4i_0010": 3,
+      "Kl4i_0008": 4,
+      "Kl4i_0014": 5,
+      "Kl4i_0001": 6,
+      "Kl4i_0005": 7
     },
-    "removed_poses": [
-      {
-        "source_pose_id": "Kl4i_0070",
-        "frequency_percent": 0.71
-      },
-      {
-        "source_pose_id": "Kl4i_0020",
-        "frequency_percent": 0.69
-      },
-      {
-        "source_pose_id": "Kl4i_0042",
-        "frequency_percent": 0.58
-      },
-      {
-        "source_pose_id": "Kl4i_0085",
-        "frequency_percent": 0.58
-      },
-      {
-        "source_pose_id": "Kl4i_0040",
-        "frequency_percent": 0.55
-      },
-      {
-        "source_pose_id": "Kl4i_0045",
-        "frequency_percent": 0.53
-      },
-      {
-        "source_pose_id": "Kl4i_0026",
-        "frequency_percent": 0.49
-      },
-      {
-        "source_pose_id": "Kl4i_0030",
-        "frequency_percent": 0.43
-      },
-      {
-        "source_pose_id": "Kl4i_0013",
-        "frequency_percent": 0.39
-      },
-      {
-        "source_pose_id": "Kl4i_0044",
-        "frequency_percent": 0.38
-      },
-      {
-        "source_pose_id": "Kl4i_0077",
-        "frequency_percent": 0.38
-      },
-      {
-        "source_pose_id": "Kl4i_0080",
-        "frequency_percent": 0.38
-      },
-      {
-        "source_pose_id": "Kl4i_0021",
-        "frequency_percent": 0.37
-      },
-      {
-        "source_pose_id": "Kl4i_0046",
-        "frequency_percent": 0.37
-      },
-      {
-        "source_pose_id": "Kl4i_0025",
-        "frequency_percent": 0.34
-      },
-      {
-        "source_pose_id": "Kl4i_0034",
-        "frequency_percent": 0.34
-      },
-      {
-        "source_pose_id": "Kl4i_0082",
-        "frequency_percent": 0.3
-      },
-      {
-        "source_pose_id": "Kl4i_0068",
-        "frequency_percent": 0.23
-      },
-      {
-        "source_pose_id": "Kl4i_0017",
-        "frequency_percent": 0.18
-      },
-      {
-        "source_pose_id": "Kl4i_0010",
-        "frequency_percent": 0.17
-      },
-      {
-        "source_pose_id": "Kl4i_0029",
-        "frequency_percent": 0.17
-      },
-      {
-        "source_pose_id": "Kl4i_0008",
-        "frequency_percent": 0.16
-      },
-      {
-        "source_pose_id": "Kl4i_0022",
-        "frequency_percent": 0.16
-      },
-      {
-        "source_pose_id": "Kl4i_0072",
-        "frequency_percent": 0.13
-      },
-      {
-        "source_pose_id": "Kl4i_0073",
-        "frequency_percent": 0.13
-      },
-      {
-        "source_pose_id": "Kl4i_0058",
-        "frequency_percent": 0.12
-      },
-      {
-        "source_pose_id": "Kl4i_0069",
-        "frequency_percent": 0.12
-      },
-      {
-        "source_pose_id": "Kl4i_0041",
-        "frequency_percent": 0.11
-      },
-      {
-        "source_pose_id": "Kl4i_0066",
-        "frequency_percent": 0.11
-      },
-      {
-        "source_pose_id": "Kl4i_0071",
-        "frequency_percent": 0.11
-      },
-      {
-        "source_pose_id": "Kl4i_0016",
-        "frequency_percent": 0.1
-      },
-      {
-        "source_pose_id": "Kl4i_0037",
-        "frequency_percent": 0.1
-      },
-      {
-        "source_pose_id": "Kl4i_0049",
-        "frequency_percent": 0.1
-      },
-      {
-        "source_pose_id": "Kl4i_0057",
-        "frequency_percent": 0.1
-      },
-      {
-        "source_pose_id": "Kl4i_0007",
-        "frequency_percent": 0.09
-      },
-      {
-        "source_pose_id": "Kl4i_0023",
-        "frequency_percent": 0.08
-      },
-      {
-        "source_pose_id": "Kl4i_0039",
-        "frequency_percent": 0.08
-      },
-      {
-        "source_pose_id": "Kl4i_0051",
-        "frequency_percent": 0.08
-      },
-      {
-        "source_pose_id": "Kl4i_0009",
-        "frequency_percent": 0.07
-      },
-      {
-        "source_pose_id": "Kl4i_0033",
-        "frequency_percent": 0.07
-      },
-      {
-        "source_pose_id": "Kl4i_0035",
-        "frequency_percent": 0.07
-      },
-      {
-        "source_pose_id": "Kl4i_0038",
-        "frequency_percent": 0.07
-      },
-      {
-        "source_pose_id": "Kl4i_0047",
-        "frequency_percent": 0.07
-      },
-      {
-        "source_pose_id": "Kl4i_0011",
-        "frequency_percent": 0.06
-      },
-      {
-        "source_pose_id": "Kl4i_0027",
-        "frequency_percent": 0.05
-      },
-      {
-        "source_pose_id": "Kl4i_0064",
-        "frequency_percent": 0.05
-      },
-      {
-        "source_pose_id": "Kl4i_0076",
-        "frequency_percent": 0.05
-      },
-      {
-        "source_pose_id": "Kl4i_0079",
-        "frequency_percent": 0.05
-      },
-      {
-        "source_pose_id": "Kl4i_0084",
-        "frequency_percent": 0.05
-      },
-      {
-        "source_pose_id": "Kl4i_0015",
-        "frequency_percent": 0.04
-      },
-      {
-        "source_pose_id": "Kl4i_0052",
-        "frequency_percent": 0.04
-      },
-      {
-        "source_pose_id": "Kl4i_0053",
-        "frequency_percent": 0.04
-      },
-      {
-        "source_pose_id": "Kl4i_0055",
-        "frequency_percent": 0.04
-      },
-      {
-        "source_pose_id": "Kl4i_0056",
-        "frequency_percent": 0.04
-      },
-      {
-        "source_pose_id": "Kl4i_0086",
-        "frequency_percent": 0.04
-      },
-      {
-        "source_pose_id": "Kl4i_0004",
-        "frequency_percent": 0.03
-      },
-      {
-        "source_pose_id": "Kl4i_0005",
-        "frequency_percent": 0.03
-      },
-      {
-        "source_pose_id": "Kl4i_0018",
-        "frequency_percent": 0.03
-      },
-      {
-        "source_pose_id": "Kl4i_0062",
-        "frequency_percent": 0.03
-      },
-      {
-        "source_pose_id": "Kl4i_0065",
-        "frequency_percent": 0.03
-      },
-      {
-        "source_pose_id": "Kl4i_0002",
-        "frequency_percent": 0.02
-      },
-      {
-        "source_pose_id": "Kl4i_0003",
-        "frequency_percent": 0.02
-      },
-      {
-        "source_pose_id": "Kl4i_0006",
-        "frequency_percent": 0.02
-      },
-      {
-        "source_pose_id": "Kl4i_0019",
-        "frequency_percent": 0.02
-      },
-      {
-        "source_pose_id": "Kl4i_0043",
-        "frequency_percent": 0.02
-      },
-      {
-        "source_pose_id": "Kl4i_0050",
-        "frequency_percent": 0.02
-      },
-      {
-        "source_pose_id": "Kl4i_0054",
-        "frequency_percent": 0.02
-      },
-      {
-        "source_pose_id": "Kl4i_0074",
-        "frequency_percent": 0.02
-      },
-      {
-        "source_pose_id": "Kl4i_0087",
-        "frequency_percent": 0.02
-      },
-      {
-        "source_pose_id": "Kl4i_0001",
-        "frequency_percent": 0.01
-      },
-      {
-        "source_pose_id": "Kl4i_0012",
-        "frequency_percent": 0.01
-      },
-      {
-        "source_pose_id": "Kl4i_0014",
-        "frequency_percent": 0.01
-      },
-      {
-        "source_pose_id": "Kl4i_0031",
-        "frequency_percent": 0.01
-      },
-      {
-        "source_pose_id": "Kl4i_0048",
-        "frequency_percent": 0.01
-      },
-      {
-        "source_pose_id": "Kl4i_0059",
-        "frequency_percent": 0.01
-      },
-      {
-        "source_pose_id": "Kl4i_0060",
-        "frequency_percent": 0.01
-      },
-      {
-        "source_pose_id": "Kl4i_0061",
-        "frequency_percent": 0.01
-      },
-      {
-        "source_pose_id": "Kl4i_0063",
-        "frequency_percent": 0.01
-      },
-      {
-        "source_pose_id": "Kl4i_0067",
-        "frequency_percent": 0.01
-      }
-    ],
+    "removed_poses": [],
     "evaluation_phase": "transport",
     "source_provenance": {
       "pose_repository": "https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses",
-      "pose_revision": "b045887db591ff969b182d4a4ab1e9e14f11ab30",
-      "catalogue_path": "Kl4i/catalogue/grouped_10000/moving/catalogue.json",
-      "catalogue_sha256": "fe54931f676c771df3c322bd213a7ff9b3dd6d2ca20df3509a71b7d3a5b82fce",
+      "pose_revision": "99e73c9fd31684beeb1143de1dc4cc8e0bd3f606",
+      "catalogue_path": "Kl4i/catalogue/impulse_10000/moving/catalogue.json",
+      "catalogue_sha256": "06a49b100a9debe8a2940983e1ca866686c047032937d58de90d68b4c791e4b6",
       "condition": "moving",
-      "classification_method": "scoped-persistent-seated-energy-basins-v2",
+      "classification_method": "geometry-rounded-support-families-v2",
       "representative_policy": "unchanged published catalogue quaternion",
-      "catalogue_revision": "0cc7a4a95c9fd472c379700ffded127e32022233",
-      "simulator_revision": "e890ae90998c17bac7e3a67b6dfaf2deea8047b9",
-      "raw_simulator_revision": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-      "builder_sha256": "855796addf0107445fe6fa3897f30b61c0b718537412d2fae5ff0f9763a5756e",
-      "run_dir": "Kl4i/simulations/20261110_10000/100mm_s",
-      "archive_path": "Kl4i/simulations/20261110_10000/100mm_s/simulation_results.tar.xz",
-      "archive_sha256": "b8d98ead9087c203a37d414e96901b197b4debc0da5c80e60b721e7ea8629a08",
-      "raw_trials_sha256": "aa420321bd6ae2eb55b88553fb39650306b3c7048ee8701010cab655b1b875ca",
+      "reference_revision": "37258791c28013ef76321456770de902edf7ae43",
+      "reference_poses_path": "ImpulseTest/Kl4i/reference_poses.json",
+      "reference_poses_sha256": "8d993cd41781c184c2b3886e1c721f1a16aaf3b8537b5efcdecd78a88b66b5f8",
+      "simulator_revision": "01de1c6b63fc62aba4897d75af6a07da26d5af8e",
+      "catalogue_anchors_path": "Kl4i/catalogue/impulse_100/moving/source_poses.json",
+      "catalogue_anchors_sha256": "3b794955d80f4903870e9c8ca8235f14b1384b65fd628662a799824ea42f4bdb",
+      "result_path": "Kl4i/simulations/20261209_impulse_10000/100mm_s",
       "mesh_path": "Kl4i/Kl4i.stl",
       "mesh_sha256": "3b1586a009406e6108f590bbe6316004d9a6a18944d92b64d5f2e5acdff6e831",
-      "manifest_sha256": "b6e1f0b95155c040d6bbb959a7d363ef2496fdff92637964749acb38fefe6d32",
-      "config_sha256": "61c399fffaaac238fda51144a1c4ae21dfce68bc4b3ac7811a432bc3ff929529",
-      "archive_checksums_sha256": "4a9fec3f1cc37d5f79ac8818caa4dfb16d0dd81e8d1c267c3e245b953bcce826"
+      "archive_sha256": "7c4b0676e12535030aba6a509ffa850047cd1d61389da85490888c782b872b06",
+      "raw_trials_sha256": "f0653952cac7df6d387fec8a94b045e0f309a167313f8e997ed4a1ddb0f1851a",
+      "config_sha256": "d58c59bc0a2ac0164bed04bdebc4c738305969038130bd6671e241dd22c79506",
+      "manifest_sha256": "2999be04305eab3969c720bcbad7467a4fbcef2c3f3b9cd1065c91ddc2cd516a",
+      "source_poses_sha256": "651942f210218841a7364e90d17bb06f53d865b54b955bae4ae5dc6407b54368",
+      "group_adapter": "published_groups_with_original_observations-v1"
     }
   },
   "analytical_stability_evaluated": false,
@@ -404,5 +93,343 @@
       "visualization.py": "1e4ea35ea5a85035ede2cd5e401df7ab7aa1b12161d2fde1bbeafa03feb8eaeb"
     }
   },
-  "warnings": []
+  "warnings": [],
+  "connectivity": {
+    "groups": {
+      "cartesian": {
+        "strongly_connected_components": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "unreachable_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "reachable_pair_count": 0,
+        "total_pair_count": 2,
+        "strongly_connected": false
+      },
+      "all_candidates": {
+        "strongly_connected_components": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "unreachable_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "reachable_pair_count": 0,
+        "total_pair_count": 2,
+        "strongly_connected": false
+      },
+      "transfer_count": 0,
+      "planning_assumption": "Group projection only; exact source applicability is mandatory. See pose_to_group.",
+      "endpoint_tolerance_deg": 1.0
+    },
+    "poses": {
+      "same_group_no_motion_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "motion_reachable_pair_count": 0,
+      "unreachable_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          5
+        ]
+      ]
+    },
+    "pose_to_group": {
+      "total_pair_count": 8,
+      "direct_pair_count": 0,
+      "reachable_pair_count": 0,
+      "unreachable_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "same_group_target_satisfied": true,
+      "intermediate_policy": "Continue only when the accepted arrival group contains one qualifying pose; otherwise observe the exact pose again."
+    }
+  },
+  "composite_transfer_count": 0,
+  "member_transfer_count": 0,
+  "consumer_export": {
+    "version": 3,
+    "route_policy": "exported_only",
+    "calibration_choice_count": 0,
+    "execution_route_count": 0,
+    "planning_semantics": "pose_to_group"
+  },
+  "status": "complete",
+  "group_count": 2,
+  "pose_group_transfer_count": 0,
+  "pose_group_route_count": 0
 }

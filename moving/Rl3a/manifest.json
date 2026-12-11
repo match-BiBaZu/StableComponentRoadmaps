@@ -2,7 +2,7 @@
   "format": "bibazu_observed_roadmap_generation",
   "schema_version": 1,
   "workpiece": "Rl3a",
-  "generated_utc": "2026-11-19T09:26:38.354556+00:00",
+  "generated_utc": "2026-12-10T23:47:18.399621+00:00",
   "pose_count": 8,
   "transition_count": 30,
   "minimum_frequency_percent": 1.0,
@@ -19,7 +19,11 @@
       "roadmap_png",
       "poses_svg",
       "poses_png"
-    ]
+    ],
+    "include_composites": false,
+    "include_members": true,
+    "estimate_capture_intervals": false,
+    "planning_semantics": "pose_to_group"
   },
   "input": {
     "minimum_frequency_percent": 1.0,
@@ -27,90 +31,43 @@
     "frequency_denominator": "all completed drop trials, including unsettled outcomes",
     "numbering_tie_break": "original source ID",
     "source_file": "poses.json",
-    "source_sha256": "fb873c50d653e4c526fedd1bbe8458cfb6415c5d2a72d00f86d0a8c0aa175529",
-    "generated_utc": "2026-11-19T09:26:38.354556+00:00",
+    "source_sha256": "fe5e0a56a137c2f3fc6fd5c479379b97c7caa528b317b9c9a3221936e9830655",
+    "generated_utc": "2026-12-10T23:47:18.399621+00:00",
     "pose_id_mapping": {
-      "Rl3a_0019": 0,
-      "Rl3a_0016": 1,
-      "Rl3a_0012": 2,
-      "Rl3a_0004": 3,
-      "Rl3a_0003": 4,
-      "Rl3a_0006": 5,
-      "Rl3a_0014": 6,
-      "Rl3a_0010": 7
+      "Rl3a_0008": 0,
+      "Rl3a_0006": 1,
+      "Rl3a_0004": 2,
+      "Rl3a_0001": 3,
+      "Rl3a_0007": 4,
+      "Rl3a_0002": 5,
+      "Rl3a_0013": 6,
+      "Rl3a_0012": 7
     },
-    "removed_poses": [
-      {
-        "source_pose_id": "Rl3a_0013",
-        "frequency_percent": 0.97
-      },
-      {
-        "source_pose_id": "Rl3a_0008",
-        "frequency_percent": 0.9
-      },
-      {
-        "source_pose_id": "Rl3a_0020",
-        "frequency_percent": 0.7
-      },
-      {
-        "source_pose_id": "Rl3a_0018",
-        "frequency_percent": 0.49
-      },
-      {
-        "source_pose_id": "Rl3a_0015",
-        "frequency_percent": 0.4
-      },
-      {
-        "source_pose_id": "Rl3a_0017",
-        "frequency_percent": 0.33
-      },
-      {
-        "source_pose_id": "Rl3a_0001",
-        "frequency_percent": 0.08
-      },
-      {
-        "source_pose_id": "Rl3a_0009",
-        "frequency_percent": 0.06
-      },
-      {
-        "source_pose_id": "Rl3a_0002",
-        "frequency_percent": 0.05
-      },
-      {
-        "source_pose_id": "Rl3a_0005",
-        "frequency_percent": 0.04
-      },
-      {
-        "source_pose_id": "Rl3a_0007",
-        "frequency_percent": 0.03
-      },
-      {
-        "source_pose_id": "Rl3a_0011",
-        "frequency_percent": 0.03
-      }
-    ],
+    "removed_poses": [],
     "evaluation_phase": "transport",
     "source_provenance": {
       "pose_repository": "https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses",
-      "pose_revision": "b045887db591ff969b182d4a4ab1e9e14f11ab30",
-      "catalogue_path": "Rl3a/catalogue/grouped_10000/moving/catalogue.json",
-      "catalogue_sha256": "cbb0993b3c1b40c8afe9f0efd3a0653aa582be1ac600614f68d71bc2d8e4e760",
+      "pose_revision": "99e73c9fd31684beeb1143de1dc4cc8e0bd3f606",
+      "catalogue_path": "Rl3a/catalogue/impulse_10000/moving/catalogue.json",
+      "catalogue_sha256": "9c27385260600853be9154e2b1ab0295673294431e85737445cf528ea7f4dbc6",
       "condition": "moving",
       "classification_method": "observed-seated-geodesic-basins-v1",
       "representative_policy": "unchanged published catalogue quaternion",
-      "catalogue_revision": "0cc7a4a95c9fd472c379700ffded127e32022233",
-      "simulator_revision": "e890ae90998c17bac7e3a67b6dfaf2deea8047b9",
-      "raw_simulator_revision": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-      "builder_sha256": "855796addf0107445fe6fa3897f30b61c0b718537412d2fae5ff0f9763a5756e",
-      "run_dir": "Rl3a/simulations/20261110_10000/100mm_s",
-      "archive_path": "Rl3a/simulations/20261110_10000/100mm_s/simulation_results.tar.xz",
-      "archive_sha256": "b2cbb50016bb449ab6eae5c90580085d5e6c3941b528fd378a2e660608b49d3c",
-      "raw_trials_sha256": "c8ed0f4789c3105966c6d15cdc61d44fc161963e45adbcd781b9839b62d3c090",
+      "reference_revision": "37258791c28013ef76321456770de902edf7ae43",
+      "reference_poses_path": "ImpulseTest/Rl3a/reference_poses.json",
+      "reference_poses_sha256": "3c009df39c56d8db23e6eaeedad1928209853b4da9ce9fff7eb3522be3e41a44",
+      "simulator_revision": "01de1c6b63fc62aba4897d75af6a07da26d5af8e",
+      "catalogue_anchors_path": "Rl3a/catalogue/impulse_100/moving/source_poses.json",
+      "catalogue_anchors_sha256": "090474c57056b98f939672cc67ec58639669e0ec38cd5fcd6af9a9d645a4cbdc",
+      "result_path": "Rl3a/simulations/20261209_impulse_10000/100mm_s",
       "mesh_path": "Rl3a/Rl3a.stl",
       "mesh_sha256": "cfc3d8844e367f6562947b8a0d61f2ab13522a5aebcaa64a8fbefe031ab18e99",
-      "manifest_sha256": "4af9b38271cd57018dab901404dd9093220b4ec96e90a046cc35ab4a2e77bac9",
-      "config_sha256": "da84336fd4cdaf0b3a2e982c5281b37caa3f53c16d561799834c7d0088135719",
-      "archive_checksums_sha256": "da2564c3a555ee0aa6fbcd8b5985e7c4c8617c383b8e7e8544a3d13f036db7a4"
+      "archive_sha256": "d71c65d8872749c5ad6adc6975ded98f44235b4a2d7b23daa4d969214dba4b6c",
+      "raw_trials_sha256": "e3ecfd6e212313ad91991eba6237b1f1bddb7247f32f16cb96c0d097c5c4a676",
+      "config_sha256": "ebaa4b9309bfba3aeabd46efe99b387ef78b43c6beb110de4e720ffbe32b6f0c",
+      "manifest_sha256": "19b8cf3d501ef5da78aacccc60fb53ed099b7e403a7cfe34e8c21b2dce8c2fc1",
+      "source_poses_sha256": "706da669cec791f246632099c47ea9b4206cfb01a8f1052e57f9ba8f9f7e49de",
+      "group_adapter": "published_groups_with_original_observations-v1"
     }
   },
   "analytical_stability_evaluated": false,
@@ -136,5 +93,105 @@
       "visualization.py": "1e4ea35ea5a85035ede2cd5e401df7ab7aa1b12161d2fde1bbeafa03feb8eaeb"
     }
   },
-  "warnings": []
+  "warnings": [],
+  "connectivity": {
+    "groups": {
+      "cartesian": {
+        "strongly_connected_components": [
+          [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7
+          ],
+          [
+            4
+          ]
+        ],
+        "unreachable_pairs": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            7,
+            4
+          ]
+        ],
+        "reachable_pair_count": 49,
+        "total_pair_count": 56,
+        "strongly_connected": false
+      },
+      "all_candidates": {
+        "strongly_connected_components": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        ],
+        "unreachable_pairs": [],
+        "reachable_pair_count": 56,
+        "total_pair_count": 56,
+        "strongly_connected": true
+      },
+      "transfer_count": 85,
+      "planning_assumption": "Group projection only; exact source applicability is mandatory. See pose_to_group.",
+      "endpoint_tolerance_deg": 1.0
+    },
+    "poses": {
+      "same_group_no_motion_pairs": [],
+      "motion_reachable_pair_count": 56,
+      "unreachable_pairs": []
+    },
+    "pose_to_group": {
+      "total_pair_count": 56,
+      "direct_pair_count": 34,
+      "reachable_pair_count": 56,
+      "unreachable_pairs": [],
+      "same_group_target_satisfied": true,
+      "intermediate_policy": "Continue only when the accepted arrival group contains one qualifying pose; otherwise observe the exact pose again."
+    }
+  },
+  "composite_transfer_count": 0,
+  "member_transfer_count": 0,
+  "consumer_export": {
+    "version": 3,
+    "route_policy": "exported_only",
+    "calibration_choice_count": 107,
+    "execution_route_count": 129,
+    "planning_semantics": "pose_to_group"
+  },
+  "status": "complete",
+  "group_count": 8,
+  "pose_group_transfer_count": 85,
+  "pose_group_route_count": 56
 }

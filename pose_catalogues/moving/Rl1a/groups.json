@@ -1,0 +1,148 @@
+{
+  "source_provenance": {
+    "pose_repository": "https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses",
+    "pose_revision": "99e73c9fd31684beeb1143de1dc4cc8e0bd3f606",
+    "catalogue_path": "Rl1a/catalogue/impulse_10000/moving/catalogue.json",
+    "catalogue_sha256": "2eff8b418371a61da65468c6e9979165cfcb925dad3c5514ba709e147ddc3ee0",
+    "condition": "moving",
+    "classification_method": "geometry-rounded-support-families-v2",
+    "representative_policy": "unchanged published catalogue quaternion",
+    "reference_revision": "37258791c28013ef76321456770de902edf7ae43",
+    "reference_poses_path": "ImpulseTest/Rl1a/reference_poses.json",
+    "reference_poses_sha256": "75fa5cbb0a6167de9ddcfe8b4f3e3fe5695139959a59cc16552ae23fdb611e7e",
+    "simulator_revision": "01de1c6b63fc62aba4897d75af6a07da26d5af8e",
+    "catalogue_anchors_path": "Rl1a/catalogue/impulse_100/moving/source_poses.json",
+    "catalogue_anchors_sha256": "8fb9616090d6e652daef2be07ca1a59e4bdfba68cf4880085d8269b5bb32392a",
+    "result_path": "Rl1a/simulations/20261209_impulse_10000/100mm_s",
+    "mesh_path": "Rl1a/Rl1a.stl",
+    "mesh_sha256": "c1c451567811fd06e5ff20ff1d1636c5c9e6edf195ed7188dfda97a20023b99b",
+    "archive_sha256": "4f2299de647057cb9614f3b2175e679353f3b16d0764253acfa3544846700fd4",
+    "raw_trials_sha256": "86206e1dac2f3fe4125816624c686e2b4dc6514f1cda2b1dfa4ce1f298e1d371",
+    "config_sha256": "72971b61730193781134a72650ddbedfdde60bdb366fd3a7a80a666a87661d39",
+    "manifest_sha256": "36766c4881a0df5289bc9683f5c7ba26380c940834f086a805017bb2ccb95c51",
+    "source_poses_sha256": "9fac02375d5d00badd63660302a3542ca289d8dbe1f0f8e798a2e52eaf7f4638",
+    "group_adapter": "published_groups_with_original_observations-v1"
+  },
+  "groups": [
+    {
+      "id": "G0",
+      "members": [
+        "Rl1a_0001"
+      ],
+      "count": 2372,
+      "frequency_percent": 23.72
+    },
+    {
+      "id": "G1",
+      "members": [
+        "Rl1a_0002"
+      ],
+      "count": 2285,
+      "frequency_percent": 22.85
+    },
+    {
+      "id": "G2",
+      "members": [
+        "Rl1a_0003"
+      ],
+      "count": 2219,
+      "frequency_percent": 22.19
+    },
+    {
+      "id": "G3",
+      "members": [
+        "Rl1a_0004"
+      ],
+      "count": 2202,
+      "frequency_percent": 22.02
+    },
+    {
+      "id": "G4",
+      "members": [
+        "Rl1a_0015"
+      ],
+      "count": 64,
+      "frequency_percent": 0.64
+    },
+    {
+      "id": "G5",
+      "members": [
+        "Rl1a_0005"
+      ],
+      "count": 51,
+      "frequency_percent": 0.51
+    },
+    {
+      "id": "G6",
+      "members": [
+        "Rl1a_0014"
+      ],
+      "count": 31,
+      "frequency_percent": 0.31
+    },
+    {
+      "id": "G7",
+      "members": [
+        "Rl1a_0012"
+      ],
+      "count": 24,
+      "frequency_percent": 0.24
+    },
+    {
+      "id": "G8",
+      "members": [
+        "Rl1a_0011"
+      ],
+      "count": 23,
+      "frequency_percent": 0.23
+    },
+    {
+      "id": "G9",
+      "members": [
+        "Rl1a_0007"
+      ],
+      "count": 16,
+      "frequency_percent": 0.16
+    },
+    {
+      "id": "G10",
+      "members": [
+        "Rl1a_0006"
+      ],
+      "count": 8,
+      "frequency_percent": 0.08
+    },
+    {
+      "id": "G11",
+      "members": [
+        "Rl1a_0009"
+      ],
+      "count": 7,
+      "frequency_percent": 0.07
+    },
+    {
+      "id": "G12",
+      "members": [
+        "Rl1a_0010"
+      ],
+      "count": 7,
+      "frequency_percent": 0.07
+    },
+    {
+      "id": "G13",
+      "members": [
+        "Rl1a_0008"
+      ],
+      "count": 6,
+      "frequency_percent": 0.06
+    },
+    {
+      "id": "G14",
+      "members": [
+        "Rl1a_0013"
+      ],
+      "count": 1,
+      "frequency_percent": 0.01
+    }
+  ]
+}

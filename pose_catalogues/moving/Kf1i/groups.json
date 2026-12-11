@@ -1,0 +1,76 @@
+{
+  "source_provenance": {
+    "pose_repository": "https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses",
+    "pose_revision": "99e73c9fd31684beeb1143de1dc4cc8e0bd3f606",
+    "catalogue_path": "Kf1i/catalogue/impulse_10000/moving/catalogue.json",
+    "catalogue_sha256": "72cd11ba1bfdcbe97998edcea725c5c840bcfa905767bc1b824d6e2b47833a4f",
+    "condition": "moving",
+    "classification_method": "geometry-rounded-support-families-v2",
+    "representative_policy": "unchanged published catalogue quaternion",
+    "reference_revision": "37258791c28013ef76321456770de902edf7ae43",
+    "reference_poses_path": "ImpulseTest/Kf1i/reference_poses.json",
+    "reference_poses_sha256": "40527e1f1bcdfc2cde202cc1f845ad44874438412854b434e673d27af7b1e62d",
+    "simulator_revision": "01de1c6b63fc62aba4897d75af6a07da26d5af8e",
+    "catalogue_anchors_path": "Kf1i/catalogue/impulse_100/moving/source_poses.json",
+    "catalogue_anchors_sha256": "a8923b815cea6cd0c7e8ad662149b24b967246917b742e64f0fdb6e155148a9d",
+    "result_path": "Kf1i/simulations/20261209_impulse_10000/100mm_s",
+    "mesh_path": "Kf1i/Kf1i.stl",
+    "mesh_sha256": "e87f5f88d802f8a85a2dee6c85f5306b1dd690860ddf9bb587ec1561e0e4097a",
+    "archive_sha256": "32cab1c0c5628dfb71598b7878f93ae7010c4e47945f0277adef04a79efe6a30",
+    "raw_trials_sha256": "977b5be1fb09f871e528371ad6d6bd025f439f09d8fe0d0c0f8c9942247f60c5",
+    "config_sha256": "c5b1f4c57ecc7e2bdb0ffaf50aa3a3c154942753a7f7bf22e922e67900cbe71c",
+    "manifest_sha256": "89302188ba7c8b86b5e4562c7b272e6cb6f54962e4883fe8e2abbe6814bfcdfd",
+    "source_poses_sha256": "33ababa13f4e30047f1a9ebd167182ecc5b8ad1250c794e10a0394d220482b37",
+    "group_adapter": "published_groups_with_original_observations-v1"
+  },
+  "groups": [
+    {
+      "id": "G0",
+      "members": [
+        "Kf1i_0002"
+      ],
+      "count": 267,
+      "frequency_percent": 2.67
+    },
+    {
+      "id": "G1",
+      "members": [
+        "Kf1i_0001"
+      ],
+      "count": 218,
+      "frequency_percent": 2.18
+    },
+    {
+      "id": "G2",
+      "members": [
+        "Kf1i_0005"
+      ],
+      "count": 19,
+      "frequency_percent": 0.19
+    },
+    {
+      "id": "G3",
+      "members": [
+        "Kf1i_0004"
+      ],
+      "count": 11,
+      "frequency_percent": 0.11
+    },
+    {
+      "id": "G4",
+      "members": [
+        "Kf1i_0003"
+      ],
+      "count": 5,
+      "frequency_percent": 0.05
+    },
+    {
+      "id": "G5",
+      "members": [
+        "Kf1i_0006"
+      ],
+      "count": 3,
+      "frequency_percent": 0.03
+    }
+  ]
+}

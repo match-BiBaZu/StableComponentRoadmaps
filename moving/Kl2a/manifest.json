@@ -2,9 +2,9 @@
   "format": "bibazu_observed_roadmap_generation",
   "schema_version": 1,
   "workpiece": "Kl2a",
-  "generated_utc": "2026-11-19T09:24:02.611552+00:00",
+  "generated_utc": "2026-12-10T23:45:56.381946+00:00",
   "pose_count": 15,
-  "transition_count": 26,
+  "transition_count": 24,
   "minimum_frequency_percent": 1.0,
   "renumber_by_frequency": true,
   "settings": {
@@ -19,7 +19,11 @@
       "roadmap_png",
       "poses_svg",
       "poses_png"
-    ]
+    ],
+    "include_composites": false,
+    "include_members": true,
+    "estimate_capture_intervals": false,
+    "planning_semantics": "pose_to_group"
   },
   "input": {
     "minimum_frequency_percent": 1.0,
@@ -27,201 +31,50 @@
     "frequency_denominator": "all completed drop trials, including unsettled outcomes",
     "numbering_tie_break": "original source ID",
     "source_file": "poses.json",
-    "source_sha256": "76c3847ed2b35d9cdd6658a411c18b9de4c1b51dfd90a472ee5313b35eb92976",
-    "generated_utc": "2026-11-19T09:24:02.611552+00:00",
+    "source_sha256": "2c019a9557279def456a5124a48933c3fd25f40675de4c646b0cc45f4739b95f",
+    "generated_utc": "2026-12-10T23:45:56.381946+00:00",
     "pose_id_mapping": {
-      "Kl2a_0019": 0,
-      "Kl2a_0022": 1,
-      "Kl2a_0043": 2,
-      "Kl2a_0038": 3,
-      "Kl2a_0045": 4,
-      "Kl2a_0035": 5,
-      "Kl2a_0050": 6,
-      "Kl2a_0033": 7,
-      "Kl2a_0025": 8,
-      "Kl2a_0016": 9,
-      "Kl2a_0040": 10,
-      "Kl2a_0028": 11,
-      "Kl2a_0012": 12,
-      "Kl2a_0009": 13,
-      "Kl2a_0029": 14
+      "Kl2a_0005": 0,
+      "Kl2a_0007": 1,
+      "Kl2a_0015": 2,
+      "Kl2a_0013": 3,
+      "Kl2a_0018": 4,
+      "Kl2a_0017": 5,
+      "Kl2a_0012": 6,
+      "Kl2a_0011": 7,
+      "Kl2a_0008": 8,
+      "Kl2a_0014": 9,
+      "Kl2a_0004": 10,
+      "Kl2a_0009": 11,
+      "Kl2a_0002": 12,
+      "Kl2a_0019": 13,
+      "Kl2a_0010": 14
     },
-    "removed_poses": [
-      {
-        "source_pose_id": "Kl2a_0044",
-        "frequency_percent": 0.83
-      },
-      {
-        "source_pose_id": "Kl2a_0039",
-        "frequency_percent": 0.68
-      },
-      {
-        "source_pose_id": "Kl2a_0005",
-        "frequency_percent": 0.62
-      },
-      {
-        "source_pose_id": "Kl2a_0046",
-        "frequency_percent": 0.47
-      },
-      {
-        "source_pose_id": "Kl2a_0003",
-        "frequency_percent": 0.39
-      },
-      {
-        "source_pose_id": "Kl2a_0052",
-        "frequency_percent": 0.35
-      },
-      {
-        "source_pose_id": "Kl2a_0017",
-        "frequency_percent": 0.33
-      },
-      {
-        "source_pose_id": "Kl2a_0020",
-        "frequency_percent": 0.29
-      },
-      {
-        "source_pose_id": "Kl2a_0049",
-        "frequency_percent": 0.28
-      },
-      {
-        "source_pose_id": "Kl2a_0001",
-        "frequency_percent": 0.26
-      },
-      {
-        "source_pose_id": "Kl2a_0042",
-        "frequency_percent": 0.26
-      },
-      {
-        "source_pose_id": "Kl2a_0013",
-        "frequency_percent": 0.25
-      },
-      {
-        "source_pose_id": "Kl2a_0014",
-        "frequency_percent": 0.25
-      },
-      {
-        "source_pose_id": "Kl2a_0002",
-        "frequency_percent": 0.24
-      },
-      {
-        "source_pose_id": "Kl2a_0007",
-        "frequency_percent": 0.24
-      },
-      {
-        "source_pose_id": "Kl2a_0048",
-        "frequency_percent": 0.24
-      },
-      {
-        "source_pose_id": "Kl2a_0015",
-        "frequency_percent": 0.21
-      },
-      {
-        "source_pose_id": "Kl2a_0027",
-        "frequency_percent": 0.19
-      },
-      {
-        "source_pose_id": "Kl2a_0053",
-        "frequency_percent": 0.19
-      },
-      {
-        "source_pose_id": "Kl2a_0004",
-        "frequency_percent": 0.17
-      },
-      {
-        "source_pose_id": "Kl2a_0018",
-        "frequency_percent": 0.17
-      },
-      {
-        "source_pose_id": "Kl2a_0021",
-        "frequency_percent": 0.16
-      },
-      {
-        "source_pose_id": "Kl2a_0047",
-        "frequency_percent": 0.16
-      },
-      {
-        "source_pose_id": "Kl2a_0010",
-        "frequency_percent": 0.15
-      },
-      {
-        "source_pose_id": "Kl2a_0032",
-        "frequency_percent": 0.15
-      },
-      {
-        "source_pose_id": "Kl2a_0036",
-        "frequency_percent": 0.13
-      },
-      {
-        "source_pose_id": "Kl2a_0023",
-        "frequency_percent": 0.12
-      },
-      {
-        "source_pose_id": "Kl2a_0024",
-        "frequency_percent": 0.12
-      },
-      {
-        "source_pose_id": "Kl2a_0006",
-        "frequency_percent": 0.11
-      },
-      {
-        "source_pose_id": "Kl2a_0026",
-        "frequency_percent": 0.11
-      },
-      {
-        "source_pose_id": "Kl2a_0031",
-        "frequency_percent": 0.11
-      },
-      {
-        "source_pose_id": "Kl2a_0008",
-        "frequency_percent": 0.1
-      },
-      {
-        "source_pose_id": "Kl2a_0034",
-        "frequency_percent": 0.1
-      },
-      {
-        "source_pose_id": "Kl2a_0041",
-        "frequency_percent": 0.1
-      },
-      {
-        "source_pose_id": "Kl2a_0051",
-        "frequency_percent": 0.08
-      },
-      {
-        "source_pose_id": "Kl2a_0011",
-        "frequency_percent": 0.05
-      },
-      {
-        "source_pose_id": "Kl2a_0030",
-        "frequency_percent": 0.05
-      },
-      {
-        "source_pose_id": "Kl2a_0037",
-        "frequency_percent": 0.03
-      }
-    ],
+    "removed_poses": [],
     "evaluation_phase": "transport",
     "source_provenance": {
       "pose_repository": "https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses",
-      "pose_revision": "b045887db591ff969b182d4a4ab1e9e14f11ab30",
-      "catalogue_path": "Kl2a/catalogue/grouped_10000/moving/catalogue.json",
-      "catalogue_sha256": "b7d7b2ada3d86565bca2c91c6d1a1965d3f461511b97710f42824535ab3cc277",
+      "pose_revision": "99e73c9fd31684beeb1143de1dc4cc8e0bd3f606",
+      "catalogue_path": "Kl2a/catalogue/impulse_10000/moving/catalogue.json",
+      "catalogue_sha256": "95456a970bf92ee07efc88f9e1996b5796744e41ae5932fc295ab2f1cb521bbd",
       "condition": "moving",
-      "classification_method": "scoped-rounded-support-families-v3",
+      "classification_method": "geometry-rounded-support-families-v2",
       "representative_policy": "unchanged published catalogue quaternion",
-      "catalogue_revision": "0cc7a4a95c9fd472c379700ffded127e32022233",
-      "simulator_revision": "e890ae90998c17bac7e3a67b6dfaf2deea8047b9",
-      "raw_simulator_revision": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-      "builder_sha256": "855796addf0107445fe6fa3897f30b61c0b718537412d2fae5ff0f9763a5756e",
-      "run_dir": "Kl2a/simulations/20261110_10000/100mm_s",
-      "archive_path": "Kl2a/simulations/20261110_10000/100mm_s/simulation_results.tar.xz",
-      "archive_sha256": "50f982136bb2b530c9aeffde78edf6cba737a3c6300c4741d6561acc0d2a529a",
-      "raw_trials_sha256": "9755ff007d1f0963290bd5d12785ad9e349443c93d770946d208206e84ebde97",
+      "reference_revision": "37258791c28013ef76321456770de902edf7ae43",
+      "reference_poses_path": "ImpulseTest/Kl2a/reference_poses.json",
+      "reference_poses_sha256": "7e24e9d0d67ec5096c0286cd24eb213da5a3f814c4b54dc905f07f095a40987a",
+      "simulator_revision": "01de1c6b63fc62aba4897d75af6a07da26d5af8e",
+      "catalogue_anchors_path": "Kl2a/catalogue/impulse_100/moving/source_poses.json",
+      "catalogue_anchors_sha256": "6e526249d240d035276deaeec1bd2fb8bdbda950288130448019c043882a6d5c",
+      "result_path": "Kl2a/simulations/20261209_impulse_10000/100mm_s",
       "mesh_path": "Kl2a/Kl2a.stl",
       "mesh_sha256": "f874e82aea3486c1887ad267db840f2cd2899527241407e5f142bc8bcf70a5fe",
-      "manifest_sha256": "a911092b19367daa18bb2f14a0d29ec9bd809353ab72e522e6d1003ec3e8d6de",
-      "config_sha256": "a7d3c308ce99b7508baa890aa642a346a228078a08e0a99143f44c1712dd475c",
-      "archive_checksums_sha256": "f96f2bbe0e6a474614859c330e630e41f95351d6a7776d7869e6206a48bddf13"
+      "archive_sha256": "2e613362f369c1217103bafd4651812615f9111a594215955261d46735ffd9b1",
+      "raw_trials_sha256": "26b15f0706bec056133222c6ce167d94759fbead0b8206d3b7323f760f867569",
+      "config_sha256": "5886bb1a076a9b99cf6384b8691e5dfde52b30c8fbac3817c01a793177cf2c29",
+      "manifest_sha256": "c22cc0a76fc4f0c1341ee5b73e4574b24d53009627a1f3e652939c2e95d8bfb8",
+      "source_poses_sha256": "85ac8caf95e3601c82f45730d638b3c8a2965e5ddc5a4bb2c70eb8c20ff2fdce",
+      "group_adapter": "published_groups_with_original_observations-v1"
     }
   },
   "analytical_stability_evaluated": false,
@@ -247,5 +100,666 @@
       "visualization.py": "1e4ea35ea5a85035ede2cd5e401df7ab7aa1b12161d2fde1bbeafa03feb8eaeb"
     }
   },
-  "warnings": []
+  "warnings": [],
+  "connectivity": {
+    "groups": {
+      "cartesian": {
+        "strongly_connected_components": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        "unreachable_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "reachable_pair_count": 14,
+        "total_pair_count": 20,
+        "strongly_connected": false
+      },
+      "all_candidates": {
+        "strongly_connected_components": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "unreachable_pairs": [],
+        "reachable_pair_count": 20,
+        "total_pair_count": 20,
+        "strongly_connected": true
+      },
+      "transfer_count": 88,
+      "planning_assumption": "Group projection only; exact source applicability is mandatory. See pose_to_group.",
+      "endpoint_tolerance_deg": 1.0
+    },
+    "poses": {
+      "same_group_no_motion_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          12,
+          11
+        ]
+      ],
+      "motion_reachable_pair_count": 96,
+      "unreachable_pairs": [
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          4,
+          14
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          9,
+          14
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          12,
+          0
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          0
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          14,
+          3
+        ],
+        [
+          14,
+          13
+        ]
+      ]
+    },
+    "pose_to_group": {
+      "total_pair_count": 60,
+      "direct_pair_count": 30,
+      "reachable_pair_count": 32,
+      "unreachable_pairs": [
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          12,
+          0
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          13,
+          4
+        ],
+        [
+          14,
+          0
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          14,
+          3
+        ]
+      ],
+      "same_group_target_satisfied": true,
+      "intermediate_policy": "Continue only when the accepted arrival group contains one qualifying pose; otherwise observe the exact pose again."
+    }
+  },
+  "composite_transfer_count": 0,
+  "member_transfer_count": 0,
+  "consumer_export": {
+    "version": 3,
+    "route_policy": "exported_only",
+    "calibration_choice_count": 90,
+    "execution_route_count": 92,
+    "planning_semantics": "pose_to_group"
+  },
+  "status": "complete",
+  "group_count": 5,
+  "pose_group_transfer_count": 88,
+  "pose_group_route_count": 32
 }

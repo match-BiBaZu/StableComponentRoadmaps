@@ -1,0 +1,78 @@
+{
+  "source_provenance": {
+    "pose_repository": "https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses",
+    "pose_revision": "99e73c9fd31684beeb1143de1dc4cc8e0bd3f606",
+    "catalogue_path": "Dk1i/catalogue/impulse_10000/moving/catalogue.json",
+    "catalogue_sha256": "52e51e3538c6f8b3257a7ecdc6183aa1efc074a65684ba4383194f74627e4a82",
+    "condition": "moving",
+    "classification_method": "observed-seated-geodesic-basins-v1",
+    "representative_policy": "unchanged published catalogue quaternion",
+    "reference_revision": "37258791c28013ef76321456770de902edf7ae43",
+    "reference_poses_path": "ImpulseTest/Dk1i/reference_poses.json",
+    "reference_poses_sha256": "08fe3a958a393adf976c1211f656885d73e4addb6e0ec6fb2330dbfda602d398",
+    "simulator_revision": "01de1c6b63fc62aba4897d75af6a07da26d5af8e",
+    "catalogue_anchors_path": "Dk1i/catalogue/impulse_100/moving/source_poses.json",
+    "catalogue_anchors_sha256": "747fe4952edb0755edbb969ebc2735ba9b70b3537bf713f869f90c5be82eff50",
+    "result_path": "Dk1i/simulations/20261209_impulse_10000/100mm_s",
+    "mesh_path": "Dk1i/Dk1i.stl",
+    "mesh_sha256": "3da2610e5110cf3be1897606d191a245f3ffab9e33fad9130fea6cab1fc17c48",
+    "archive_sha256": "9a9f7b13700ff597f8582a5d3ff805fe22f3059b7f5845d10ae7266f8c553e18",
+    "raw_trials_sha256": "cdf0c2048179b4db3ff7bdce4ddb525816b1af1fd3f83f185f1f782c9bbc857c",
+    "config_sha256": "7d2d06486c521b1a41a9b5743b1bed425118f0464829fb797791392151da0ecd",
+    "manifest_sha256": "be6be47bee11f34f2cc1353bc9f7d53bfb749d0ac7e8bb5a297282733a392bf3",
+    "source_poses_sha256": "f742b2e02874f7fdd6f8ac4deaff8a6a99262d4a186fc1f92f0c551f08e8078f",
+    "group_adapter": "published_groups_with_original_observations-v1"
+  },
+  "groups": [
+    {
+      "id": "G0",
+      "members": [
+        "Dk1i_0002",
+        "Dk1i_0006"
+      ],
+      "count": 3307,
+      "frequency_percent": 33.07
+    },
+    {
+      "id": "G1",
+      "members": [
+        "Dk1i_0003",
+        "Dk1i_0005"
+      ],
+      "count": 3253,
+      "frequency_percent": 32.53
+    },
+    {
+      "id": "G2",
+      "members": [
+        "Dk1i_0007"
+      ],
+      "count": 1178,
+      "frequency_percent": 11.78
+    },
+    {
+      "id": "G3",
+      "members": [
+        "Dk1i_0004"
+      ],
+      "count": 1089,
+      "frequency_percent": 10.89
+    },
+    {
+      "id": "G4",
+      "members": [
+        "Dk1i_0001"
+      ],
+      "count": 598,
+      "frequency_percent": 5.98
+    },
+    {
+      "id": "G5",
+      "members": [
+        "Dk1i_0008"
+      ],
+      "count": 554,
+      "frequency_percent": 5.54
+    }
+  ]
+}

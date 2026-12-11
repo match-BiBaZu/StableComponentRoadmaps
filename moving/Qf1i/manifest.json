@@ -2,7 +2,7 @@
   "format": "bibazu_observed_roadmap_generation",
   "schema_version": 1,
   "workpiece": "Qf1i",
-  "generated_utc": "2026-11-19T09:24:13.428947+00:00",
+  "generated_utc": "2026-12-10T23:46:06.841456+00:00",
   "pose_count": 4,
   "transition_count": 16,
   "minimum_frequency_percent": 1.0,
@@ -19,7 +19,11 @@
       "roadmap_png",
       "poses_svg",
       "poses_png"
-    ]
+    ],
+    "include_composites": false,
+    "include_members": true,
+    "estimate_capture_intervals": false,
+    "planning_semantics": "pose_to_group"
   },
   "input": {
     "minimum_frequency_percent": 1.0,
@@ -27,46 +31,39 @@
     "frequency_denominator": "all completed drop trials, including unsettled outcomes",
     "numbering_tie_break": "original source ID",
     "source_file": "poses.json",
-    "source_sha256": "1d0a33c19486355184320b862effe803d48f2f8bde648429cb45ccc0650524b6",
-    "generated_utc": "2026-11-19T09:24:13.428947+00:00",
+    "source_sha256": "807126b26748ee9549fc4b62e4d596324c01183a43f38b5a480028d80217f0b1",
+    "generated_utc": "2026-12-10T23:46:06.841456+00:00",
     "pose_id_mapping": {
       "Qf1i_0002": 0,
-      "Qf1i_0005": 1,
-      "Qf1i_0006": 2,
+      "Qf1i_0003": 1,
+      "Qf1i_0004": 2,
       "Qf1i_0001": 3
     },
-    "removed_poses": [
-      {
-        "source_pose_id": "Qf1i_0003",
-        "frequency_percent": 0.12
-      },
-      {
-        "source_pose_id": "Qf1i_0004",
-        "frequency_percent": 0.07
-      }
-    ],
+    "removed_poses": [],
     "evaluation_phase": "transport",
     "source_provenance": {
       "pose_repository": "https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses",
-      "pose_revision": "b045887db591ff969b182d4a4ab1e9e14f11ab30",
-      "catalogue_path": "Qf1i/catalogue/grouped_10000/moving/catalogue.json",
-      "catalogue_sha256": "38984b5ef4587f375333b7ab1a28b55d2863a02af51bf8ec2d74176fa90a28bd",
+      "pose_revision": "99e73c9fd31684beeb1143de1dc4cc8e0bd3f606",
+      "catalogue_path": "Qf1i/catalogue/impulse_10000/moving/catalogue.json",
+      "catalogue_sha256": "2d721bd025990b125dc1f0cf781ece42619a8b08ba0b8f57c47628f67582502c",
       "condition": "moving",
       "classification_method": "observed-seated-geodesic-basins-v1",
       "representative_policy": "unchanged published catalogue quaternion",
-      "catalogue_revision": "0cc7a4a95c9fd472c379700ffded127e32022233",
-      "simulator_revision": "e890ae90998c17bac7e3a67b6dfaf2deea8047b9",
-      "raw_simulator_revision": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-      "builder_sha256": "855796addf0107445fe6fa3897f30b61c0b718537412d2fae5ff0f9763a5756e",
-      "run_dir": "Qf1i/simulations/20261107_10000/100mm_s",
-      "archive_path": "Qf1i/simulations/20261107_10000/100mm_s/simulation_results.tar.xz",
-      "archive_sha256": "1bbb3a9b758c6075f75c75f416908f9d8e31233f7b83616d38ec3e6035285129",
-      "raw_trials_sha256": "72f916302a55cd75f9364e75be7fab08049bd7d0d0f751437230880bba2b8469",
+      "reference_revision": "37258791c28013ef76321456770de902edf7ae43",
+      "reference_poses_path": "ImpulseTest/Qf1i/reference_poses.json",
+      "reference_poses_sha256": "5663d07cac69ac03dbaa91bf0a658b3779f046f9660ed6dd5e63e6d605ea7c36",
+      "simulator_revision": "01de1c6b63fc62aba4897d75af6a07da26d5af8e",
+      "catalogue_anchors_path": "Qf1i/catalogue/impulse_100/moving/source_poses.json",
+      "catalogue_anchors_sha256": "d59692794a2c37234aeb3831ad4929dfaf9d52ac73eff664fd59ec1143a54b29",
+      "result_path": "Qf1i/simulations/20261209_impulse_10000/100mm_s",
       "mesh_path": "Qf1i/Qf1i.stl",
       "mesh_sha256": "6c91ddc3f0da826cbbce9e657ee3fcc39f394adf7eaabd5bcde3419747008266",
-      "manifest_sha256": "9a65f8bdec60b53572dbcd0f1b5139560f280c93bbd9fdd3b0a08110b37b00d8",
-      "config_sha256": "abb1a0ab7b1acc324a1f6830d2d91c8d50b6122dd4001c037f1120f841f72ff5",
-      "archive_checksums_sha256": "ea06e7c80cf35e5f8ef76d662f83b968231d4b6259e72558473d8c86014e1cec"
+      "archive_sha256": "089ae33dd2e8d1e742fb56d891c389834aac07c23f1b1b065ee47f5697a17432",
+      "raw_trials_sha256": "254fdeea01adf8f25584a7b51be67a782d9afa305f3fe2ca6071ac58e694d861",
+      "config_sha256": "d8675ae463ab1aae0c22112e728a1e04ae1f9e05f3dacad4cfc8d1379bf27d6e",
+      "manifest_sha256": "8cc66b830dd963eb9eba67d726021b3424f785157811de3795506231120cd7e2",
+      "source_poses_sha256": "8d7c21897be8a614c6041bc9a0ab3dbcb9fb406891f414d64a158d750a6b93b5",
+      "group_adapter": "published_groups_with_original_observations-v1"
     }
   },
   "analytical_stability_evaluated": false,
@@ -92,5 +89,66 @@
       "visualization.py": "1e4ea35ea5a85035ede2cd5e401df7ab7aa1b12161d2fde1bbeafa03feb8eaeb"
     }
   },
-  "warnings": []
+  "warnings": [],
+  "connectivity": {
+    "groups": {
+      "cartesian": {
+        "strongly_connected_components": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "unreachable_pairs": [],
+        "reachable_pair_count": 12,
+        "total_pair_count": 12,
+        "strongly_connected": true
+      },
+      "all_candidates": {
+        "strongly_connected_components": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "unreachable_pairs": [],
+        "reachable_pair_count": 12,
+        "total_pair_count": 12,
+        "strongly_connected": true
+      },
+      "transfer_count": 40,
+      "planning_assumption": "Group projection only; exact source applicability is mandatory. See pose_to_group.",
+      "endpoint_tolerance_deg": 1.0
+    },
+    "poses": {
+      "same_group_no_motion_pairs": [],
+      "motion_reachable_pair_count": 12,
+      "unreachable_pairs": []
+    },
+    "pose_to_group": {
+      "total_pair_count": 12,
+      "direct_pair_count": 12,
+      "reachable_pair_count": 12,
+      "unreachable_pairs": [],
+      "same_group_target_satisfied": true,
+      "intermediate_policy": "Continue only when the accepted arrival group contains one qualifying pose; otherwise observe the exact pose again."
+    }
+  },
+  "composite_transfer_count": 0,
+  "member_transfer_count": 0,
+  "consumer_export": {
+    "version": 3,
+    "route_policy": "exported_only",
+    "calibration_choice_count": 40,
+    "execution_route_count": 40,
+    "planning_semantics": "pose_to_group"
+  },
+  "status": "complete",
+  "group_count": 4,
+  "pose_group_transfer_count": 40,
+  "pose_group_route_count": 12
 }

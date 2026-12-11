@@ -1,0 +1,113 @@
+{
+  "source_provenance": {
+    "pose_repository": "https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses",
+    "pose_revision": "99e73c9fd31684beeb1143de1dc4cc8e0bd3f606",
+    "catalogue_path": "MetalBracket/poses.json",
+    "catalogue_sha256": "1a10dafc8371efefde498e00408ecec270697b85e9f9815fd2d27cec44d448c1",
+    "condition": "moving",
+    "classification_method": "observed-seated-geodesic-basins-v1",
+    "representative_policy": "unchanged published catalogue quaternion",
+    "simulator_commit": "b71a97298109d958b9468448b55b59bba899a907",
+    "settings_reference": "f748937da3b7c486696a9ef98198bc107e48c62c",
+    "settings_path": "IndustrialComponents/MetalBracket/native_config.json",
+    "group_adapter": "published_groups_with_original_observations-v1"
+  },
+  "groups": [
+    {
+      "id": 0,
+      "members": [
+        "MetalBracket_0005"
+      ],
+      "count": 1898,
+      "frequency_percent": 18.98
+    },
+    {
+      "id": 1,
+      "members": [
+        "MetalBracket_0007"
+      ],
+      "count": 1678,
+      "frequency_percent": 16.78
+    },
+    {
+      "id": 2,
+      "members": [
+        "MetalBracket_0009"
+      ],
+      "count": 1341,
+      "frequency_percent": 13.41
+    },
+    {
+      "id": 3,
+      "members": [
+        "MetalBracket_0003"
+      ],
+      "count": 1213,
+      "frequency_percent": 12.13
+    },
+    {
+      "id": 4,
+      "members": [
+        "MetalBracket_0002"
+      ],
+      "count": 1115,
+      "frequency_percent": 11.15
+    },
+    {
+      "id": 5,
+      "members": [
+        "MetalBracket_0008"
+      ],
+      "count": 1098,
+      "frequency_percent": 10.98
+    },
+    {
+      "id": 6,
+      "members": [
+        "MetalBracket_0006"
+      ],
+      "count": 818,
+      "frequency_percent": 8.18
+    },
+    {
+      "id": 7,
+      "members": [
+        "MetalBracket_0001"
+      ],
+      "count": 744,
+      "frequency_percent": 7.44
+    },
+    {
+      "id": 8,
+      "members": [
+        "MetalBracket_0004"
+      ],
+      "count": 25,
+      "frequency_percent": 0.25
+    },
+    {
+      "id": 9,
+      "members": [
+        "MetalBracket_0011"
+      ],
+      "count": 24,
+      "frequency_percent": 0.24
+    },
+    {
+      "id": 10,
+      "members": [
+        "MetalBracket_0010"
+      ],
+      "count": 21,
+      "frequency_percent": 0.21
+    },
+    {
+      "id": 11,
+      "members": [
+        "MetalBracket_0012"
+      ],
+      "count": 14,
+      "frequency_percent": 0.14
+    }
+  ]
+}

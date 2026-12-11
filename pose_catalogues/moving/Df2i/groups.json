@@ -1,0 +1,92 @@
+{
+  "source_provenance": {
+    "pose_repository": "https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses",
+    "pose_revision": "99e73c9fd31684beeb1143de1dc4cc8e0bd3f606",
+    "catalogue_path": "Df2i/catalogue/impulse_10000/moving/catalogue.json",
+    "catalogue_sha256": "9d3c4923c78eeedc44db98a93cb3ca4b8a3acd8b66d721684557035e6d9378ff",
+    "condition": "moving",
+    "classification_method": "observed-seated-geodesic-basins-v1",
+    "representative_policy": "unchanged published catalogue quaternion",
+    "reference_revision": "37258791c28013ef76321456770de902edf7ae43",
+    "reference_poses_path": "ImpulseTest/Df2i/reference_poses.json",
+    "reference_poses_sha256": "7734ce9676681f805dedbf425772b5f5850d87e80fb61ad3e0ed0840cdcbcf01",
+    "simulator_revision": "01de1c6b63fc62aba4897d75af6a07da26d5af8e",
+    "catalogue_anchors_path": "Df2i/catalogue/impulse_100/moving/source_poses.json",
+    "catalogue_anchors_sha256": "0b627e90152ea25124b1d8556f599b8df9a85f21bd8bd01a65f244b7d1c84923",
+    "result_path": "Df2i/simulations/20261209_impulse_10000/100mm_s",
+    "mesh_path": "Df2i/Df2i.stl",
+    "mesh_sha256": "3aa35f1bb2b117bf8205d9c424b9058933d67212a3bbd8bd73249bc82122142d",
+    "archive_sha256": "e9ba214b0bf3d0e464168325619b6d4e6ef9c7a90189744c3e542e62a21f462d",
+    "raw_trials_sha256": "066b6b84529b20afaf7e4234d47e391e5da8e7e0ea711923585eb6399cd5c506",
+    "config_sha256": "0ced174928738b46a191491e6ba213221e9bdb97842ff050c8597a860129810e",
+    "manifest_sha256": "e63a5ccad215716c0a0054a6efa7fa2efbd6b2eec501f64e39668d217f2d2634",
+    "source_poses_sha256": "fada13cf410f43d0cd2733ea17139f1fb6effe07efc02627f534bbaf29dac7e9",
+    "group_adapter": "published_groups_with_original_observations-v1"
+  },
+  "groups": [
+    {
+      "id": "G0",
+      "members": [
+        "Df2i_0004"
+      ],
+      "count": 1906,
+      "frequency_percent": 19.06
+    },
+    {
+      "id": "G1",
+      "members": [
+        "Df2i_0003"
+      ],
+      "count": 1898,
+      "frequency_percent": 18.98
+    },
+    {
+      "id": "G2",
+      "members": [
+        "Df2i_0002"
+      ],
+      "count": 1786,
+      "frequency_percent": 17.86
+    },
+    {
+      "id": "G3",
+      "members": [
+        "Df2i_0001"
+      ],
+      "count": 1705,
+      "frequency_percent": 17.05
+    },
+    {
+      "id": "G4",
+      "members": [
+        "Df2i_0006"
+      ],
+      "count": 1414,
+      "frequency_percent": 14.14
+    },
+    {
+      "id": "G5",
+      "members": [
+        "Df2i_0005"
+      ],
+      "count": 1275,
+      "frequency_percent": 12.75
+    },
+    {
+      "id": "G6",
+      "members": [
+        "Df2i_0007"
+      ],
+      "count": 2,
+      "frequency_percent": 0.02
+    },
+    {
+      "id": "G7",
+      "members": [
+        "Df2i_0008"
+      ],
+      "count": 1,
+      "frequency_percent": 0.01
+    }
+  ]
+}

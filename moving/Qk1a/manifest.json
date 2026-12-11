@@ -2,9 +2,9 @@
   "format": "bibazu_observed_roadmap_generation",
   "schema_version": 1,
   "workpiece": "Qk1a",
-  "generated_utc": "2026-11-19T09:24:36.905425+00:00",
-  "pose_count": 15,
-  "transition_count": 59,
+  "generated_utc": "2026-12-10T23:46:28.480029+00:00",
+  "pose_count": 9,
+  "transition_count": 11,
   "minimum_frequency_percent": 1.0,
   "renumber_by_frequency": true,
   "settings": {
@@ -19,7 +19,11 @@
       "roadmap_png",
       "poses_svg",
       "poses_png"
-    ]
+    ],
+    "include_composites": false,
+    "include_members": true,
+    "estimate_capture_intervals": false,
+    "planning_semantics": "pose_to_group"
   },
   "input": {
     "minimum_frequency_percent": 1.0,
@@ -27,73 +31,44 @@
     "frequency_denominator": "all completed drop trials, including unsettled outcomes",
     "numbering_tie_break": "original source ID",
     "source_file": "poses.json",
-    "source_sha256": "e6afb053e2275c2a4d52fb140aa4562bc1f984a117a5ad08c81177733e5f6849",
-    "generated_utc": "2026-11-19T09:24:36.905425+00:00",
+    "source_sha256": "d800a1f6c24862c7438b070165cde7a2f69514eb54976e67cf5dcd4dba75b484",
+    "generated_utc": "2026-12-10T23:46:28.480029+00:00",
     "pose_id_mapping": {
-      "Qk1a_0010": 0,
-      "Qk1a_0011": 1,
-      "Qk1a_0013": 2,
-      "Qk1a_0001": 3,
-      "Qk1a_0007": 4,
-      "Qk1a_0019": 5,
-      "Qk1a_0020": 6,
+      "Qk1a_0007": 0,
+      "Qk1a_0006": 1,
+      "Qk1a_0001": 2,
+      "Qk1a_0010": 3,
+      "Qk1a_0014": 4,
+      "Qk1a_0011": 5,
+      "Qk1a_0002": 6,
       "Qk1a_0008": 7,
-      "Qk1a_0004": 8,
-      "Qk1a_0016": 9,
-      "Qk1a_0002": 10,
-      "Qk1a_0005": 11,
-      "Qk1a_0018": 12,
-      "Qk1a_0021": 13,
-      "Qk1a_0015": 14
+      "Qk1a_0005": 8
     },
-    "removed_poses": [
-      {
-        "source_pose_id": "Qk1a_0009",
-        "frequency_percent": 0.96
-      },
-      {
-        "source_pose_id": "Qk1a_0017",
-        "frequency_percent": 0.84
-      },
-      {
-        "source_pose_id": "Qk1a_0006",
-        "frequency_percent": 0.14
-      },
-      {
-        "source_pose_id": "Qk1a_0012",
-        "frequency_percent": 0.06
-      },
-      {
-        "source_pose_id": "Qk1a_0014",
-        "frequency_percent": 0.04
-      },
-      {
-        "source_pose_id": "Qk1a_0003",
-        "frequency_percent": 0.01
-      }
-    ],
+    "removed_poses": [],
     "evaluation_phase": "transport",
     "source_provenance": {
       "pose_repository": "https://github.com/match-BiBaZu/BiBaZu_Stable_ComponentPoses",
-      "pose_revision": "b045887db591ff969b182d4a4ab1e9e14f11ab30",
-      "catalogue_path": "Qk1a/catalogue/grouped_10000/moving/catalogue.json",
-      "catalogue_sha256": "c94f6c37a0212c26f49c1e0cdae02645a334320e65ec8204073efba0da223bb2",
+      "pose_revision": "99e73c9fd31684beeb1143de1dc4cc8e0bd3f606",
+      "catalogue_path": "Qk1a/catalogue/impulse_10000/moving/catalogue.json",
+      "catalogue_sha256": "3749162bd7167b8f0f0c3e41aef724e0abd4daf44d2235453f4e84346967d1a4",
       "condition": "moving",
       "classification_method": "observed-seated-geodesic-basins-v1",
       "representative_policy": "unchanged published catalogue quaternion",
-      "catalogue_revision": "0cc7a4a95c9fd472c379700ffded127e32022233",
-      "simulator_revision": "e890ae90998c17bac7e3a67b6dfaf2deea8047b9",
-      "raw_simulator_revision": "72b1ba08aa9b317804cd60e1e2ae6e636910f3fd",
-      "builder_sha256": "855796addf0107445fe6fa3897f30b61c0b718537412d2fae5ff0f9763a5756e",
-      "run_dir": "Qk1a/simulations/20261107_10000/100mm_s",
-      "archive_path": "Qk1a/simulations/20261107_10000/100mm_s/simulation_results.tar.xz",
-      "archive_sha256": "4103eb65342a8b3b93319aba7a0de2541ffc159784f6a2c324d139202964dd64",
-      "raw_trials_sha256": "74cd0a290b5e85616636af74138fd6673fbc70a4fb4cf436576697a3ec75a688",
+      "reference_revision": "37258791c28013ef76321456770de902edf7ae43",
+      "reference_poses_path": "ImpulseTest/Qk1a/reference_poses.json",
+      "reference_poses_sha256": "d1fd5817f0d5e6c7f388c61af57c66dab65ccbd9e8ff4dafce3e7f73e0eb9cde",
+      "simulator_revision": "01de1c6b63fc62aba4897d75af6a07da26d5af8e",
+      "catalogue_anchors_path": "Qk1a/catalogue/impulse_100/moving/source_poses.json",
+      "catalogue_anchors_sha256": "c95ed611048c5c061a020983c20127227c06cdf29337a8ad365f1e4baeafeba6",
+      "result_path": "Qk1a/simulations/20261209_impulse_10000/100mm_s",
       "mesh_path": "Qk1a/Qk1a.stl",
       "mesh_sha256": "d9ecf28b323ede64356d933d0f7b91f69848c4f6ba34b742888bbbc1c90461f0",
-      "manifest_sha256": "2c8f64614d985d629c2665cb27b5e6087c1ed0869135676072bf99a2a0ed2887",
-      "config_sha256": "712ff7090513e6ca8fd161952b803f7c16ad8d35557f8e6584cbfedcef516e88",
-      "archive_checksums_sha256": "33de1d549307b6f7c65d35de64ebb60540f29a9ecbefd9707ecc363b393d0da4"
+      "archive_sha256": "4bbdd78273371db82a54f4dcc6d14881a0228b8c3a7e9fc09c0baa6e4a6f959c",
+      "raw_trials_sha256": "f9ae93582a2e50e97aad7dee748d277fbd2dc0d9921dd287d1c9dbf5252ae11f",
+      "config_sha256": "f30bf38055a6fd4ba65a0b73316c5c664c5ddd17e09b914ef3d7dc7f204dc93f",
+      "manifest_sha256": "2a90e13a9c1aff60557030528cdef8e8c07521211e9227a7b45e681bb10f0eb4",
+      "source_poses_sha256": "ff73baa7c5edfc185478580df550c9bf25451540ca404974a7575f8402692551",
+      "group_adapter": "published_groups_with_original_observations-v1"
     }
   },
   "analytical_stability_evaluated": false,
@@ -119,5 +94,181 @@
       "visualization.py": "1e4ea35ea5a85035ede2cd5e401df7ab7aa1b12161d2fde1bbeafa03feb8eaeb"
     }
   },
-  "warnings": []
+  "warnings": [],
+  "connectivity": {
+    "groups": {
+      "cartesian": {
+        "strongly_connected_components": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "unreachable_pairs": [],
+        "reachable_pair_count": 30,
+        "total_pair_count": 30,
+        "strongly_connected": true
+      },
+      "all_candidates": {
+        "strongly_connected_components": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "unreachable_pairs": [],
+        "reachable_pair_count": 30,
+        "total_pair_count": 30,
+        "strongly_connected": true
+      },
+      "transfer_count": 54,
+      "planning_assumption": "Group projection only; exact source applicability is mandatory. See pose_to_group.",
+      "endpoint_tolerance_deg": 1.0
+    },
+    "poses": {
+      "same_group_no_motion_pairs": [
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          8,
+          4
+        ]
+      ],
+      "motion_reachable_pair_count": 54,
+      "unreachable_pairs": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          7
+        ]
+      ]
+    },
+    "pose_to_group": {
+      "total_pair_count": 45,
+      "direct_pair_count": 31,
+      "reachable_pair_count": 36,
+      "unreachable_pairs": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          5
+        ]
+      ],
+      "same_group_target_satisfied": true,
+      "intermediate_policy": "Continue only when the accepted arrival group contains one qualifying pose; otherwise observe the exact pose again."
+    }
+  },
+  "composite_transfer_count": 0,
+  "member_transfer_count": 0,
+  "consumer_export": {
+    "version": 3,
+    "route_policy": "exported_only",
+    "calibration_choice_count": 60,
+    "execution_route_count": 66,
+    "planning_semantics": "pose_to_group"
+  },
+  "status": "complete",
+  "group_count": 6,
+  "pose_group_transfer_count": 54,
+  "pose_group_route_count": 36
 }
