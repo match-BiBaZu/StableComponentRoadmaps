@@ -4,13 +4,15 @@
 
 The 42 current studies cover 39 benchmark and 3 industrial workpieces, each with
 10,000 completed moving-belt drops (420,000 total). Frequencies keep all completed
-trials as the denominator, including unsettled outcomes. The 1% cutoff retains
-individual observations and their published group membership.
+trials as the denominator, including unsettled outcomes. The [pose list](poses.csv) includes every individual orientation at or above 5%.
+[RoundConnector](../pose_catalogues/moving/Connector/README.md) uses directed shaft
+orientations after 0.39 mm radial suppression. MetalBracket and WagoConnector
+retain their original orientations. All three use the original industrial STL files.
 
-There are **42 roadmaps, 466 individual pose nodes,
-358 accepted groups, 1,875 direct pose links,
-5,294 pose-to-group transfers and 4,359 pose-to-group routes**.
-All 42 studies retain a manifest, including 0 with no eligible poses.
+There are **40 roadmaps, 243 individual pose nodes,
+221 accepted groups, 816 direct pose links,
+2,366 pose-to-group transfers and 1,404 pose-to-group routes**.
+All 42 studies retain a manifest, including 2 with no eligible poses.
 
 Planning uses `pose_to_group`: an exact observed source pose accepts a qualifying
 member of a published destination group. Actions are not inherited from other
@@ -31,46 +33,46 @@ previous published results; earlier versions remain in Git history.
 <!-- GENERATED ROADMAP INDEX START -->
 | Component | Individual poses | Accepted groups | Direct pose links | Pose → group transfers |
 | --- | ---: | ---: | ---: | ---: |
-| [Connector](Connector/README.md) | 37 | 2 | 26 | 174 |
+| [Connector](Connector/README.md) | 2 | 2 | 4 | 12 |
 | [Df1a](Df1a/README.md) | 4 | 4 | 6 | 30 |
 | [Df2i](Df2i/README.md) | 6 | 6 | 22 | 61 |
 | [Df4a](Df4a/README.md) | 12 | 12 | 42 | 151 |
 | [Dk1i](Dk1i/README.md) | 8 | 6 | 28 | 92 |
-| [Dk2a](Dk2a/README.md) | 14 | 12 | 74 | 234 |
-| [Dk4i](Dk4i/README.md) | 24 | 18 | 132 | 387 |
-| [Dl1a](Dl1a/README.md) | 6 | 4 | 12 | 28 |
+| [Dk2a](Dk2a/README.md) | 8 | 7 | 38 | 95 |
+| [Dk4i](Dk4i/README.md) | 6 | 6 | 10 | 36 |
+| [Dl1a](Dl1a/README.md) | 4 | 2 | 4 | 12 |
 | [Dl2i](Dl2i/README.md) | 6 | 3 | 16 | 44 |
 | [Dl4a](Dl4a/README.md) | 8 | 6 | 20 | 61 |
-| [Kf1i](Kf1i/README.md) | 2 | 2 | 4 | 12 |
-| [Kf2a](Kf2a/README.md) | 22 | 5 | 76 | 97 |
-| [Kf4i](Kf4i/README.md) | 16 | 4 | 16 | 40 |
-| [Kk1a](Kk1a/README.md) | 4 | 4 | 6 | 20 |
-| [Kk2i](Kk2i/README.md) | 13 | 7 | 12 | 52 |
-| [Kk4a](Kk4a/README.md) | 2 | 2 | 0 | 0 |
-| [Kl1i](Kl1i/README.md) | 3 | 3 | 8 | 20 |
-| [Kl2a](Kl2a/README.md) | 15 | 5 | 24 | 88 |
+| [Kf1i](Kf1i/README.md) | 0 | 0 | 0 | 0 |
+| [Kf2a](Kf2a/README.md) | 2 | 2 | 0 | 0 |
+| [Kf4i](Kf4i/README.md) | 1 | 1 | 0 | 0 |
+| [Kk1a](Kk1a/README.md) | 2 | 2 | 4 | 8 |
+| [Kk2i](Kk2i/README.md) | 5 | 1 | 0 | 0 |
+| [Kk4a](Kk4a/README.md) | 0 | 0 | 0 | 0 |
+| [Kl1i](Kl1i/README.md) | 2 | 2 | 4 | 12 |
+| [Kl2a](Kl2a/README.md) | 4 | 2 | 4 | 16 |
 | [Kl4i](Kl4i/README.md) | 8 | 2 | 0 | 0 |
 | [MetalBracket](MetalBracket/README.md) | 8 | 8 | 40 | 104 |
 | [Qf1i](Qf1i/README.md) | 4 | 4 | 16 | 40 |
-| [Qf2a](Qf2a/README.md) | 10 | 10 | 62 | 136 |
-| [Qf4i](Qf4i/README.md) | 16 | 16 | 112 | 272 |
-| [Qk1a](Qk1a/README.md) | 9 | 6 | 11 | 54 |
-| [Qk2i](Qk2i/README.md) | 12 | 12 | 64 | 184 |
-| [Qk4a](Qk4a/README.md) | 24 | 24 | 160 | 448 |
-| [Ql1i](Ql1i/README.md) | 5 | 5 | 21 | 53 |
-| [Ql2a](Ql2a/README.md) | 5 | 5 | 18 | 46 |
+| [Qf2a](Qf2a/README.md) | 6 | 6 | 26 | 60 |
+| [Qf4i](Qf4i/README.md) | 14 | 14 | 86 | 208 |
+| [Qk1a](Qk1a/README.md) | 2 | 2 | 4 | 12 |
+| [Qk2i](Qk2i/README.md) | 8 | 8 | 30 | 84 |
+| [Qk4a](Qk4a/README.md) | 8 | 8 | 24 | 88 |
+| [Ql1i](Ql1i/README.md) | 2 | 2 | 4 | 12 |
+| [Ql2a](Ql2a/README.md) | 4 | 4 | 14 | 38 |
 | [Ql4i](Ql4i/README.md) | 8 | 8 | 40 | 104 |
-| [Rf1a](Rf1a/README.md) | 15 | 14 | 66 | 205 |
+| [Rf1a](Rf1a/README.md) | 6 | 6 | 12 | 34 |
 | [Rf2i](Rf2i/README.md) | 8 | 8 | 48 | 112 |
-| [Rf3a](Rf3a/README.md) | 8 | 8 | 44 | 108 |
-| [Rf4i](Rf4i/README.md) | 16 | 16 | 112 | 272 |
-| [Rk1a](Rk1a/README.md) | 24 | 24 | 123 | 408 |
-| [Rk2i](Rk2i/README.md) | 12 | 12 | 68 | 188 |
-| [Rk3a](Rk3a/README.md) | 11 | 10 | 56 | 144 |
-| [Rk4i](Rk4i/README.md) | 20 | 20 | 124 | 328 |
+| [Rf3a](Rf3a/README.md) | 6 | 6 | 22 | 56 |
+| [Rf4i](Rf4i/README.md) | 9 | 9 | 44 | 112 |
+| [Rk1a](Rk1a/README.md) | 8 | 8 | 16 | 80 |
+| [Rk2i](Rk2i/README.md) | 8 | 8 | 28 | 92 |
+| [Rk3a](Rk3a/README.md) | 8 | 8 | 38 | 102 |
+| [Rk4i](Rk4i/README.md) | 10 | 10 | 38 | 114 |
 | [Rl1a](Rl1a/README.md) | 4 | 4 | 8 | 32 |
-| [Rl2i](Rl2i/README.md) | 5 | 5 | 12 | 40 |
-| [Rl3a](Rl3a/README.md) | 8 | 8 | 30 | 85 |
+| [Rl2i](Rl2i/README.md) | 4 | 4 | 10 | 34 |
+| [Rl3a](Rl3a/README.md) | 4 | 4 | 10 | 34 |
 | [Rl4i](Rl4i/README.md) | 8 | 8 | 28 | 92 |
-| [WagoConnector](WagoConnector/README.md) | 16 | 16 | 88 | 248 |
+| [WagoConnector](WagoConnector/README.md) | 8 | 8 | 28 | 92 |
 <!-- GENERATED ROADMAP INDEX END -->

@@ -2,14 +2,14 @@
   "format": "bibazu_observed_roadmap_generation",
   "schema_version": 1,
   "workpiece": "WagoConnector",
-  "generated_utc": "2026-12-10T23:47:41.428270+00:00",
-  "pose_count": 16,
-  "transition_count": 88,
-  "minimum_frequency_percent": 1.0,
+  "generated_utc": "2026-12-13T09:27:31.733801+00:00",
+  "pose_count": 8,
+  "transition_count": 28,
+  "minimum_frequency_percent": 5.0,
   "renumber_by_frequency": true,
   "settings": {
     "output_root": ".",
-    "minimum_frequency_percent": 1.0,
+    "minimum_frequency_percent": 5.0,
     "renumber_by_frequency": true,
     "outputs": [
       "yaml",
@@ -26,13 +26,13 @@
     "planning_semantics": "pose_to_group"
   },
   "input": {
-    "minimum_frequency_percent": 1.0,
+    "minimum_frequency_percent": 5.0,
     "renumber_by_frequency": true,
     "frequency_denominator": "all completed drop trials, including unsettled outcomes",
     "numbering_tie_break": "original source ID",
     "source_file": "poses.json",
     "source_sha256": "27534f2bf1bd520d657571c02a24ff2550cd78e885fdd23b17cbac3ce323ef55",
-    "generated_utc": "2026-12-10T23:47:41.428270+00:00",
+    "generated_utc": "2026-12-13T09:27:31.733801+00:00",
     "pose_id_mapping": {
       "WagoConnector_0002": 0,
       "WagoConnector_0009": 1,
@@ -41,15 +41,7 @@
       "WagoConnector_0016": 4,
       "WagoConnector_0008": 5,
       "WagoConnector_0007": 6,
-      "WagoConnector_0010": 7,
-      "WagoConnector_0006": 8,
-      "WagoConnector_0014": 9,
-      "WagoConnector_0015": 10,
-      "WagoConnector_0013": 11,
-      "WagoConnector_0005": 12,
-      "WagoConnector_0004": 13,
-      "WagoConnector_0011": 14,
-      "WagoConnector_0003": 15
+      "WagoConnector_0010": 7
     },
     "removed_poses": [],
     "evaluation_phase": "transport",
@@ -103,20 +95,12 @@
             4,
             5,
             6,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            13,
-            14,
-            15
+            7
           ]
         ],
         "unreachable_pairs": [],
-        "reachable_pair_count": 240,
-        "total_pair_count": 240,
+        "reachable_pair_count": 56,
+        "total_pair_count": 56,
         "strongly_connected": true
       },
       "all_candidates": {
@@ -129,35 +113,27 @@
             4,
             5,
             6,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            13,
-            14,
-            15
+            7
           ]
         ],
         "unreachable_pairs": [],
-        "reachable_pair_count": 240,
-        "total_pair_count": 240,
+        "reachable_pair_count": 56,
+        "total_pair_count": 56,
         "strongly_connected": true
       },
-      "transfer_count": 248,
+      "transfer_count": 92,
       "planning_assumption": "Group projection only; exact source applicability is mandatory. See pose_to_group.",
       "endpoint_tolerance_deg": 1.0
     },
     "poses": {
       "same_group_no_motion_pairs": [],
-      "motion_reachable_pair_count": 240,
+      "motion_reachable_pair_count": 56,
       "unreachable_pairs": []
     },
     "pose_to_group": {
-      "total_pair_count": 240,
-      "direct_pair_count": 112,
-      "reachable_pair_count": 240,
+      "total_pair_count": 56,
+      "direct_pair_count": 40,
+      "reachable_pair_count": 56,
       "unreachable_pairs": [],
       "same_group_target_satisfied": true,
       "intermediate_policy": "Continue only when the accepted arrival group contains one qualifying pose; otherwise observe the exact pose again."
@@ -168,12 +144,12 @@
   "consumer_export": {
     "version": 3,
     "route_policy": "exported_only",
-    "calibration_choice_count": 376,
-    "execution_route_count": 504,
+    "calibration_choice_count": 108,
+    "execution_route_count": 124,
     "planning_semantics": "pose_to_group"
   },
   "status": "complete",
-  "group_count": 16,
-  "pose_group_transfer_count": 248,
-  "pose_group_route_count": 240
+  "group_count": 8,
+  "pose_group_transfer_count": 92,
+  "pose_group_route_count": 56
 }

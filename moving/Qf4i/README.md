@@ -4,7 +4,7 @@ Observed simulation poses; geometry supplies untested direct connection candidat
 
 Observation phase: **transport**.
 
-Minimum frequency: **1%**. Percentages retain the source denominator.
+Minimum frequency: **5%**. Percentages retain the source denominator.
 
 | Roadmap pose | Source pose | Frequency | Count |
 | ---: | --- | ---: | ---: |
@@ -22,13 +22,11 @@ Minimum frequency: **1%**. Percentages retain the source denominator.
 | 11 | Qf4i_0011 | 5.78% | 578 |
 | 12 | Qf4i_0009 | 5.77% | 577 |
 | 13 | Qf4i_0007 | 5.46% | 546 |
-| 14 | Qf4i_0002 | 4.91% | 491 |
-| 15 | Qf4i_0001 | 4.8% | 480 |
 
 The legacy `robust` tag is used for stable-target compatibility. It does not assert analytical robustness; rocking and reliability scores are unknown.
 
 Original inputs are in `source/`; generation settings and exclusions are in `manifest.json`.
 
-Exact source pose → accepted destination group: 112 direct connections; 240/240 reachable pairs. Actions are not inherited from other source-group members. Uncertain intermediate groups require another exact observation. No composite bridges. Assigned pressure profiles and explicit source-group calibration are required.
+Exact source pose → accepted destination group: 86 direct connections; 182/182 reachable pairs. Actions are not inherited from other source-group members. Uncertain intermediate groups require another exact observation. No composite bridges. Assigned pressure profiles and explicit source-group calibration are required.
 
 Files: [Qf4i_roadmap.graphml](Qf4i_roadmap.graphml), [Qf4i_roadmap.json](Qf4i_roadmap.json), [Qf4i_roadmap.png](Qf4i_roadmap.png), [Qf4i_roadmap.svg](Qf4i_roadmap.svg), [Qf4i_roadmap.yaml](Qf4i_roadmap.yaml)

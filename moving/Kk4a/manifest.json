@@ -2,14 +2,14 @@
   "format": "bibazu_observed_roadmap_generation",
   "schema_version": 1,
   "workpiece": "Kk4a",
-  "generated_utc": "2026-12-10T23:46:19.984781+00:00",
-  "pose_count": 2,
+  "generated_utc": "2026-12-13T09:27:00.814007+00:00",
+  "pose_count": 0,
   "transition_count": 0,
-  "minimum_frequency_percent": 1.0,
+  "minimum_frequency_percent": 5.0,
   "renumber_by_frequency": true,
   "settings": {
     "output_root": ".",
-    "minimum_frequency_percent": 1.0,
+    "minimum_frequency_percent": 5.0,
     "renumber_by_frequency": true,
     "outputs": [
       "yaml",
@@ -26,17 +26,14 @@
     "planning_semantics": "pose_to_group"
   },
   "input": {
-    "minimum_frequency_percent": 1.0,
+    "minimum_frequency_percent": 5.0,
     "renumber_by_frequency": true,
     "frequency_denominator": "all completed drop trials, including unsettled outcomes",
     "numbering_tie_break": "original source ID",
     "source_file": "poses.json",
     "source_sha256": "4de677d3e9bf7f05031fe0e64f47a797523d9171d11cfcb8501ae6e024b8203e",
-    "generated_utc": "2026-12-10T23:46:19.984781+00:00",
-    "pose_id_mapping": {
-      "Kk4a_0158": 0,
-      "Kk4a_0070": 1
-    },
+    "generated_utc": "2026-12-13T09:27:00.814007+00:00",
+    "pose_id_mapping": {},
     "removed_poses": [],
     "evaluation_phase": "transport",
     "source_provenance": {
@@ -89,87 +86,1138 @@
   },
   "warnings": [],
   "connectivity": {
-    "groups": {
-      "cartesian": {
+    "members": {
+      "group_overview": {
         "strongly_connected_components": [
           [
-            0
-          ],
-          [
-            1
-          ]
-        ],
-        "unreachable_pairs": [
-          [
             0,
-            1
-          ],
-          [
             1,
-            0
+            2,
+            3
           ]
         ],
+        "unreachable_pairs": [],
+        "reachable_pair_count": 12,
+        "total_pair_count": 12,
+        "strongly_connected": true
+      },
+      "known_member_inter_group_action_count": 528,
+      "source_member_coverage": {
+        "Kk4a_0001": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0002": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0003": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0004": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0005": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0006": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0007": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0008": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0009": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0010": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0011": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0012": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0013": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0014": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0015": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0016": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0017": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0018": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0019": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0020": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0021": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0022": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0023": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0024": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0025": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0026": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0027": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0028": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0029": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0030": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0031": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0032": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0033": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0034": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0035": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0036": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0037": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0038": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0039": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0040": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0041": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0042": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0043": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0044": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0045": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0046": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0047": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0048": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0049": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0050": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0051": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0052": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0053": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0054": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0055": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0056": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0057": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0058": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0059": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0060": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0061": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0062": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0063": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0064": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0065": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0066": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0067": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0068": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0069": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0070": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0071": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0072": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0073": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0074": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0075": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0076": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0077": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0078": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0079": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0080": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0081": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0082": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0083": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0084": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0085": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0086": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0087": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0088": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0089": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0090": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0091": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0092": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0093": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0094": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0095": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0096": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0097": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0098": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0099": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0100": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0101": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0102": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0103": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0104": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0105": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0106": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0107": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0108": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0109": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0110": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0111": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0112": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0113": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0114": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0115": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0116": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0117": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0118": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0119": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0120": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0121": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0122": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0123": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0124": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0125": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0126": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0127": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0128": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0129": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0130": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0131": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0132": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0133": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0134": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0135": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0136": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0137": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0138": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0139": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0140": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0141": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0142": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0143": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0144": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0145": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0146": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0147": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0148": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0149": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0150": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0151": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0152": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0153": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0154": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0155": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0156": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0157": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0158": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0159": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0160": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0161": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0162": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0163": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0164": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0165": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0166": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0167": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0168": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0169": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0170": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0171": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0172": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0173": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0174": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0175": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0176": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0177": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0178": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0179": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Kk4a_0180": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "every_source_member_reaches_every_group": true,
+      "note": "Group overview is existential. Executable route candidates preserve possible member states; profiles require explicit source coverage."
+    },
+    "groups": {
+      "cartesian": {
+        "strongly_connected_components": [],
+        "unreachable_pairs": [],
         "reachable_pair_count": 0,
-        "total_pair_count": 2,
+        "total_pair_count": 0,
         "strongly_connected": false
       },
       "all_candidates": {
-        "strongly_connected_components": [
-          [
-            0
-          ],
-          [
-            1
-          ]
-        ],
-        "unreachable_pairs": [
-          [
-            0,
-            1
-          ],
-          [
-            1,
-            0
-          ]
-        ],
+        "strongly_connected_components": [],
+        "unreachable_pairs": [],
         "reachable_pair_count": 0,
-        "total_pair_count": 2,
+        "total_pair_count": 0,
         "strongly_connected": false
       },
       "transfer_count": 0,
       "planning_assumption": "Group projection only; exact source applicability is mandatory. See pose_to_group.",
       "endpoint_tolerance_deg": 1.0
     },
+    "pose_to_group": {
+      "total_pair_count": 0,
+      "direct_pair_count": 0,
+      "reachable_pair_count": 0,
+      "unreachable_pairs": [],
+      "same_group_target_satisfied": true,
+      "intermediate_policy": "Continue only when the accepted arrival group contains one qualifying pose; otherwise observe the exact pose again."
+    },
     "poses": {
       "same_group_no_motion_pairs": [],
       "motion_reachable_pair_count": 0,
-      "unreachable_pairs": [
-        [
-          0,
-          1
-        ],
-        [
-          1,
-          0
-        ]
-      ]
-    },
-    "pose_to_group": {
-      "total_pair_count": 2,
-      "direct_pair_count": 0,
-      "reachable_pair_count": 0,
-      "unreachable_pairs": [
-        [
-          0,
-          1
-        ],
-        [
-          1,
-          0
-        ]
-      ],
-      "same_group_target_satisfied": true,
-      "intermediate_policy": "Continue only when the accepted arrival group contains one qualifying pose; otherwise observe the exact pose again."
+      "unreachable_pairs": []
     }
   },
   "composite_transfer_count": 0,
@@ -181,8 +1229,8 @@
     "execution_route_count": 0,
     "planning_semantics": "pose_to_group"
   },
-  "status": "complete",
-  "group_count": 2,
+  "status": "no_eligible_poses",
+  "group_count": 0,
   "pose_group_transfer_count": 0,
   "pose_group_route_count": 0
 }

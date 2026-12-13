@@ -1984,7 +1984,7 @@
   "member_transfers": [],
   "member_routes": [],
   "filtering": {
-    "minimum_frequency_percent": 1.0,
+    "minimum_frequency_percent": 5.0,
     "denominator": 10000,
     "excluded_members": [
       "Rf2i_0005",
@@ -26290,13 +26290,13 @@
     "composite_fallbacks": false
   },
   "generation": {
-    "minimum_frequency_percent": 1.0,
+    "minimum_frequency_percent": 5.0,
     "renumber_by_frequency": true,
     "frequency_denominator": "all completed drop trials, including unsettled outcomes",
     "numbering_tie_break": "original source ID",
     "source_file": "poses.json",
     "source_sha256": "19228169d8bb026446ed3a01318e1525a5b38e4a0b5b8cbfbaa5a4a883330015",
-    "generated_utc": "2026-12-10T23:46:45.517952+00:00",
+    "generated_utc": "2026-12-13T09:26:54.099486+00:00",
     "pose_id_mapping": {
       "Rf2i_0006": 0,
       "Rf2i_0007": 1,
@@ -26336,13 +26336,13 @@
   },
   "classical_metadata": {
     "observed_pose_generation": {
-      "minimum_frequency_percent": 1.0,
+      "minimum_frequency_percent": 5.0,
       "renumber_by_frequency": true,
       "frequency_denominator": "all completed drop trials, including unsettled outcomes",
       "numbering_tie_break": "original source ID",
       "source_file": "poses.json",
       "source_sha256": "19228169d8bb026446ed3a01318e1525a5b38e4a0b5b8cbfbaa5a4a883330015",
-      "generated_utc": "2026-12-10T23:46:45.517952+00:00",
+      "generated_utc": "2026-12-13T09:26:54.099486+00:00",
       "pose_id_mapping": {
         "Rf2i_0006": 0,
         "Rf2i_0007": 1,

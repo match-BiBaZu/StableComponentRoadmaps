@@ -45,7 +45,7 @@
   ],
   "settings": {
     "output_root": "moving",
-    "minimum_frequency_percent": 1.0,
+    "minimum_frequency_percent": 5.0,
     "renumber_by_frequency": true,
     "outputs": [
       "yaml",

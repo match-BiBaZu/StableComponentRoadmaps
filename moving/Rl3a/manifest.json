@@ -2,14 +2,14 @@
   "format": "bibazu_observed_roadmap_generation",
   "schema_version": 1,
   "workpiece": "Rl3a",
-  "generated_utc": "2026-12-10T23:47:18.399621+00:00",
-  "pose_count": 8,
-  "transition_count": 30,
-  "minimum_frequency_percent": 1.0,
+  "generated_utc": "2026-12-13T09:27:16.001734+00:00",
+  "pose_count": 4,
+  "transition_count": 10,
+  "minimum_frequency_percent": 5.0,
   "renumber_by_frequency": true,
   "settings": {
     "output_root": ".",
-    "minimum_frequency_percent": 1.0,
+    "minimum_frequency_percent": 5.0,
     "renumber_by_frequency": true,
     "outputs": [
       "yaml",
@@ -26,22 +26,18 @@
     "planning_semantics": "pose_to_group"
   },
   "input": {
-    "minimum_frequency_percent": 1.0,
+    "minimum_frequency_percent": 5.0,
     "renumber_by_frequency": true,
     "frequency_denominator": "all completed drop trials, including unsettled outcomes",
     "numbering_tie_break": "original source ID",
     "source_file": "poses.json",
     "source_sha256": "fe5e0a56a137c2f3fc6fd5c479379b97c7caa528b317b9c9a3221936e9830655",
-    "generated_utc": "2026-12-10T23:47:18.399621+00:00",
+    "generated_utc": "2026-12-13T09:27:16.001734+00:00",
     "pose_id_mapping": {
       "Rl3a_0008": 0,
       "Rl3a_0006": 1,
       "Rl3a_0004": 2,
-      "Rl3a_0001": 3,
-      "Rl3a_0007": 4,
-      "Rl3a_0002": 5,
-      "Rl3a_0013": 6,
-      "Rl3a_0012": 7
+      "Rl3a_0001": 3
     },
     "removed_poses": [],
     "evaluation_phase": "transport",
@@ -102,48 +98,13 @@
             0,
             1,
             2,
-            3,
-            5,
-            6,
-            7
-          ],
-          [
-            4
+            3
           ]
         ],
-        "unreachable_pairs": [
-          [
-            0,
-            4
-          ],
-          [
-            1,
-            4
-          ],
-          [
-            2,
-            4
-          ],
-          [
-            3,
-            4
-          ],
-          [
-            5,
-            4
-          ],
-          [
-            6,
-            4
-          ],
-          [
-            7,
-            4
-          ]
-        ],
-        "reachable_pair_count": 49,
-        "total_pair_count": 56,
-        "strongly_connected": false
+        "unreachable_pairs": [],
+        "reachable_pair_count": 12,
+        "total_pair_count": 12,
+        "strongly_connected": true
       },
       "all_candidates": {
         "strongly_connected_components": [
@@ -151,31 +112,27 @@
             0,
             1,
             2,
-            3,
-            4,
-            5,
-            6,
-            7
+            3
           ]
         ],
         "unreachable_pairs": [],
-        "reachable_pair_count": 56,
-        "total_pair_count": 56,
+        "reachable_pair_count": 12,
+        "total_pair_count": 12,
         "strongly_connected": true
       },
-      "transfer_count": 85,
+      "transfer_count": 34,
       "planning_assumption": "Group projection only; exact source applicability is mandatory. See pose_to_group.",
       "endpoint_tolerance_deg": 1.0
     },
     "poses": {
       "same_group_no_motion_pairs": [],
-      "motion_reachable_pair_count": 56,
+      "motion_reachable_pair_count": 12,
       "unreachable_pairs": []
     },
     "pose_to_group": {
-      "total_pair_count": 56,
-      "direct_pair_count": 34,
-      "reachable_pair_count": 56,
+      "total_pair_count": 12,
+      "direct_pair_count": 12,
+      "reachable_pair_count": 12,
       "unreachable_pairs": [],
       "same_group_target_satisfied": true,
       "intermediate_policy": "Continue only when the accepted arrival group contains one qualifying pose; otherwise observe the exact pose again."
@@ -186,12 +143,12 @@
   "consumer_export": {
     "version": 3,
     "route_policy": "exported_only",
-    "calibration_choice_count": 107,
-    "execution_route_count": 129,
+    "calibration_choice_count": 34,
+    "execution_route_count": 34,
     "planning_semantics": "pose_to_group"
   },
   "status": "complete",
-  "group_count": 8,
-  "pose_group_transfer_count": 85,
-  "pose_group_route_count": 56
+  "group_count": 4,
+  "pose_group_transfer_count": 34,
+  "pose_group_route_count": 12
 }

@@ -2,14 +2,14 @@
   "format": "bibazu_observed_roadmap_generation",
   "schema_version": 1,
   "workpiece": "Dk2a",
-  "generated_utc": "2026-12-10T23:45:14.172153+00:00",
-  "pose_count": 14,
-  "transition_count": 74,
-  "minimum_frequency_percent": 1.0,
+  "generated_utc": "2026-12-13T09:26:01.177686+00:00",
+  "pose_count": 8,
+  "transition_count": 38,
+  "minimum_frequency_percent": 5.0,
   "renumber_by_frequency": true,
   "settings": {
     "output_root": ".",
-    "minimum_frequency_percent": 1.0,
+    "minimum_frequency_percent": 5.0,
     "renumber_by_frequency": true,
     "outputs": [
       "yaml",
@@ -26,13 +26,13 @@
     "planning_semantics": "pose_to_group"
   },
   "input": {
-    "minimum_frequency_percent": 1.0,
+    "minimum_frequency_percent": 5.0,
     "renumber_by_frequency": true,
     "frequency_denominator": "all completed drop trials, including unsettled outcomes",
     "numbering_tie_break": "original source ID",
     "source_file": "poses.json",
     "source_sha256": "2863b0d54f65652dab21dac04a98e286c866d0de3f34e3ab9075326b7482ff08",
-    "generated_utc": "2026-12-10T23:45:14.172153+00:00",
+    "generated_utc": "2026-12-13T09:26:01.177686+00:00",
     "pose_id_mapping": {
       "Dk2a_0006": 0,
       "Dk2a_0003": 1,
@@ -41,13 +41,7 @@
       "Dk2a_0001": 4,
       "Dk2a_0011": 5,
       "Dk2a_0012": 6,
-      "Dk2a_0005": 7,
-      "Dk2a_0007": 8,
-      "Dk2a_0008": 9,
-      "Dk2a_0004": 10,
-      "Dk2a_0002": 11,
-      "Dk2a_0013": 12,
-      "Dk2a_0016": 13
+      "Dk2a_0005": 7
     },
     "removed_poses": [],
     "evaluation_phase": "transport",
@@ -108,20 +102,15 @@
             0,
             1,
             2,
-            3,
             4,
             5,
             6,
-            7,
-            8,
-            9,
-            10,
-            11
+            7
           ]
         ],
         "unreachable_pairs": [],
-        "reachable_pair_count": 132,
-        "total_pair_count": 132,
+        "reachable_pair_count": 42,
+        "total_pair_count": 42,
         "strongly_connected": true
       },
       "all_candidates": {
@@ -130,23 +119,18 @@
             0,
             1,
             2,
-            3,
             4,
             5,
             6,
-            7,
-            8,
-            9,
-            10,
-            11
+            7
           ]
         ],
         "unreachable_pairs": [],
-        "reachable_pair_count": 132,
-        "total_pair_count": 132,
+        "reachable_pair_count": 42,
+        "total_pair_count": 42,
         "strongly_connected": true
       },
-      "transfer_count": 234,
+      "transfer_count": 95,
       "planning_assumption": "Group projection only; exact source applicability is mandatory. See pose_to_group.",
       "endpoint_tolerance_deg": 1.0
     },
@@ -159,23 +143,15 @@
         [
           3,
           2
-        ],
-        [
-          8,
-          9
-        ],
-        [
-          9,
-          8
         ]
       ],
-      "motion_reachable_pair_count": 178,
+      "motion_reachable_pair_count": 54,
       "unreachable_pairs": []
     },
     "pose_to_group": {
-      "total_pair_count": 154,
-      "direct_pair_count": 98,
-      "reachable_pair_count": 154,
+      "total_pair_count": 48,
+      "direct_pair_count": 36,
+      "reachable_pair_count": 48,
       "unreachable_pairs": [],
       "same_group_target_satisfied": true,
       "intermediate_policy": "Continue only when the accepted arrival group contains one qualifying pose; otherwise observe the exact pose again."
@@ -186,12 +162,12 @@
   "consumer_export": {
     "version": 3,
     "route_policy": "exported_only",
-    "calibration_choice_count": 290,
-    "execution_route_count": 346,
+    "calibration_choice_count": 107,
+    "execution_route_count": 119,
     "planning_semantics": "pose_to_group"
   },
   "status": "complete",
-  "group_count": 12,
-  "pose_group_transfer_count": 234,
-  "pose_group_route_count": 154
+  "group_count": 7,
+  "pose_group_transfer_count": 95,
+  "pose_group_route_count": 48
 }

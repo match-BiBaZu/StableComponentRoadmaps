@@ -41,13 +41,13 @@ classification:
   csa_rocking_fallback_catalog_pose_ids: []
   classical_metadata:
     observed_pose_generation: &id001
-      minimum_frequency_percent: 1.0
+      minimum_frequency_percent: 5.0
       renumber_by_frequency: true
       frequency_denominator: all completed drop trials, including unsettled outcomes
       numbering_tie_break: original source ID
       source_file: poses.json
       source_sha256: e802c16b4e2c6f7e4124a4295b75b2fe987a1d66c83e58dbbaa5e25827921a6c
-      generated_utc: '2026-12-10T23:45:02.026622+00:00'
+      generated_utc: '2026-12-13T09:26:00.823221+00:00'
       pose_id_mapping:
         Df2i_0004: 0
         Df2i_0003: 1
@@ -6956,7 +6956,7 @@ pose_to_group:
   '4': Df2i:group:4:b5a99ed886c39ef72326
   '5': Df2i:group:5:430039d9563acd75ba07
 filtering:
-  minimum_frequency_percent: 1.0
+  minimum_frequency_percent: 5.0
   denominator: 10000
   excluded_members:
   - Df2i_0007

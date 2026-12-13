@@ -2,14 +2,14 @@
   "format": "bibazu_observed_roadmap_generation",
   "schema_version": 1,
   "workpiece": "Qf1i",
-  "generated_utc": "2026-12-10T23:46:06.841456+00:00",
+  "generated_utc": "2026-12-13T09:26:24.479888+00:00",
   "pose_count": 4,
   "transition_count": 16,
-  "minimum_frequency_percent": 1.0,
+  "minimum_frequency_percent": 5.0,
   "renumber_by_frequency": true,
   "settings": {
     "output_root": ".",
-    "minimum_frequency_percent": 1.0,
+    "minimum_frequency_percent": 5.0,
     "renumber_by_frequency": true,
     "outputs": [
       "yaml",
@@ -26,13 +26,13 @@
     "planning_semantics": "pose_to_group"
   },
   "input": {
-    "minimum_frequency_percent": 1.0,
+    "minimum_frequency_percent": 5.0,
     "renumber_by_frequency": true,
     "frequency_denominator": "all completed drop trials, including unsettled outcomes",
     "numbering_tie_break": "original source ID",
     "source_file": "poses.json",
     "source_sha256": "807126b26748ee9549fc4b62e4d596324c01183a43f38b5a480028d80217f0b1",
-    "generated_utc": "2026-12-10T23:46:06.841456+00:00",
+    "generated_utc": "2026-12-13T09:26:24.479888+00:00",
     "pose_id_mapping": {
       "Qf1i_0002": 0,
       "Qf1i_0003": 1,
